@@ -1,0 +1,284 @@
+import React, { useMemo, useState, useEffect } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { Search, MessageCircle, Clock, RotateCcw } from 'lucide-react';
+import { HOLIDAY_PACKAGES } from '../data/packages';
+import { ScenicVisual } from '../components/ScenicVisual';
+import { HolidayPackage, TravelCategory } from '../types/travel';
+import { getPackageWhatsAppUrl } from '../utils/whatsapp';
+
+const CATEGORIES: ('All' | TravelCategory)[] = [
+  'All',
+  'Family Holidays',
+  'Honeymoon',
+  'Hill Stations',
+  'Beach Holidays',
+  'Temple Tours',
+  'Adventure',
+  'Cultural Experiences',
+  'Cruise Holidays',
+  'Weekend Getaways',
+];
+
+export const PackagesPage: React.FC = () => {
+  const [searchParams] = useSearchParams();
+  const [scope, setScope] = useState<'all' | 'domestic' | 'international'>('all');
+  const [query, setQuery] = useState('');
+  const [category, setCategory] = useState<'All' | TravelCategory>('All');
+  const [durationFilter, setDurationFilter] = useState<'all' | 'short' | 'medium' | 'long'>('all');
+  const [budgetFilter, setBudgetFilter] = useState<'all' | 'custom-quote'>('all');
+
+  useEffect(() => {
+    const s = searchParams.get('scope');
+    const c = searchParams.get('category');
+    const q = searchParams.get('q');
+    if (s === 'domestic' || s === 'international') setScope(s);
+    if (c && CATEGORIES.includes(c as TravelCategory)) setCategory(c as TravelCategory);
+    if (q) setQuery(q);
+  }, [searchParams]);
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return HOLIDAY_PACKAGES.filter((pkg) => {
+      if (scope !== 'all' && pkg.scope !== scope) return false;
+      if (category !== 'All' && !pkg.categories.includes(category)) return false;
+      if (durationFilter === 'short' && pkg.nights > 3) return false;
+      if (durationFilter === 'medium' && (pkg.nights < 4 || pkg.nights > 5)) return false;
+      if (durationFilter === 'long' && pkg.nights < 6) return false;
+      if (budgetFilter === 'custom-quote' && pkg.verifiedPriceInr) return false;
+      if (q) {
+        const hit =
+          pkg.title.toLowerCase().includes(q) ||
+          pkg.destinationName.toLowerCase().includes(q) ||
+          pkg.regionLabel.toLowerCase().includes(q) ||
+          pkg.durationLabel.toLowerCase().includes(q);
+        if (!hit) return false;
+      }
+      return true;
+    });
+  }, [scope, category, durationFilter, budgetFilter, query]);
+
+  const domesticPackages = filtered.filter((p) => p.scope === 'domestic');
+  const internationalPackages = filtered.filter((p) => p.scope === 'international');
+
+  const resetFilters = () => {
+    setScope('all');
+    setQuery('');
+    setCategory('All');
+    setDurationFilter('all');
+    setBudgetFilter('all');
+  };
+
+  const renderPackageCard = (pkg: HolidayPackage) => (
+    <article
+      key={pkg.slug}
+      className="flex flex-col overflow-hidden rounded-xl border border-[#0D3B3E]/15 bg-white"
+    >
+      <div className="aspect-[16/10] overflow-hidden">
+        <ScenicVisual
+          imageSrc={pkg.heroImage}
+          alt={`${pkg.title} — ${pkg.durationLabel}`}
+          theme={pkg.scenicTheme}
+          seed={pkg.paletteSeed}
+          className="h-full w-full"
+        />
+      </div>
+      <div className="flex flex-1 flex-col justify-between p-5">
+        <div>
+          <div className="flex items-center justify-between gap-2 text-xs font-medium text-[#526060]">
+            <span>{pkg.destinationName}</span>
+            <span className="inline-flex items-center gap-1 font-mono text-[#0D3B3E]">
+              <Clock className="h-3.5 w-3.5 text-[#D96B27]" aria-hidden="true" />
+              {pkg.durationLabel}
+            </span>
+          </div>
+          <h3 className="mt-1.5 font-display text-2xl font-semibold text-[#0D3B3E]">
+            {pkg.title}
+          </h3>
+          <p className="mt-2 text-xs leading-relaxed text-[#526060]">
+            {pkg.shortDescription}
+          </p>
+          <p className="mt-3 text-xs font-semibold text-[#144A3F]">
+            {pkg.verifiedPriceInr ? `Starting ${pkg.verifiedPriceInr}` : 'Price on Enquiry · Custom Quote'}
+          </p>
+        </div>
+
+        <div className="mt-5 grid grid-cols-2 gap-2.5 border-t border-[#0D3B3E]/10 pt-4">
+          <Link
+            to={`/packages/${pkg.slug}`}
+            className="inline-flex min-h-[42px] items-center justify-center rounded-md bg-[#0D3B3E] px-3 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 hover:bg-[#144A3F] transition-colors"
+          >
+            View Itinerary
+          </Link>
+          <a
+            href={getPackageWhatsAppUrl(pkg.title, pkg.durationLabel)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-md border border-[#0D3B3E]/25 px-3 py-2 text-xs font-semibold text-[#0D3B3E] whitespace-nowrap shrink-0 hover:bg-[#0D3B3E]/5 transition-colors"
+          >
+            <MessageCircle className="h-3.5 w-3.5 text-[#D96B27]" aria-hidden="true" />
+            <span>Enquire Now</span>
+          </a>
+        </div>
+      </div>
+    </article>
+  );
+
+  return (
+    <div className="bg-[#FAF8F4] pt-24 pb-20">
+      <div className="mx-auto max-w-[1360px] px-5 lg:px-8">
+        <div className="max-w-3xl">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#D96B27]">
+            Holiday Packages
+          </p>
+          <h1 className="mt-2 font-display text-4xl font-semibold text-[#0D3B3E] md:text-5xl">
+            Curated Domestic & International Packages
+          </h1>
+          <p className="mt-3 text-sm leading-relaxed text-[#526060] md:text-base">
+            Each destination duration opens its own dedicated digital brochure with day-by-day sightseeing, inclusions, exclusions, and transparent enquiry notes.
+          </p>
+        </div>
+
+        {/* Filters Panel */}
+        <div className="mt-8 rounded-xl border border-[#0D3B3E]/15 bg-white p-5">
+          <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-12">
+            <div className="relative lg:col-span-3">
+              <Search
+                className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#526060]"
+                aria-hidden="true"
+              />
+              <input
+                type="text"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Destination or package..."
+                aria-label="Filter packages by destination"
+                className="w-full rounded-md border border-[#0D3B3E]/20 bg-[#FAF8F4] py-2.5 pl-9 pr-3 text-sm text-[#172121] focus:border-[#D96B27] focus:bg-white focus:outline-none"
+              />
+            </div>
+
+            <div className="lg:col-span-3 flex items-center gap-1 rounded-lg bg-[#F1ECE3] p-1">
+              {(['all', 'domestic', 'international'] as const).map((tab) => (
+                <button
+                  key={tab}
+                  type="button"
+                  onClick={() => setScope(tab)}
+                  className={`flex-1 rounded-md px-2.5 py-2 text-xs font-semibold capitalize whitespace-nowrap transition-colors ${
+                    scope === tab
+                      ? 'bg-white text-[#0D3B3E] shadow-sm'
+                      : 'text-[#526060] hover:text-[#0D3B3E]'
+                  }`}
+                >
+                  {tab === 'all' ? 'All' : tab}
+                </button>
+              ))}
+            </div>
+
+            <div className="lg:col-span-2">
+              <select
+                value={durationFilter}
+                onChange={(e) => setDurationFilter(e.target.value as typeof durationFilter)}
+                aria-label="Filter by duration"
+                className="w-full rounded-md border border-[#0D3B3E]/20 bg-[#FAF8F4] px-3 py-2.5 text-sm text-[#172121] focus:border-[#D96B27] focus:bg-white focus:outline-none"
+              >
+                <option value="all">All Durations</option>
+                <option value="short">2–3 Nights</option>
+                <option value="medium">4–5 Nights</option>
+                <option value="long">6+ Nights</option>
+              </select>
+            </div>
+
+            <div className="lg:col-span-2">
+              <select
+                value={category}
+                onChange={(e) => setCategory(e.target.value as 'All' | TravelCategory)}
+                aria-label="Filter by category"
+                className="w-full rounded-md border border-[#0D3B3E]/20 bg-[#FAF8F4] px-3 py-2.5 text-sm text-[#172121] focus:border-[#D96B27] focus:bg-white focus:outline-none"
+              >
+                {CATEGORIES.map((c) => (
+                  <option key={c} value={c}>
+                    {c === 'All' ? 'All Categories' : c}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="lg:col-span-2 flex items-center gap-2">
+              <select
+                value={budgetFilter}
+                onChange={(e) => setBudgetFilter(e.target.value as typeof budgetFilter)}
+                aria-label="Filter by pricing type"
+                className="w-full rounded-md border border-[#0D3B3E]/20 bg-[#FAF8F4] px-3 py-2.5 text-sm text-[#172121] focus:border-[#D96B27] focus:bg-white focus:outline-none"
+              >
+                <option value="all">All Quotes</option>
+                <option value="custom-quote">Custom Quote Only</option>
+              </select>
+              <button
+                type="button"
+                onClick={resetFilters}
+                title="Reset filters"
+                aria-label="Reset package filters"
+                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md border border-[#0D3B3E]/20 text-[#0D3B3E] hover:bg-[#0D3B3E]/5"
+              >
+                <RotateCcw className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </div>
+          </div>
+        </div>
+
+        {/* Domestic Packages */}
+        {(scope === 'all' || scope === 'domestic') && (
+          <section className="mt-12" aria-labelledby="dom-pkg-heading">
+            <div className="border-b border-[#0D3B3E]/12 pb-4">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#D96B27]">
+                Explore India
+              </p>
+              <h2
+                id="dom-pkg-heading"
+                className="mt-1 font-display text-3xl font-semibold text-[#0D3B3E]"
+              >
+                Domestic Holiday Packages ({domesticPackages.length})
+              </h2>
+            </div>
+
+            {domesticPackages.length > 0 ? (
+              <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {domesticPackages.map(renderPackageCard)}
+              </div>
+            ) : (
+              <p className="mt-6 text-sm text-[#526060]">
+                No domestic packages match your selected filters.
+              </p>
+            )}
+          </section>
+        )}
+
+        {/* International Packages */}
+        {(scope === 'all' || scope === 'international') && (
+          <section className="mt-16" aria-labelledby="intl-pkg-heading">
+            <div className="border-b border-[#0D3B3E]/12 pb-4">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#D96B27]">
+                Overseas Holidays
+              </p>
+              <h2
+                id="intl-pkg-heading"
+                className="mt-1 font-display text-3xl font-semibold text-[#0D3B3E]"
+              >
+                International Holiday Packages ({internationalPackages.length})
+              </h2>
+            </div>
+
+            {internationalPackages.length > 0 ? (
+              <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {internationalPackages.map(renderPackageCard)}
+              </div>
+            ) : (
+              <p className="mt-6 text-sm text-[#526060]">
+                No international packages match your selected filters.
+              </p>
+            )}
+          </section>
+        )}
+      </div>
+    </div>
+  );
+};
