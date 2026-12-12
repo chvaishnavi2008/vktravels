@@ -9,6 +9,7 @@ export const VEHICLE_FLEET: VehicleCategory[] = [
     description:
       'Well-maintained air-conditioned sedans ideal for airport transfers, Tirupati local darshan circuits, business travel, and small family road trips.',
     idealFor: 'Couples, solo travellers, and city-to-city transfers',
+    photo: '/assets/aistudio/image_b6f6b4f4.png',
     scenicTheme: 'sedan-profile',
     tariff: {
       h4km40: '₹999',
@@ -27,6 +28,7 @@ export const VEHICLE_FLEET: VehicleCategory[] = [
     description:
       'Elevated ground clearance and generous cabin room built for hill-station ascents, highway touring, and family holidays with luggage.',
     idealFor: 'Hill stations, ghat drives, and family highway trips',
+    photo: '/assets/aistudio/image_7cd93270.png',
     scenicTheme: 'suv-profile',
     tariff: {
       h4km40: '₹1,499',
@@ -45,6 +47,7 @@ export const VEHICLE_FLEET: VehicleCategory[] = [
     description:
       'Dependable multi-purpose vehicles suited for extended pilgrimages, South India temple circuits, and comfortable group highway journeys.',
     idealFor: 'Family pilgrimages and multi-city South India tours',
+    photo: '/assets/aistudio/image_43dd8c44.png',
     scenicTheme: 'innova-profile',
     tariff: {
       h4km40: '₹1,750',
@@ -82,6 +85,7 @@ export const VEHICLE_FLEET: VehicleCategory[] = [
     description:
       'High-roof group travel coach with push-back seating and dedicated luggage space, keeping extended families, corporate teams, and pilgrimage groups travelling together.',
     idealFor: 'Large families, pilgrimage groups, and corporate retreats',
+    photo: '/assets/aistudio/image_bf57a245.png',
     scenicTheme: 'tempo-profile',
     tariff: {
       h4km40: '₹2,200',

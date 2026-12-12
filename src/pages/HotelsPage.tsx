@@ -75,39 +75,39 @@ export const HotelsPage: React.FC = () => {
   };
 
   return (
-    <div className="bg-[#FAF8F4] pt-24 pb-20">
+    <div className="bg-[#F7FAFC] pt-24 pb-20">
       <div className="mx-auto max-w-[1360px] px-5 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
           {/* Left Context Column */}
           <div className="lg:col-span-5">
-            <p className="text-xs font-semibold uppercase tracking-wider text-[#D96B27]">
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#FF762E]">
               Accommodation Assistance
             </p>
-            <h1 className="mt-2 font-display text-4xl font-semibold text-[#0D3B3E] md:text-5xl">
+            <h1 className="mt-2 font-display text-4xl font-semibold text-[#073B5C] md:text-5xl">
               Tailored Hotel Enquiries
             </h1>
-            <p className="mt-4 text-sm leading-relaxed text-[#526060] md:text-base">
+            <p className="mt-4 text-sm leading-relaxed text-[#4A6274] md:text-base">
               Share your destination, travel dates, and preferred comfort tier. Instead of automated generic room listings, VK Travels checks live room availability and shares curated hotel options suited to your family, pilgrimage schedule, or holiday itinerary.
             </p>
 
-            <div className="mt-8 space-y-4 rounded-xl border border-[#0D3B3E]/15 bg-white p-6">
+            <div className="mt-8 space-y-4 rounded-xl border border-[#073B5C]/15 bg-white p-6">
               <div className="flex items-start gap-3">
-                <Building2 className="mt-0.5 h-5 w-5 shrink-0 text-[#D96B27]" aria-hidden="true" />
+                <Building2 className="mt-0.5 h-5 w-5 shrink-0 text-[#FF762E]" aria-hidden="true" />
                 <div>
-                  <h2 className="text-sm font-semibold text-[#0D3B3E]">
+                  <h2 className="text-sm font-semibold text-[#073B5C]">
                     Verified Property Options Shared Directly
                   </h2>
-                  <p className="mt-1 text-xs leading-relaxed text-[#526060]">
+                  <p className="mt-1 text-xs leading-relaxed text-[#4A6274]">
                     Whether you need a family hotel near Tirupati temples, an Araku Valley hill resort, or city stays in Singapore, Kerala, or Dubai, exact property names and room tariffs are confirmed prior to booking.
                   </p>
                 </div>
               </div>
 
-              <div className="border-t border-[#0D3B3E]/10 pt-4">
-                <p className="text-xs font-semibold text-[#0D3B3E]">Prefer speaking directly?</p>
+              <div className="border-t border-[#073B5C]/10 pt-4">
+                <p className="text-xs font-semibold text-[#073B5C]">Prefer speaking directly?</p>
                 <a
                   href={VK_CALL_URL}
-                  className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-[#D96B27] hover:underline"
+                  className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-[#FF762E] hover:underline"
                 >
                   <Phone className="h-4 w-4" aria-hidden="true" />
                   <span className="tabular-nums">{VK_PHONE_DISPLAY}</span>
@@ -117,18 +117,18 @@ export const HotelsPage: React.FC = () => {
           </div>
 
           {/* Right Form Column */}
-          <div className="lg:col-span-7 rounded-xl border border-[#0D3B3E]/15 bg-white p-6 md:p-8">
-            <h2 className="font-display text-3xl font-semibold text-[#0D3B3E]">
+          <div className="lg:col-span-7 rounded-xl border border-[#073B5C]/15 bg-white p-6 md:p-8">
+            <h2 className="font-display text-3xl font-semibold text-[#073B5C]">
               Hotel Enquiry Form
             </h2>
-            <p className="mt-1 text-xs text-[#526060]">
+            <p className="mt-1 text-xs text-[#4A6274]">
               Submitting prepares a direct WhatsApp message with your stay requirements.
             </p>
 
             <form onSubmit={handleSubmit} noValidate className="mt-6 space-y-4">
               <div className="grid gap-4 sm:grid-cols-2">
                 <div>
-                  <label htmlFor="hotel-name" className="block text-xs font-semibold text-[#0D3B3E]">
+                  <label htmlFor="hotel-name" className="block text-xs font-semibold text-[#073B5C]">
                     Your Name *
                   </label>
                   <input
@@ -137,12 +137,12 @@ export const HotelsPage: React.FC = () => {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Full name"
-                    className="mt-1.5 w-full rounded-md border border-[#0D3B3E]/20 bg-[#FAF8F4] px-3.5 py-2.5 text-sm focus:border-[#D96B27] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm focus:border-[#FF762E] focus:bg-white focus:outline-none"
                   />
                   {errors.name && <p className="mt-1 text-xs text-red-700">{errors.name}</p>}
                 </div>
                 <div>
-                  <label htmlFor="hotel-phone" className="block text-xs font-semibold text-[#0D3B3E]">
+                  <label htmlFor="hotel-phone" className="block text-xs font-semibold text-[#073B5C]">
                     Phone Number *
                   </label>
                   <input
@@ -151,7 +151,7 @@ export const HotelsPage: React.FC = () => {
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="+91 98XXXXXXXX"
-                    className="mt-1.5 w-full rounded-md border border-[#0D3B3E]/20 bg-[#FAF8F4] px-3.5 py-2.5 text-sm focus:border-[#D96B27] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm focus:border-[#FF762E] focus:bg-white focus:outline-none"
                   />
                   {errors.phone && <p className="mt-1 text-xs text-red-700">{errors.phone}</p>}
                 </div>
@@ -159,7 +159,7 @@ export const HotelsPage: React.FC = () => {
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <div>
-                  <label htmlFor="hotel-email" className="block text-xs font-semibold text-[#0D3B3E]">
+                  <label htmlFor="hotel-email" className="block text-xs font-semibold text-[#073B5C]">
                     Email Address (Optional)
                   </label>
                   <input
@@ -168,12 +168,12 @@ export const HotelsPage: React.FC = () => {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="name@example.com"
-                    className="mt-1.5 w-full rounded-md border border-[#0D3B3E]/20 bg-[#FAF8F4] px-3.5 py-2.5 text-sm focus:border-[#D96B27] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm focus:border-[#FF762E] focus:bg-white focus:outline-none"
                   />
                   {errors.email && <p className="mt-1 text-xs text-red-700">{errors.email}</p>}
                 </div>
                 <div>
-                  <label htmlFor="hotel-dest" className="block text-xs font-semibold text-[#0D3B3E]">
+                  <label htmlFor="hotel-dest" className="block text-xs font-semibold text-[#073B5C]">
                     Destination / City *
                   </label>
                   <input
@@ -182,7 +182,7 @@ export const HotelsPage: React.FC = () => {
                     value={destination}
                     onChange={(e) => setDestination(e.target.value)}
                     placeholder="e.g., Tirupati, Ooty, Munnar, Bali"
-                    className="mt-1.5 w-full rounded-md border border-[#0D3B3E]/20 bg-[#FAF8F4] px-3.5 py-2.5 text-sm focus:border-[#D96B27] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm focus:border-[#FF762E] focus:bg-white focus:outline-none"
                   />
                   {errors.destination && <p className="mt-1 text-xs text-red-700">{errors.destination}</p>}
                 </div>
@@ -190,7 +190,7 @@ export const HotelsPage: React.FC = () => {
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <div>
-                  <label htmlFor="hotel-checkin" className="block text-xs font-semibold text-[#0D3B3E]">
+                  <label htmlFor="hotel-checkin" className="block text-xs font-semibold text-[#073B5C]">
                     Check-in Date *
                   </label>
                   <input
@@ -198,12 +198,12 @@ export const HotelsPage: React.FC = () => {
                     type="date"
                     value={checkIn}
                     onChange={(e) => setCheckIn(e.target.value)}
-                    className="mt-1.5 w-full rounded-md border border-[#0D3B3E]/20 bg-[#FAF8F4] px-3.5 py-2.5 text-sm focus:border-[#D96B27] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm focus:border-[#FF762E] focus:bg-white focus:outline-none"
                   />
                   {errors.checkIn && <p className="mt-1 text-xs text-red-700">{errors.checkIn}</p>}
                 </div>
                 <div>
-                  <label htmlFor="hotel-checkout" className="block text-xs font-semibold text-[#0D3B3E]">
+                  <label htmlFor="hotel-checkout" className="block text-xs font-semibold text-[#073B5C]">
                     Check-out Date *
                   </label>
                   <input
@@ -211,7 +211,7 @@ export const HotelsPage: React.FC = () => {
                     type="date"
                     value={checkOut}
                     onChange={(e) => setCheckOut(e.target.value)}
-                    className="mt-1.5 w-full rounded-md border border-[#0D3B3E]/20 bg-[#FAF8F4] px-3.5 py-2.5 text-sm focus:border-[#D96B27] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm focus:border-[#FF762E] focus:bg-white focus:outline-none"
                   />
                   {errors.checkOut && <p className="mt-1 text-xs text-red-700">{errors.checkOut}</p>}
                 </div>
@@ -219,7 +219,7 @@ export const HotelsPage: React.FC = () => {
 
               <div className="grid gap-4 sm:grid-cols-3">
                 <div>
-                  <label htmlFor="hotel-rooms" className="block text-xs font-semibold text-[#0D3B3E]">
+                  <label htmlFor="hotel-rooms" className="block text-xs font-semibold text-[#073B5C]">
                     Number of Rooms
                   </label>
                   <input
@@ -229,11 +229,11 @@ export const HotelsPage: React.FC = () => {
                     max={30}
                     value={rooms}
                     onChange={(e) => setRooms(e.target.value)}
-                    className="mt-1.5 w-full rounded-md border border-[#0D3B3E]/20 bg-[#FAF8F4] px-3.5 py-2.5 text-sm tabular-nums focus:border-[#D96B27] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm tabular-nums focus:border-[#FF762E] focus:bg-white focus:outline-none"
                   />
                 </div>
                 <div>
-                  <label htmlFor="hotel-guests" className="block text-xs font-semibold text-[#0D3B3E]">
+                  <label htmlFor="hotel-guests" className="block text-xs font-semibold text-[#073B5C]">
                     Number of Guests
                   </label>
                   <input
@@ -243,18 +243,18 @@ export const HotelsPage: React.FC = () => {
                     max={80}
                     value={guests}
                     onChange={(e) => setGuests(e.target.value)}
-                    className="mt-1.5 w-full rounded-md border border-[#0D3B3E]/20 bg-[#FAF8F4] px-3.5 py-2.5 text-sm tabular-nums focus:border-[#D96B27] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm tabular-nums focus:border-[#FF762E] focus:bg-white focus:outline-none"
                   />
                 </div>
                 <div>
-                  <label htmlFor="hotel-pref" className="block text-xs font-semibold text-[#0D3B3E]">
+                  <label htmlFor="hotel-pref" className="block text-xs font-semibold text-[#073B5C]">
                     Hotel Preference
                   </label>
                   <select
                     id="hotel-pref"
                     value={preference}
                     onChange={(e) => setPreference(e.target.value)}
-                    className="mt-1.5 w-full rounded-md border border-[#0D3B3E]/20 bg-[#FAF8F4] px-3 py-2.5 text-sm focus:border-[#D96B27] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3 py-2.5 text-sm focus:border-[#FF762E] focus:bg-white focus:outline-none"
                   >
                     {HOTEL_PREFERENCES.map((p) => (
                       <option key={p} value={p}>
@@ -266,7 +266,7 @@ export const HotelsPage: React.FC = () => {
               </div>
 
               <div>
-                <label htmlFor="hotel-req" className="block text-xs font-semibold text-[#0D3B3E]">
+                <label htmlFor="hotel-req" className="block text-xs font-semibold text-[#073B5C]">
                   Special Requirements
                 </label>
                 <textarea
@@ -275,7 +275,7 @@ export const HotelsPage: React.FC = () => {
                   value={specialReq}
                   onChange={(e) => setSpecialReq(e.target.value)}
                   placeholder="Ground-floor rooms for elders, early check-in, extra bed, breakfast inclusion, temple proximity..."
-                  className="mt-1.5 w-full rounded-md border border-[#0D3B3E]/20 bg-[#FAF8F4] px-3.5 py-2.5 text-sm focus:border-[#D96B27] focus:bg-white focus:outline-none"
+                  className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm focus:border-[#FF762E] focus:bg-white focus:outline-none"
                 />
               </div>
 
@@ -288,28 +288,28 @@ export const HotelsPage: React.FC = () => {
 
               <button
                 type="submit"
-                className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-md bg-[#D96B27] px-6 py-3 text-sm font-semibold text-white hover:bg-[#BF5819] transition-colors"
+                className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-md btn-primary-gradient px-6 py-3 text-sm font-semibold text-white transition-colors"
               >
                 <MessageCircle className="h-4 w-4" aria-hidden="true" />
                 <span>Prepare Hotel Enquiry</span>
               </button>
 
               {preparedUrl && (
-                <div className="rounded-lg border border-[#144A3F]/25 bg-[#144A3F]/8 p-4 text-sm">
+                <div className="rounded-lg border border-[#087EAA]/25 bg-[#087EAA]/8 p-4 text-sm">
                   <div className="flex items-start gap-2.5">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#144A3F]" aria-hidden="true" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
                     <div className="space-y-2">
-                      <p className="font-semibold text-[#0D3B3E]">
+                      <p className="font-semibold text-[#073B5C]">
                         Hotel enquiry ready for WhatsApp.
                       </p>
-                      <p className="text-xs text-[#526060]">
+                      <p className="text-xs text-[#4A6274]">
                         Our team will respond with available hotel options and confirmed rates—no reservation is made until you approve.
                       </p>
                       <a
                         href={preparedUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex min-h-[40px] items-center gap-2 rounded-md bg-[#144A3F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#0D3B3E]"
+                        className="inline-flex min-h-[40px] items-center gap-2 rounded-md bg-[#087EAA] px-4 py-2 text-xs font-semibold text-white hover:bg-[#073B5C]"
                       >
                         <MessageCircle className="h-4 w-4" aria-hidden="true" />
                         <span>Send via WhatsApp</span>

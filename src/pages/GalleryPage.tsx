@@ -24,16 +24,16 @@ export const GalleryPage: React.FC = () => {
       : TRAVEL_GALLERY.filter((g) => g.category === selected);
 
   return (
-    <div className="bg-[#FAF8F4] pt-24 pb-20">
+    <div className="bg-[#F7FAFC] pt-24 pb-20">
       <div className="mx-auto max-w-[1360px] px-5 lg:px-8">
         <div className="max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#D96B27]">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#FF762E]">
             Travel Inspiration Gallery
           </p>
-          <h1 className="mt-2 font-display text-4xl font-semibold text-[#0D3B3E] md:text-5xl">
+          <h1 className="mt-2 font-display text-4xl font-semibold text-[#073B5C] md:text-5xl">
             Visual Journeys Across India & Worldwide
           </h1>
-          <p className="mt-3 text-sm leading-relaxed text-[#526060] md:text-base">
+          <p className="mt-3 text-sm leading-relaxed text-[#4A6274] md:text-base">
             Curated destination photography and editorial landscape plates illustrating the valleys, backwaters, coastlines, and heritage cities you can explore with VK Travels.
           </p>
         </div>
@@ -47,8 +47,8 @@ export const GalleryPage: React.FC = () => {
               onClick={() => setSelected(cat)}
               className={`rounded-md px-3.5 py-2 text-xs font-semibold whitespace-nowrap transition-colors ${
                 selected === cat
-                  ? 'bg-[#0D3B3E] text-white'
-                  : 'border border-[#0D3B3E]/15 bg-white text-[#526060] hover:text-[#0D3B3E]'
+                  ? 'bg-[#073B5C] text-white'
+                  : 'border border-[#073B5C]/15 bg-white text-[#4A6274] hover:text-[#073B5C]'
               }`}
             >
               {cat}
@@ -61,7 +61,7 @@ export const GalleryPage: React.FC = () => {
             <Link
               key={item.id}
               to={`/destinations/${item.slug}`}
-              className="group overflow-hidden rounded-xl border border-[#0D3B3E]/15 bg-white transition-colors hover:border-[#D96B27]/50"
+              className="group overflow-hidden rounded-xl border border-[#073B5C]/15 bg-white transition-colors hover:border-[#FF762E]/50"
             >
               <div className="aspect-[4/3] overflow-hidden">
                 <ScenicVisual
@@ -73,14 +73,14 @@ export const GalleryPage: React.FC = () => {
                 />
               </div>
               <div className="p-5">
-                <p className="text-xs text-[#526060]">
+                <p className="text-xs text-[#4A6274]">
                   {item.category} · {item.location}
                 </p>
-                <h2 className="mt-1 font-display text-2xl font-semibold text-[#0D3B3E]">
+                <h2 className="mt-1 font-display text-2xl font-semibold text-[#073B5C]">
                   {item.title}
                 </h2>
-                <p className="mt-1.5 text-xs leading-relaxed text-[#526060]">{item.caption}</p>
-                <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#D96B27]">
+                <p className="mt-1.5 text-xs leading-relaxed text-[#4A6274]">{item.caption}</p>
+                <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#FF762E]">
                   <span>Explore {item.location.split(',')[0]}</span>
                   <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </span>
