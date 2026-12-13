@@ -110,9 +110,9 @@ export const Footer: React.FC = () => {
               href={getGeneralWhatsAppUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center gap-2 rounded-md btn-primary-gradient px-4 py-2 text-xs font-semibold text-white transition-colors"
+              className="mt-5 inline-flex items-center gap-2 rounded-md btn-whatsapp px-4 py-2 text-xs font-semibold text-[#FFFFFF]"
             >
-              <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+              <MessageCircle className="h-3.5 w-3.5 text-[#FFFFFF]" aria-hidden="true" />
               <span>Chat on WhatsApp</span>
             </a>
           </div>

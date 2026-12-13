@@ -101,9 +101,9 @@ export const CarRentalsPage: React.FC = () => {
                       href={getVehicleWhatsAppUrl(vehicle.name)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-md btn-primary-gradient px-3 py-2 text-xs font-semibold text-white transition-colors"
+                      className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-md btn-whatsapp px-3 py-2 text-xs font-semibold text-[#FFFFFF]"
                     >
-                      <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+                      <MessageCircle className="h-3.5 w-3.5 text-[#FFFFFF]" aria-hidden="true" />
                       <span>WhatsApp Enquiry</span>
                     </a>
                     <a
@@ -186,7 +186,7 @@ export const CarRentalsPage: React.FC = () => {
                           href={getVehicleWhatsAppUrl(v.name)}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center rounded-md bg-[#35245F] px-3 py-1.5 text-xs font-semibold text-white whitespace-nowrap hover:bg-[#087EAA]"
+                          className="inline-flex items-center rounded-md btn-whatsapp px-3 py-1.5 text-xs font-semibold text-[#FFFFFF] whitespace-nowrap"
                         >
                           Enquire
                         </a>

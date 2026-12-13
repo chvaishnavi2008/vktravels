@@ -327,9 +327,9 @@ export const HomePage: React.FC = () => {
                     href={getPackageWhatsAppUrl(pkg.title, pkg.durationLabel)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-md border border-[#35245F]/25 px-3 py-2 text-xs font-semibold text-[#35245F] whitespace-nowrap shrink-0 hover:bg-[#35245F]/5 transition-colors"
+                    className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-md btn-whatsapp px-3 py-2 text-xs font-semibold text-[#FFFFFF] whitespace-nowrap shrink-0"
                   >
-                    <MessageCircle className="h-3.5 w-3.5 text-[#087EAA]" aria-hidden="true" />
+                    <MessageCircle className="h-3.5 w-3.5 text-[#FFFFFF]" aria-hidden="true" />
                     <span>WhatsApp</span>
                   </a>
                 </div>
@@ -420,9 +420,9 @@ export const HomePage: React.FC = () => {
                     href={getVehicleWhatsAppUrl(vehicle.name)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex min-h-[38px] items-center justify-center gap-1.5 rounded-md btn-primary-gradient px-3 py-2 text-xs font-semibold text-white transition-colors"
+                    className="inline-flex min-h-[38px] items-center justify-center gap-1.5 rounded-md btn-whatsapp px-3 py-2 text-xs font-semibold text-[#FFFFFF]"
                   >
-                    <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+                    <MessageCircle className="h-3.5 w-3.5 text-[#FFFFFF]" aria-hidden="true" />
                     <span>Enquire Now</span>
                   </a>
                   <Link
@@ -613,9 +613,9 @@ export const HomePage: React.FC = () => {
               href={getGeneralWhatsAppUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-md btn-primary-gradient px-5 py-2.5 text-sm font-semibold text-white transition-colors"
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-md btn-whatsapp px-5 py-2.5 text-sm font-semibold text-[#FFFFFF]"
             >
-              <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
               <span>Chat on WhatsApp</span>
             </a>
           </div>

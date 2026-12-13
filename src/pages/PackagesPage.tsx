@@ -118,9 +118,9 @@ export const PackagesPage: React.FC = () => {
             href={getPackageWhatsAppUrl(pkg.title, pkg.durationLabel)}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-md border border-[#35245F]/25 px-3 py-2 text-xs font-semibold text-[#35245F] whitespace-nowrap shrink-0 hover:bg-[#35245F]/5 transition-colors"
+            className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-md btn-whatsapp px-3 py-2 text-xs font-semibold text-[#FFFFFF] whitespace-nowrap shrink-0"
           >
-            <MessageCircle className="h-3.5 w-3.5 text-[#087EAA]" aria-hidden="true" />
+            <MessageCircle className="h-3.5 w-3.5 text-[#FFFFFF]" aria-hidden="true" />
             <span>Enquire Now</span>
           </a>
         </div>

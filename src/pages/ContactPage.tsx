@@ -130,9 +130,9 @@ export const ContactPage: React.FC = () => {
                   href={getGeneralWhatsAppUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md btn-primary-gradient px-4 py-2.5 text-xs font-semibold text-white "
+                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md btn-whatsapp px-4 py-2.5 text-xs font-semibold text-[#FFFFFF]"
                 >
-                  <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                  <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
                   <span>WhatsApp</span>
                 </a>
               </div>
@@ -242,9 +242,9 @@ export const ContactPage: React.FC = () => {
 
               <button
                 type="submit"
-                className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-md btn-primary-gradient px-6 py-3 text-sm font-semibold text-white transition-colors"
+                className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-md btn-whatsapp px-6 py-3 text-sm font-semibold text-[#FFFFFF]"
               >
-                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
                 <span>Prepare WhatsApp Enquiry</span>
               </button>
 
@@ -260,9 +260,9 @@ export const ContactPage: React.FC = () => {
                         href={preparedUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex min-h-[40px] items-center gap-2 rounded-md bg-[#087EAA] px-4 py-2 text-xs font-semibold text-white hover:bg-[#35245F]"
+                        className="inline-flex min-h-[40px] items-center gap-2 rounded-md btn-whatsapp px-4 py-2 text-xs font-semibold text-[#FFFFFF]"
                       >
-                        <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                        <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
                         <span>Open WhatsApp Chat</span>
                       </a>
                     </div>

@@ -28,9 +28,9 @@ export const AboutPage: React.FC = () => {
                 href={getGeneralWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[44px] items-center gap-2 rounded-md btn-primary-gradient px-5 py-2.5 text-sm font-semibold text-white "
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-md btn-whatsapp px-5 py-2.5 text-sm font-semibold text-[#FFFFFF]"
               >
-                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
                 <span>WhatsApp Our Desk</span>
               </a>
               <a

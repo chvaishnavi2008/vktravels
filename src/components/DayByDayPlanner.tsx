@@ -216,9 +216,9 @@ export const DayByDayPlanner: React.FC<DayByDayPlannerProps> = ({
                   href={getDestinationWhatsAppUrl(destinationName)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md border border-[#35245F]/25 bg-white px-5 py-2.5 text-sm font-semibold text-[#35245F] hover:bg-[#35245F]/5 transition-colors"
+                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md btn-whatsapp px-5 py-2.5 text-sm font-semibold text-[#FFFFFF]"
                 >
-                  <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                  <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
                   <span>Ask on WhatsApp</span>
                 </a>
               </div>

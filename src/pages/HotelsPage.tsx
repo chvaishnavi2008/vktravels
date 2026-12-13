@@ -309,9 +309,9 @@ export const HotelsPage: React.FC = () => {
                         href={preparedUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex min-h-[40px] items-center gap-2 rounded-md bg-[#087EAA] px-4 py-2 text-xs font-semibold text-white hover:bg-[#35245F]"
+                        className="inline-flex min-h-[40px] items-center gap-2 rounded-md btn-whatsapp px-4 py-2 text-xs font-semibold text-[#FFFFFF]"
                       >
-                        <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                        <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
                         <span>Send via WhatsApp</span>
                       </a>
                     </div>

@@ -18,9 +18,9 @@ export const FloatingActions: React.FC = () => {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Enquire on WhatsApp with VK Travels"
-        className="inline-flex h-11 items-center gap-2 rounded-full bg-[#087EAA] px-4 text-xs font-semibold text-white shadow-lg transition-colors hover:bg-[#066287] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#35245F]"
+        className="inline-flex h-11 items-center gap-2 rounded-full btn-whatsapp px-4 text-xs font-semibold text-[#FFFFFF] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366]"
       >
-        <MessageCircle className="h-4 w-4 text-[#E8D9A8]" aria-hidden="true" />
+        <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
         <span className="hidden sm:inline">WhatsApp Enquiry</span>
         <span className="sm:hidden">WhatsApp</span>
       </a>

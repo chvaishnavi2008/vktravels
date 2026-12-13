@@ -454,9 +454,9 @@ export const PackageDetailPage: React.FC = () => {
                   }
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg border border-[#E8D9A8]/60 bg-white/10 px-6 py-3 text-sm font-semibold text-white hover:bg-white/20 transition-colors"
+                  className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg btn-whatsapp px-6 py-3 text-sm font-semibold text-[#FFFFFF]"
                 >
-                  <MessageCircle className="h-4 w-4 text-[#E8D9A8]" aria-hidden="true" />
+                  <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
                   <span>WhatsApp Enquiry</span>
                 </a>
                 <a
@@ -512,9 +512,9 @@ export const PackageDetailPage: React.FC = () => {
                   }
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg border border-[#E8D9A8]/55 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/20 transition-colors"
+                  className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg btn-whatsapp px-5 py-2.5 text-sm font-semibold text-[#FFFFFF]"
                 >
-                  <MessageCircle className="h-4 w-4 text-[#E8D9A8]" aria-hidden="true" />
+                  <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
                   <span>WhatsApp Enquiry</span>
                 </a>
                 <a

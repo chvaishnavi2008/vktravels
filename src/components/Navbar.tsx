@@ -130,12 +130,12 @@ export const Navbar: React.FC = () => {
               href={getGeneralWhatsAppUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className={`group inline-flex items-center gap-2 rounded-full btn-primary-gradient font-semibold text-white whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#087EAA] ${
+              className={`group inline-flex items-center gap-2 rounded-full btn-whatsapp font-semibold text-[#FFFFFF] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366] ${
                 scrolled ? 'px-4 py-2 text-[12.5px]' : 'px-5 py-2.5 text-[13px]'
               }`}
             >
               <MessageCircle
-                className="h-4 w-4 transition-transform duration-200 group-hover:scale-110"
+                className="h-4 w-4 text-[#FFFFFF] transition-transform duration-200 group-hover:scale-110"
                 aria-hidden="true"
               />
               <span>WhatsApp</span>
@@ -156,9 +156,9 @@ export const Navbar: React.FC = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp VK Travels"
-              className="inline-flex h-9 items-center gap-1.5 rounded-full btn-primary-gradient px-3.5 text-xs font-semibold text-white"
+              className="inline-flex h-9 items-center gap-1.5 rounded-full btn-whatsapp px-3.5 text-xs font-semibold text-[#FFFFFF]"
             >
-              <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+              <MessageCircle className="h-3.5 w-3.5 text-[#FFFFFF]" aria-hidden="true" />
               <span className="hidden sm:inline">WhatsApp</span>
             </a>
             <button
@@ -252,9 +252,9 @@ export const Navbar: React.FC = () => {
               target="_blank"
               rel="noopener noreferrer"
               tabIndex={mobileOpen ? 0 : -1}
-              className="flex min-h-[44px] items-center justify-center gap-2 rounded-full btn-primary-gradient px-4 py-2.5 text-sm font-semibold text-white"
+              className="flex min-h-[44px] items-center justify-center gap-2 rounded-full btn-whatsapp px-4 py-2.5 text-sm font-semibold text-[#FFFFFF]"
             >
-              <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
               <span>WhatsApp</span>
             </a>
           </div>
