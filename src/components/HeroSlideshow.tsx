@@ -196,7 +196,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
       }}
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
-      className="group relative min-h-[540px] sm:min-h-[580px] lg:min-h-[600px] xl:min-h-[630px] flex items-end pt-28 pb-28 sm:pb-32 md:items-center md:pb-24 overflow-hidden bg-[#073B5C]"
+      className="group relative min-h-[540px] sm:min-h-[580px] lg:min-h-[600px] xl:min-h-[630px] flex items-end pt-28 pb-28 sm:pb-32 md:items-center md:pb-24 overflow-hidden bg-[#413075]"
     >
       {/* Background Slides — Smooth Compositor Crossfade with Subtle Drift */}
       <div className="absolute inset-0">
@@ -245,16 +245,16 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
           className="absolute inset-0 z-[2]"
           style={{
             background:
-              'linear-gradient(95deg, rgba(5,42,66,0.68) 0%, rgba(7,59,92,0.36) 42%, rgba(7,59,92,0.08) 70%, rgba(7,59,92,0) 100%)',
+              'linear-gradient(95deg, rgba(44, 31, 82,0.68) 0%, rgba(65, 48, 117,0.36) 42%, rgba(65, 48, 117,0.08) 70%, rgba(65, 48, 117,0) 100%)',
           }}
           aria-hidden="true"
         />
         <div
-          className="absolute inset-x-0 top-0 z-[2] h-32 bg-gradient-to-b from-[#052A42]/38 via-[#073B5C]/14 to-transparent"
+          className="absolute inset-x-0 top-0 z-[2] h-32 bg-gradient-to-b from-[#2C1F52]/38 via-[#413075]/14 to-transparent"
           aria-hidden="true"
         />
         <div
-          className="absolute inset-x-0 bottom-0 z-[2] h-36 bg-gradient-to-t from-[#052A42]/50 via-[#073B5C]/16 to-transparent"
+          className="absolute inset-x-0 bottom-0 z-[2] h-36 bg-gradient-to-t from-[#2C1F52]/50 via-[#413075]/16 to-transparent"
           aria-hidden="true"
         />
       </div>
@@ -264,12 +264,12 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
         <div className="max-w-[740px]">
           <div key={currentSlide.id} aria-live="polite" aria-atomic="true" className="hero-copy-enter">
             <div className="inline-flex flex-col gap-1.5">
-              <p className="hero-text-shadow text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[#F5B84B]">
+              <p className="hero-text-shadow text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[#F2994A]">
                 {currentSlide.kicker}
               </p>
               <span
                 aria-hidden="true"
-                className="h-[1.5px] w-28 bg-gradient-to-r from-[#FF762E] via-[#F5B84B] to-transparent"
+                className="h-[1.5px] w-28 bg-gradient-to-r from-[#E07536] via-[#F2994A] to-transparent"
               />
             </div>
 
@@ -278,8 +278,8 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
               <span
                 className={
                   currentSlide.accentColor === 'orange'
-                    ? 'text-[#FF8538]'
-                    : 'text-[#F5B84B]'
+                    ? 'text-[#EE833C]'
+                    : 'text-[#F2994A]'
                 }
               >
                 {currentSlide.titleAccent}
@@ -306,17 +306,17 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
             <button
               type="button"
               onClick={onPlanJourney}
-              className="inline-flex min-h-[48px] items-center gap-2 rounded-full hero-glass-btn px-6 py-3 text-sm font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5B84B]"
+              className="inline-flex min-h-[48px] items-center gap-2 rounded-full hero-glass-btn px-6 py-3 text-sm font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F2994A]"
             >
-              <Calendar className="h-4 w-4 text-[#F5B84B]" aria-hidden="true" />
+              <Calendar className="h-4 w-4 text-[#F2994A]" aria-hidden="true" />
               <span>Plan Your Journey</span>
             </button>
             <span aria-hidden="true" className="hidden sm:inline-block h-7 w-px bg-white/30" />
             <a
               href={VK_CALL_URL}
-              className="inline-flex min-h-[48px] items-center gap-2 rounded-full hero-glass-btn px-6 py-3 text-sm font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5B84B]"
+              className="inline-flex min-h-[48px] items-center gap-2 rounded-full hero-glass-btn px-6 py-3 text-sm font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F2994A]"
             >
-              <Phone className="h-4 w-4 text-[#FF8538]" aria-hidden="true" />
+              <Phone className="h-4 w-4 text-[#EE833C]" aria-hidden="true" />
               <span>Call Now</span>
             </a>
           </div>
@@ -328,7 +328,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
         type="button"
         onClick={goToPrev}
         aria-label="Previous destination slide"
-        className="hidden lg:inline-flex absolute left-5 top-1/2 z-20 -translate-y-1/2 h-11 w-11 items-center justify-center rounded-full border border-white/40 bg-[#052A42]/38 text-white backdrop-blur-md shadow-[0_6px_20px_rgba(5,42,66,0.28)] transition-all duration-200 hover:scale-105 hover:border-[#F5B84B] hover:bg-[#073B5C]/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5B84B]"
+        className="hidden lg:inline-flex absolute left-5 top-1/2 z-20 -translate-y-1/2 h-11 w-11 items-center justify-center rounded-full border border-white/40 bg-[#2C1F52]/38 text-white backdrop-blur-md shadow-[0_6px_20px_rgba(44,31,82,0.28)] transition-all duration-200 hover:scale-105 hover:border-[#F2994A] hover:bg-[#413075]/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F2994A]"
       >
         <ChevronLeft className="h-5 w-5" aria-hidden="true" />
       </button>
@@ -336,7 +336,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
         type="button"
         onClick={goToNext}
         aria-label="Next destination slide"
-        className="hidden lg:inline-flex absolute right-5 top-1/2 z-20 -translate-y-1/2 h-11 w-11 items-center justify-center rounded-full border border-white/40 bg-[#052A42]/38 text-white backdrop-blur-md shadow-[0_6px_20px_rgba(5,42,66,0.28)] transition-all duration-200 hover:scale-105 hover:border-[#F5B84B] hover:bg-[#073B5C]/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5B84B]"
+        className="hidden lg:inline-flex absolute right-5 top-1/2 z-20 -translate-y-1/2 h-11 w-11 items-center justify-center rounded-full border border-white/40 bg-[#2C1F52]/38 text-white backdrop-blur-md shadow-[0_6px_20px_rgba(44,31,82,0.28)] transition-all duration-200 hover:scale-105 hover:border-[#F2994A] hover:bg-[#413075]/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F2994A]"
       >
         <ChevronRight className="h-5 w-5" aria-hidden="true" />
       </button>
@@ -346,13 +346,13 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
         <div className="mx-auto flex max-w-[1360px] items-center justify-between lg:justify-center gap-4 px-5 lg:px-8">
           {/* Quiet Slide Label on Tablet+ */}
           <div className="hidden lg:flex absolute left-14 xl:left-16 items-center gap-2.5 text-xs text-white/90 hero-text-shadow">
-            <span className="font-mono tabular-nums text-[#F5B84B] font-semibold">
+            <span className="font-mono tabular-nums text-[#F2994A] font-semibold">
               {String(activeIndex + 1).padStart(2, '0')} / {String(totalSlides).padStart(2, '0')}
             </span>
             <span aria-hidden="true" className="h-3 w-px bg-white/40" />
             <Link
               to={currentSlide.destinationUrl}
-              className="font-medium hover:text-[#F5B84B] transition-colors"
+              className="font-medium hover:text-[#F2994A] transition-colors"
             >
               {currentSlide.destination}
             </Link>
@@ -370,9 +370,9 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
                   aria-selected={isActive}
                   aria-label={`Show slide ${index + 1}: ${slide.destination}`}
                   onClick={() => goToSlide(index)}
-                  className={`h-2.5 rounded-full transition-all duration-300 shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5B84B] ${
+                  className={`h-2.5 rounded-full transition-all duration-300 shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F2994A] ${
                     isActive
-                      ? 'w-7 bg-gradient-to-r from-[#FF762E] to-[#F5B84B]'
+                      ? 'w-7 bg-gradient-to-r from-[#E07536] to-[#F2994A]'
                       : 'w-2.5 bg-white/65 hover:bg-white'
                   }`}
                 />
@@ -386,7 +386,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
               type="button"
               onClick={goToPrev}
               aria-label="Previous destination slide"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-[#052A42]/45 text-white backdrop-blur-md transition-colors hover:border-[#F5B84B]"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-[#2C1F52]/45 text-white backdrop-blur-md transition-colors hover:border-[#F2994A]"
             >
               <ChevronLeft className="h-4 w-4" aria-hidden="true" />
             </button>
@@ -394,7 +394,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
               type="button"
               onClick={goToNext}
               aria-label="Next destination slide"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-[#052A42]/45 text-white backdrop-blur-md transition-colors hover:border-[#F5B84B]"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-[#2C1F52]/45 text-white backdrop-blur-md transition-colors hover:border-[#F2994A]"
             >
               <ChevronRight className="h-4 w-4" aria-hidden="true" />
             </button>

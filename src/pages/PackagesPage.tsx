@@ -71,7 +71,7 @@ export const PackagesPage: React.FC = () => {
   const renderPackageCard = (pkg: HolidayPackage) => (
     <article
       key={pkg.slug}
-      className="flex flex-col overflow-hidden rounded-xl border border-[#073B5C]/15 bg-white"
+      className="flex flex-col overflow-hidden rounded-xl border border-[#413075]/15 bg-white"
     >
       <div className="aspect-[16/10] overflow-hidden">
         <ScenicVisual
@@ -84,33 +84,33 @@ export const PackagesPage: React.FC = () => {
       </div>
       <div className="flex flex-1 flex-col justify-between p-5">
         <div>
-          <div className="flex items-center justify-between gap-2 text-xs font-medium text-[#4A6274]">
+          <div className="flex items-center justify-between gap-2 text-xs font-medium text-[#565270]">
             <span>{pkg.destinationName}</span>
-            <span className="inline-flex items-center gap-1 font-mono text-[#073B5C]">
-              <Clock className="h-3.5 w-3.5 text-[#FF762E]" aria-hidden="true" />
+            <span className="inline-flex items-center gap-1 font-mono text-[#413075]">
+              <Clock className="h-3.5 w-3.5 text-[#E07536]" aria-hidden="true" />
               {pkg.durationLabel}
             </span>
           </div>
-          <h3 className="mt-1.5 font-display text-2xl font-semibold text-[#073B5C]">
+          <h3 className="mt-1.5 font-display text-2xl font-semibold text-[#413075]">
             {pkg.title}
           </h3>
-          <p className="mt-2 text-xs leading-relaxed text-[#4A6274]">
+          <p className="mt-2 text-xs leading-relaxed text-[#565270]">
             {pkg.shortDescription}
           </p>
           {pkg.accommodationSummary && (
-            <p className="mt-2 text-[11px] font-semibold text-[#073B5C]">
+            <p className="mt-2 text-[11px] font-semibold text-[#413075]">
               Stay: {pkg.accommodationSummary}
             </p>
           )}
-          <p className="mt-2.5 text-xs font-semibold text-[#087EAA]">
+          <p className="mt-2.5 text-xs font-semibold text-[#1F5D9A]">
             {pkg.verifiedPriceInr ? `Starting ${pkg.verifiedPriceInr}` : 'Price on Enquiry · Custom Quote'}
           </p>
         </div>
 
-        <div className="mt-5 grid grid-cols-2 gap-2.5 border-t border-[#073B5C]/10 pt-4">
+        <div className="mt-5 grid grid-cols-2 gap-2.5 border-t border-[#413075]/10 pt-4">
           <Link
             to={`/packages/${pkg.slug}`}
-            className="inline-flex min-h-[42px] items-center justify-center rounded-md bg-[#073B5C] px-3 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 hover:bg-[#087EAA] transition-colors"
+            className="inline-flex min-h-[42px] items-center justify-center rounded-md bg-[#413075] px-3 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 hover:bg-[#1F5D9A] transition-colors"
           >
             View Details
           </Link>
@@ -118,9 +118,9 @@ export const PackagesPage: React.FC = () => {
             href={getPackageWhatsAppUrl(pkg.title, pkg.durationLabel)}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-md border border-[#073B5C]/25 px-3 py-2 text-xs font-semibold text-[#073B5C] whitespace-nowrap shrink-0 hover:bg-[#073B5C]/5 transition-colors"
+            className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-md border border-[#413075]/25 px-3 py-2 text-xs font-semibold text-[#413075] whitespace-nowrap shrink-0 hover:bg-[#413075]/5 transition-colors"
           >
-            <MessageCircle className="h-3.5 w-3.5 text-[#FF762E]" aria-hidden="true" />
+            <MessageCircle className="h-3.5 w-3.5 text-[#E07536]" aria-hidden="true" />
             <span>Enquire Now</span>
           </a>
         </div>
@@ -129,26 +129,26 @@ export const PackagesPage: React.FC = () => {
   );
 
   return (
-    <div className="bg-[#F7FAFC] pt-24 pb-20">
+    <div className="bg-[#F7F8FC] pt-24 pb-20">
       <div className="mx-auto max-w-[1360px] px-5 lg:px-8">
         <div className="max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#FF762E]">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#E07536]">
             Holiday Packages
           </p>
-          <h1 className="mt-2 font-display text-4xl font-semibold text-[#073B5C] md:text-5xl">
+          <h1 className="mt-2 font-display text-4xl font-semibold text-[#413075] md:text-5xl">
             Curated Domestic & International Packages
           </h1>
-          <p className="mt-3 text-sm leading-relaxed text-[#4A6274] md:text-base">
+          <p className="mt-3 text-sm leading-relaxed text-[#565270] md:text-base">
             Each destination duration opens its own dedicated digital brochure with day-by-day sightseeing, inclusions, exclusions, and transparent enquiry notes.
           </p>
         </div>
 
         {/* Filters Panel */}
-        <div className="mt-8 rounded-xl border border-[#073B5C]/15 bg-white p-5">
+        <div className="mt-8 rounded-xl border border-[#413075]/15 bg-white p-5">
           <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-12">
             <div className="relative lg:col-span-3">
               <Search
-                className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#4A6274]"
+                className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#565270]"
                 aria-hidden="true"
               />
               <input
@@ -157,11 +157,11 @@ export const PackagesPage: React.FC = () => {
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Destination or package..."
                 aria-label="Filter packages by destination"
-                className="w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] py-2.5 pl-9 pr-3 text-sm text-[#172B3A] focus:border-[#FF762E] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#413075]/20 bg-[#F7F8FC] py-2.5 pl-9 pr-3 text-sm text-[#241C40] focus:border-[#E07536] focus:bg-white focus:outline-none"
               />
             </div>
 
-            <div className="lg:col-span-3 flex items-center gap-1 rounded-lg bg-[#EAF5FA] p-1">
+            <div className="lg:col-span-3 flex items-center gap-1 rounded-lg bg-[#EDF1F9] p-1">
               {(['all', 'domestic', 'international'] as const).map((tab) => (
                 <button
                   key={tab}
@@ -169,8 +169,8 @@ export const PackagesPage: React.FC = () => {
                   onClick={() => setScope(tab)}
                   className={`flex-1 rounded-md px-2.5 py-2 text-xs font-semibold capitalize whitespace-nowrap transition-colors ${
                     scope === tab
-                      ? 'bg-white text-[#073B5C] shadow-sm'
-                      : 'text-[#4A6274] hover:text-[#073B5C]'
+                      ? 'bg-white text-[#413075] shadow-sm'
+                      : 'text-[#565270] hover:text-[#413075]'
                   }`}
                 >
                   {tab === 'all' ? 'All' : tab}
@@ -183,7 +183,7 @@ export const PackagesPage: React.FC = () => {
                 value={durationFilter}
                 onChange={(e) => setDurationFilter(e.target.value as typeof durationFilter)}
                 aria-label="Filter by duration"
-                className="w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3 py-2.5 text-sm text-[#172B3A] focus:border-[#FF762E] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#413075]/20 bg-[#F7F8FC] px-3 py-2.5 text-sm text-[#241C40] focus:border-[#E07536] focus:bg-white focus:outline-none"
               >
                 <option value="all">All Durations</option>
                 <option value="short">2–3 Nights</option>
@@ -197,7 +197,7 @@ export const PackagesPage: React.FC = () => {
                 value={category}
                 onChange={(e) => setCategory(e.target.value as 'All' | TravelCategory)}
                 aria-label="Filter by category"
-                className="w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3 py-2.5 text-sm text-[#172B3A] focus:border-[#FF762E] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#413075]/20 bg-[#F7F8FC] px-3 py-2.5 text-sm text-[#241C40] focus:border-[#E07536] focus:bg-white focus:outline-none"
               >
                 {CATEGORIES.map((c) => (
                   <option key={c} value={c}>
@@ -212,7 +212,7 @@ export const PackagesPage: React.FC = () => {
                 value={budgetFilter}
                 onChange={(e) => setBudgetFilter(e.target.value as typeof budgetFilter)}
                 aria-label="Filter by pricing type"
-                className="w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3 py-2.5 text-sm text-[#172B3A] focus:border-[#FF762E] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#413075]/20 bg-[#F7F8FC] px-3 py-2.5 text-sm text-[#241C40] focus:border-[#E07536] focus:bg-white focus:outline-none"
               >
                 <option value="all">All Quotes</option>
                 <option value="custom-quote">Custom Quote Only</option>
@@ -222,7 +222,7 @@ export const PackagesPage: React.FC = () => {
                 onClick={resetFilters}
                 title="Reset filters"
                 aria-label="Reset package filters"
-                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md border border-[#073B5C]/20 text-[#073B5C] hover:bg-[#073B5C]/5"
+                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md border border-[#413075]/20 text-[#413075] hover:bg-[#413075]/5"
               >
                 <RotateCcw className="h-4 w-4" aria-hidden="true" />
               </button>
@@ -233,13 +233,13 @@ export const PackagesPage: React.FC = () => {
         {/* Domestic Packages */}
         {(scope === 'all' || scope === 'domestic') && (
           <section className="mt-12" aria-labelledby="dom-pkg-heading">
-            <div className="border-b border-[#073B5C]/12 pb-4">
-              <p className="text-xs font-semibold uppercase tracking-wider text-[#FF762E]">
+            <div className="border-b border-[#413075]/12 pb-4">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#E07536]">
                 Explore India
               </p>
               <h2
                 id="dom-pkg-heading"
-                className="mt-1 font-display text-3xl font-semibold text-[#073B5C]"
+                className="mt-1 font-display text-3xl font-semibold text-[#413075]"
               >
                 Domestic Holiday Packages ({domesticPackages.length})
               </h2>
@@ -250,7 +250,7 @@ export const PackagesPage: React.FC = () => {
                 {domesticPackages.map(renderPackageCard)}
               </div>
             ) : (
-              <p className="mt-6 text-sm text-[#4A6274]">
+              <p className="mt-6 text-sm text-[#565270]">
                 No domestic packages match your selected filters.
               </p>
             )}
@@ -260,13 +260,13 @@ export const PackagesPage: React.FC = () => {
         {/* International Packages */}
         {(scope === 'all' || scope === 'international') && (
           <section className="mt-16" aria-labelledby="intl-pkg-heading">
-            <div className="border-b border-[#073B5C]/12 pb-4">
-              <p className="text-xs font-semibold uppercase tracking-wider text-[#FF762E]">
+            <div className="border-b border-[#413075]/12 pb-4">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#E07536]">
                 Overseas Holidays
               </p>
               <h2
                 id="intl-pkg-heading"
-                className="mt-1 font-display text-3xl font-semibold text-[#073B5C]"
+                className="mt-1 font-display text-3xl font-semibold text-[#413075]"
               >
                 International Holiday Packages ({internationalPackages.length})
               </h2>
@@ -277,7 +277,7 @@ export const PackagesPage: React.FC = () => {
                 {internationalPackages.map(renderPackageCard)}
               </div>
             ) : (
-              <p className="mt-6 text-sm text-[#4A6274]">
+              <p className="mt-6 text-sm text-[#565270]">
                 No international packages match your selected filters.
               </p>
             )}

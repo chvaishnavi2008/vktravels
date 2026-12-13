@@ -4,15 +4,15 @@ import { VK_PHONE_DISPLAY } from '../utils/whatsapp';
 
 export const PrivacyPolicyPage: React.FC = () => {
   return (
-    <div className="bg-[#F7FAFC] pt-28 pb-20">
+    <div className="bg-[#F7F8FC] pt-28 pb-20">
       <div className="mx-auto max-w-3xl px-5 lg:px-8">
-        <p className="text-xs font-semibold uppercase tracking-wider text-[#FF762E]">
+        <p className="text-xs font-semibold uppercase tracking-wider text-[#E07536]">
           Legal Information
         </p>
-        <h1 className="mt-2 font-display text-4xl font-semibold text-[#073B5C]">
+        <h1 className="mt-2 font-display text-4xl font-semibold text-[#413075]">
           Privacy Policy
         </h1>
-        <div className="mt-6 space-y-5 text-sm leading-relaxed text-[#172B3A]">
+        <div className="mt-6 space-y-5 text-sm leading-relaxed text-[#241C40]">
           <p>
             VK Travels respects your privacy. Enquiry details you enter in custom itinerary, hotel, or contact forms on this website are formatted locally in your browser so you can send them directly to VK Travels via WhatsApp (+91 8977675136).
           </p>
@@ -24,7 +24,7 @@ export const PrivacyPolicyPage: React.FC = () => {
           </p>
         </div>
         <div className="mt-8">
-          <Link to="/" className="text-sm font-semibold text-[#FF762E] hover:underline">
+          <Link to="/" className="text-sm font-semibold text-[#E07536] hover:underline">
             Return to Homepage
           </Link>
         </div>
@@ -35,15 +35,15 @@ export const PrivacyPolicyPage: React.FC = () => {
 
 export const TermsPage: React.FC = () => {
   return (
-    <div className="bg-[#F7FAFC] pt-28 pb-20">
+    <div className="bg-[#F7F8FC] pt-28 pb-20">
       <div className="mx-auto max-w-3xl px-5 lg:px-8">
-        <p className="text-xs font-semibold uppercase tracking-wider text-[#FF762E]">
+        <p className="text-xs font-semibold uppercase tracking-wider text-[#E07536]">
           Legal Information
         </p>
-        <h1 className="mt-2 font-display text-4xl font-semibold text-[#073B5C]">
+        <h1 className="mt-2 font-display text-4xl font-semibold text-[#413075]">
           Terms & Conditions
         </h1>
-        <div className="mt-6 space-y-5 text-sm leading-relaxed text-[#172B3A]">
+        <div className="mt-6 space-y-5 text-sm leading-relaxed text-[#241C40]">
           <p>
             Information displayed across VK Travels destination guides, holiday itineraries, indicative INR budgets, and draft car rental tariff tables is provided for travel planning guidance and enquiry purposes.
           </p>
@@ -55,7 +55,7 @@ export const TermsPage: React.FC = () => {
           </p>
         </div>
         <div className="mt-8">
-          <Link to="/" className="text-sm font-semibold text-[#FF762E] hover:underline">
+          <Link to="/" className="text-sm font-semibold text-[#E07536] hover:underline">
             Return to Homepage
           </Link>
         </div>

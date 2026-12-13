@@ -55,16 +55,16 @@ export const ContactPage: React.FC = () => {
   };
 
   return (
-    <div className="bg-[#F7FAFC] pt-24 pb-20">
+    <div className="bg-[#F7F8FC] pt-24 pb-20">
       <div className="mx-auto max-w-[1360px] px-5 lg:px-8">
         <div className="max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#FF762E]">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#E07536]">
             Contact VK Travels
           </p>
-          <h1 className="mt-2 font-display text-4xl font-semibold text-[#073B5C] md:text-5xl">
+          <h1 className="mt-2 font-display text-4xl font-semibold text-[#413075] md:text-5xl">
             Speak Directly With Our Tirupati Travel Desk
           </h1>
-          <p className="mt-3 text-sm leading-relaxed text-[#4A6274] md:text-base">
+          <p className="mt-3 text-sm leading-relaxed text-[#565270] md:text-base">
             Have questions about a domestic holiday, international itinerary, car rental tariff, or hotel availability? Call us directly or send your requirement via WhatsApp.
           </p>
         </div>
@@ -72,19 +72,19 @@ export const ContactPage: React.FC = () => {
         <div className="mt-10 grid gap-8 lg:grid-cols-12 lg:items-start">
           {/* Contact Details */}
           <div className="lg:col-span-5 space-y-5">
-            <div className="rounded-xl border border-[#073B5C]/15 bg-[#073B5C] p-6 text-[#F7FAFC]">
+            <div className="rounded-xl border border-[#413075]/15 bg-[#413075] p-6 text-[#F7F8FC]">
               <h2 className="font-display text-2xl font-semibold text-white">
                 Direct Contact Information
               </h2>
 
               <div className="mt-6 space-y-4 text-sm">
                 <div className="flex items-start gap-3">
-                  <Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#F5B84B]" aria-hidden="true" />
+                  <Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#F2994A]" aria-hidden="true" />
                   <div>
-                    <p className="text-xs text-[#F7FAFC]/70">Official Phone & WhatsApp</p>
+                    <p className="text-xs text-[#F7F8FC]/70">Official Phone & WhatsApp</p>
                     <a
                       href={VK_CALL_URL}
-                      className="mt-0.5 block text-lg font-semibold tabular-nums text-white hover:text-[#F5B84B]"
+                      className="mt-0.5 block text-lg font-semibold tabular-nums text-white hover:text-[#F2994A]"
                     >
                       {VK_PHONE_DISPLAY}
                     </a>
@@ -92,25 +92,25 @@ export const ContactPage: React.FC = () => {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#F5B84B]" aria-hidden="true" />
+                  <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#F2994A]" aria-hidden="true" />
                   <div>
-                    <p className="text-xs text-[#F7FAFC]/70">Location</p>
+                    <p className="text-xs text-[#F7F8FC]/70">Location</p>
                     <p className="mt-0.5 text-white">Tirupati, Andhra Pradesh, India</p>
-                    <p className="mt-0.5 text-xs text-[#F7FAFC]/70">
+                    <p className="mt-0.5 text-xs text-[#F7F8FC]/70">
                       Exact office directions shared directly upon appointment or call.
                     </p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <Globe className="mt-0.5 h-5 w-5 shrink-0 text-[#F5B84B]" aria-hidden="true" />
+                  <Globe className="mt-0.5 h-5 w-5 shrink-0 text-[#F2994A]" aria-hidden="true" />
                   <div>
-                    <p className="text-xs text-[#F7FAFC]/70">Website</p>
+                    <p className="text-xs text-[#F7F8FC]/70">Website</p>
                     <a
                       href={VK_WEBSITE}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-0.5 block text-white hover:text-[#F5B84B]"
+                      className="mt-0.5 block text-white hover:text-[#F2994A]"
                     >
                       https://www.vktravels.in/
                     </a>
@@ -121,7 +121,7 @@ export const ContactPage: React.FC = () => {
               <div className="mt-7 grid grid-cols-2 gap-3 border-t border-white/15 pt-5">
                 <a
                   href={VK_CALL_URL}
-                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md bg-white px-4 py-2.5 text-xs font-semibold text-[#073B5C]"
+                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md bg-white px-4 py-2.5 text-xs font-semibold text-[#413075]"
                 >
                   <Phone className="h-4 w-4" aria-hidden="true" />
                   <span>Call Now</span>
@@ -140,18 +140,18 @@ export const ContactPage: React.FC = () => {
           </div>
 
           {/* Enquiry Form */}
-          <div className="lg:col-span-7 rounded-xl border border-[#073B5C]/15 bg-white p-6 md:p-8">
-            <h2 className="font-display text-3xl font-semibold text-[#073B5C]">
+          <div className="lg:col-span-7 rounded-xl border border-[#413075]/15 bg-white p-6 md:p-8">
+            <h2 className="font-display text-3xl font-semibold text-[#413075]">
               Send Your Travel Requirement
             </h2>
-            <p className="mt-1 text-xs text-[#4A6274]">
+            <p className="mt-1 text-xs text-[#565270]">
               All enquiries are routed directly to VK Travels on WhatsApp for prompt personal response.
             </p>
 
             <form onSubmit={handleSubmit} noValidate className="mt-6 space-y-4">
               <div className="grid gap-4 sm:grid-cols-2">
                 <div>
-                  <label htmlFor="contact-name" className="block text-xs font-semibold text-[#073B5C]">
+                  <label htmlFor="contact-name" className="block text-xs font-semibold text-[#413075]">
                     Full Name *
                   </label>
                   <input
@@ -160,13 +160,13 @@ export const ContactPage: React.FC = () => {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Your name"
-                    className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm focus:border-[#FF762E] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-md border border-[#413075]/20 bg-[#F7F8FC] px-3.5 py-2.5 text-sm focus:border-[#E07536] focus:bg-white focus:outline-none"
                   />
                   {errors.name && <p className="mt-1 text-xs text-red-700">{errors.name}</p>}
                 </div>
 
                 <div>
-                  <label htmlFor="contact-phone" className="block text-xs font-semibold text-[#073B5C]">
+                  <label htmlFor="contact-phone" className="block text-xs font-semibold text-[#413075]">
                     Phone Number *
                   </label>
                   <input
@@ -175,7 +175,7 @@ export const ContactPage: React.FC = () => {
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="+91 98XXXXXXXX"
-                    className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm focus:border-[#FF762E] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-md border border-[#413075]/20 bg-[#F7F8FC] px-3.5 py-2.5 text-sm focus:border-[#E07536] focus:bg-white focus:outline-none"
                   />
                   {errors.phone && <p className="mt-1 text-xs text-red-700">{errors.phone}</p>}
                 </div>
@@ -183,7 +183,7 @@ export const ContactPage: React.FC = () => {
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <div>
-                  <label htmlFor="contact-email" className="block text-xs font-semibold text-[#073B5C]">
+                  <label htmlFor="contact-email" className="block text-xs font-semibold text-[#413075]">
                     Email Address (Optional)
                   </label>
                   <input
@@ -192,20 +192,20 @@ export const ContactPage: React.FC = () => {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="name@example.com"
-                    className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm focus:border-[#FF762E] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-md border border-[#413075]/20 bg-[#F7F8FC] px-3.5 py-2.5 text-sm focus:border-[#E07536] focus:bg-white focus:outline-none"
                   />
                   {errors.email && <p className="mt-1 text-xs text-red-700">{errors.email}</p>}
                 </div>
 
                 <div>
-                  <label htmlFor="contact-service" className="block text-xs font-semibold text-[#073B5C]">
+                  <label htmlFor="contact-service" className="block text-xs font-semibold text-[#413075]">
                     Service Required
                   </label>
                   <select
                     id="contact-service"
                     value={serviceType}
                     onChange={(e) => setServiceType(e.target.value)}
-                    className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm focus:border-[#FF762E] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-md border border-[#413075]/20 bg-[#F7F8FC] px-3.5 py-2.5 text-sm focus:border-[#E07536] focus:bg-white focus:outline-none"
                   >
                     <option>Holiday Package</option>
                     <option>Custom Itinerary Planning</option>
@@ -217,7 +217,7 @@ export const ContactPage: React.FC = () => {
               </div>
 
               <div>
-                <label htmlFor="contact-msg" className="block text-xs font-semibold text-[#073B5C]">
+                <label htmlFor="contact-msg" className="block text-xs font-semibold text-[#413075]">
                   Travel Requirement Details *
                 </label>
                 <textarea
@@ -226,7 +226,7 @@ export const ContactPage: React.FC = () => {
                   value={messageText}
                   onChange={(e) => setMessageText(e.target.value)}
                   placeholder="Share destination, travel dates, number of travellers, pickup city, or vehicle preference..."
-                  className="mt-1.5 w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm focus:border-[#FF762E] focus:bg-white focus:outline-none"
+                  className="mt-1.5 w-full rounded-md border border-[#413075]/20 bg-[#F7F8FC] px-3.5 py-2.5 text-sm focus:border-[#E07536] focus:bg-white focus:outline-none"
                 />
                 {errors.messageText && (
                   <p className="mt-1 text-xs text-red-700">{errors.messageText}</p>
@@ -249,18 +249,18 @@ export const ContactPage: React.FC = () => {
               </button>
 
               {preparedUrl && (
-                <div className="rounded-lg border border-[#087EAA]/25 bg-[#087EAA]/8 p-4 text-sm">
+                <div className="rounded-lg border border-[#1F5D9A]/25 bg-[#1F5D9A]/8 p-4 text-sm">
                   <div className="flex items-start gap-2.5">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1F5D9A]" aria-hidden="true" />
                     <div className="space-y-2">
-                      <p className="font-semibold text-[#073B5C]">
+                      <p className="font-semibold text-[#413075]">
                         Message prepared for VK Travels ({VK_PHONE_DISPLAY}).
                       </p>
                       <a
                         href={preparedUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex min-h-[40px] items-center gap-2 rounded-md bg-[#087EAA] px-4 py-2 text-xs font-semibold text-white hover:bg-[#073B5C]"
+                        className="inline-flex min-h-[40px] items-center gap-2 rounded-md bg-[#1F5D9A] px-4 py-2 text-xs font-semibold text-white hover:bg-[#413075]"
                       >
                         <MessageCircle className="h-4 w-4" aria-hidden="true" />
                         <span>Open WhatsApp Chat</span>

@@ -115,28 +115,28 @@ export const DestinationsPage: React.FC = () => {
   const totalDomesticCount = filteredDomesticGroups.reduce((acc, g) => acc + g.destinations.length, 0);
 
   return (
-    <div className="bg-[#F7FAFC] pt-24 pb-20">
+    <div className="bg-[#F7F8FC] pt-24 pb-20">
       <div className="mx-auto max-w-[1360px] px-5 lg:px-8">
         {/* Page Intro */}
         <div className="max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#FF762E]">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#E07536]">
             Destination Directory
           </p>
-          <h1 className="mt-2 font-display text-4xl font-semibold text-[#073B5C] md:text-5xl">
+          <h1 className="mt-2 font-display text-4xl font-semibold text-[#413075] md:text-5xl">
             Explore Destinations Across India & Abroad
           </h1>
-          <p className="mt-3 text-sm leading-relaxed text-[#4A6274] md:text-base">
+          <p className="mt-3 text-sm leading-relaxed text-[#565270] md:text-base">
             Domestic Indian states and international countries are curated separately below. Click any destination to read its travel guide, attractions, local cuisine, and custom trip planner.
           </p>
         </div>
 
         {/* Filter Controls */}
-        <div className="mt-8 rounded-xl border border-[#073B5C]/15 bg-white p-5">
+        <div className="mt-8 rounded-xl border border-[#413075]/15 bg-white p-5">
           <div className="grid gap-4 md:grid-cols-12 md:items-center">
             {/* Search Input */}
             <div className="relative md:col-span-5">
               <Search
-                className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#4A6274]"
+                className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#565270]"
                 aria-hidden="true"
               />
               <input
@@ -145,12 +145,12 @@ export const DestinationsPage: React.FC = () => {
                 onChange={(e) => setSearchText(e.target.value)}
                 placeholder="Search state, city, or country..."
                 aria-label="Search destinations"
-                className="w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] py-2.5 pl-10 pr-4 text-sm text-[#172B3A] focus:border-[#FF762E] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#413075]/20 bg-[#F7F8FC] py-2.5 pl-10 pr-4 text-sm text-[#241C40] focus:border-[#E07536] focus:bg-white focus:outline-none"
               />
             </div>
 
             {/* Scope Segmented Switch */}
-            <div className="md:col-span-4 flex items-center gap-1 rounded-lg bg-[#EAF5FA] p-1">
+            <div className="md:col-span-4 flex items-center gap-1 rounded-lg bg-[#EDF1F9] p-1">
               {(['all', 'domestic', 'international'] as const).map((tab) => (
                 <button
                   key={tab}
@@ -158,8 +158,8 @@ export const DestinationsPage: React.FC = () => {
                   onClick={() => setScopeTab(tab)}
                   className={`flex-1 rounded-md px-3 py-2 text-xs font-semibold capitalize whitespace-nowrap transition-colors ${
                     scopeTab === tab
-                      ? 'bg-white text-[#073B5C] shadow-sm'
-                      : 'text-[#4A6274] hover:text-[#073B5C]'
+                      ? 'bg-white text-[#413075] shadow-sm'
+                      : 'text-[#565270] hover:text-[#413075]'
                   }`}
                 >
                   {tab === 'all' ? 'All' : tab === 'domestic' ? 'India (Domestic)' : 'International'}
@@ -173,7 +173,7 @@ export const DestinationsPage: React.FC = () => {
                 value={selectedCategory}
                 onChange={(e) => setSelectedCategory(e.target.value as 'All' | TravelCategory)}
                 aria-label="Filter by travel category"
-                className="w-full rounded-md border border-[#073B5C]/20 bg-[#F7FAFC] px-3.5 py-2.5 text-sm text-[#172B3A] focus:border-[#FF762E] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#413075]/20 bg-[#F7F8FC] px-3.5 py-2.5 text-sm text-[#241C40] focus:border-[#E07536] focus:bg-white focus:outline-none"
               >
                 {CATEGORIES.map((c) => (
                   <option key={c} value={c}>
@@ -188,14 +188,14 @@ export const DestinationsPage: React.FC = () => {
         {/* SECTION 1: DOMESTIC DESTINATIONS (INDIA — STATE-WISE) */}
         {(scopeTab === 'all' || scopeTab === 'domestic') && (
           <section className="mt-12" aria-labelledby="domestic-heading">
-            <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between border-b border-[#073B5C]/12 pb-5">
+            <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between border-b border-[#413075]/12 pb-5">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#FF762E]">
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#E07536]">
                   Domestic Directory · India
                 </p>
                 <h2
                   id="domestic-heading"
-                  className="mt-1 font-display text-3xl font-semibold text-[#073B5C]"
+                  className="mt-1 font-display text-3xl font-semibold text-[#413075]"
                 >
                   Explore India by State ({totalDomesticCount} Destinations)
                 </h2>
@@ -209,8 +209,8 @@ export const DestinationsPage: React.FC = () => {
                     onClick={() => setSelectedRegion(region)}
                     className={`rounded-md px-3 py-1.5 text-xs font-semibold whitespace-nowrap transition-colors ${
                       selectedRegion === region
-                        ? 'bg-[#073B5C] text-white'
-                        : 'bg-white text-[#4A6274] border border-[#073B5C]/15 hover:text-[#073B5C]'
+                        ? 'bg-[#413075] text-white'
+                        : 'bg-white text-[#565270] border border-[#413075]/15 hover:text-[#413075]'
                     }`}
                   >
                     {region}
@@ -219,7 +219,7 @@ export const DestinationsPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={expandAllStates}
-                  className="rounded-md px-3 py-1.5 text-xs font-semibold text-[#FF762E] hover:underline whitespace-nowrap"
+                  className="rounded-md px-3 py-1.5 text-xs font-semibold text-[#E07536] hover:underline whitespace-nowrap"
                 >
                   Expand All States
                 </button>
@@ -238,34 +238,34 @@ export const DestinationsPage: React.FC = () => {
                   return (
                     <div
                       key={group.state}
-                      className="overflow-hidden rounded-xl border border-[#073B5C]/15 bg-white"
+                      className="overflow-hidden rounded-xl border border-[#413075]/15 bg-white"
                     >
                       <button
                         type="button"
                         onClick={() => toggleState(group.state)}
                         aria-expanded={isOpen}
-                        className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left hover:bg-[#F7FAFC] transition-colors"
+                        className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left hover:bg-[#F7F8FC] transition-colors"
                       >
                         <div>
                           <div className="flex flex-wrap items-center gap-2">
-                            <h3 className="font-display text-2xl font-semibold text-[#073B5C]">
+                            <h3 className="font-display text-2xl font-semibold text-[#413075]">
                               {group.state}
                             </h3>
-                            <span className="text-xs text-[#4A6274]">
+                            <span className="text-xs text-[#565270]">
                               · {group.region} · {group.destinations.length} places
                             </span>
                           </div>
-                          <p className="mt-0.5 text-xs text-[#4A6274]">{group.summary}</p>
+                          <p className="mt-0.5 text-xs text-[#565270]">{group.summary}</p>
                         </div>
                         {isOpen ? (
-                          <ChevronUp className="h-5 w-5 shrink-0 text-[#073B5C]" aria-hidden="true" />
+                          <ChevronUp className="h-5 w-5 shrink-0 text-[#413075]" aria-hidden="true" />
                         ) : (
-                          <ChevronDown className="h-5 w-5 shrink-0 text-[#073B5C]" aria-hidden="true" />
+                          <ChevronDown className="h-5 w-5 shrink-0 text-[#413075]" aria-hidden="true" />
                         )}
                       </button>
 
                       {isOpen && (
-                        <div className="border-t border-[#073B5C]/10 bg-[#F7FAFC]/70 p-5">
+                        <div className="border-t border-[#413075]/10 bg-[#F7F8FC]/70 p-5">
                           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
                             {group.destinations.map((item) => {
                               const fullDest = ALL_DESTINATIONS.find((d) => d.slug === item.slug);
@@ -273,7 +273,7 @@ export const DestinationsPage: React.FC = () => {
                                 <Link
                                   key={item.slug}
                                   to={`/destinations/${item.slug}`}
-                                  className="group overflow-hidden rounded-lg border border-[#073B5C]/12 bg-white transition-colors hover:border-[#FF762E]/50"
+                                  className="group overflow-hidden rounded-lg border border-[#413075]/12 bg-white transition-colors hover:border-[#E07536]/50"
                                 >
                                   <div className="aspect-[16/10] overflow-hidden">
                                     <ScenicVisual
@@ -285,13 +285,13 @@ export const DestinationsPage: React.FC = () => {
                                     />
                                   </div>
                                   <div className="p-3.5">
-                                    <h4 className="font-display text-xl font-semibold text-[#073B5C]">
+                                    <h4 className="font-display text-xl font-semibold text-[#413075]">
                                       {item.name}
                                     </h4>
-                                    <p className="mt-1 line-clamp-2 text-xs text-[#4A6274]">
+                                    <p className="mt-1 line-clamp-2 text-xs text-[#565270]">
                                       {item.highlight}
                                     </p>
-                                    <span className="mt-2.5 inline-flex items-center gap-1 text-xs font-semibold text-[#FF762E]">
+                                    <span className="mt-2.5 inline-flex items-center gap-1 text-xs font-semibold text-[#E07536]">
                                       <span>Explore Guide</span>
                                       <ArrowRight className="h-3 w-3" aria-hidden="true" />
                                     </span>
@@ -307,8 +307,8 @@ export const DestinationsPage: React.FC = () => {
                 })}
               </div>
             ) : (
-              <div className="mt-6 rounded-xl border border-[#073B5C]/12 bg-white p-8 text-center">
-                <p className="text-sm text-[#4A6274]">
+              <div className="mt-6 rounded-xl border border-[#413075]/12 bg-white p-8 text-center">
+                <p className="text-sm text-[#565270]">
                   No Indian destinations match your current filters.
                 </p>
               </div>
@@ -319,13 +319,13 @@ export const DestinationsPage: React.FC = () => {
         {/* SECTION 2: INTERNATIONAL DESTINATIONS */}
         {(scopeTab === 'all' || scopeTab === 'international') && (
           <section className="mt-16" aria-labelledby="intl-heading">
-            <div className="border-b border-[#073B5C]/12 pb-5">
-              <p className="text-xs font-semibold uppercase tracking-wider text-[#FF762E]">
+            <div className="border-b border-[#413075]/12 pb-5">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#E07536]">
                 Global Collection
               </p>
               <h2
                 id="intl-heading"
-                className="mt-1 font-display text-3xl font-semibold text-[#073B5C]"
+                className="mt-1 font-display text-3xl font-semibold text-[#413075]"
               >
                 International Destinations ({filteredInternational.length})
               </h2>
@@ -337,7 +337,7 @@ export const DestinationsPage: React.FC = () => {
                   <Link
                     key={dest.slug}
                     to={`/destinations/${dest.slug}`}
-                    className="group overflow-hidden rounded-xl border border-[#073B5C]/15 bg-white transition-colors hover:border-[#FF762E]/50"
+                    className="group overflow-hidden rounded-xl border border-[#413075]/15 bg-white transition-colors hover:border-[#E07536]/50"
                   >
                     <div className="aspect-[4/3] overflow-hidden">
                       <ScenicVisual
@@ -349,16 +349,16 @@ export const DestinationsPage: React.FC = () => {
                       />
                     </div>
                     <div className="p-4">
-                      <p className="text-xs text-[#4A6274]">
+                      <p className="text-xs text-[#565270]">
                         {dest.country} · {dest.bestTime.split('(')[0].trim()}
                       </p>
-                      <h3 className="mt-1 font-display text-2xl font-semibold text-[#073B5C]">
+                      <h3 className="mt-1 font-display text-2xl font-semibold text-[#413075]">
                         {dest.name}
                       </h3>
-                      <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#4A6274]">
+                      <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#565270]">
                         {dest.tagline}
                       </p>
-                      <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#FF762E]">
+                      <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#E07536]">
                         <span>View Destination Guide</span>
                         <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                       </span>
@@ -367,8 +367,8 @@ export const DestinationsPage: React.FC = () => {
                 ))}
               </div>
             ) : (
-              <div className="mt-6 rounded-xl border border-[#073B5C]/12 bg-white p-8 text-center">
-                <p className="text-sm text-[#4A6274]">
+              <div className="mt-6 rounded-xl border border-[#413075]/12 bg-white p-8 text-center">
+                <p className="text-sm text-[#565270]">
                   No international destinations match your current filters.
                 </p>
               </div>
