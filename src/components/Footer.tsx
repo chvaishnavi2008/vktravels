@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Phone, MessageCircle, MapPin, Globe } from 'lucide-react';
+import { Phone, MessageCircle, MapPin, Globe, Mail } from 'lucide-react';
 import { VK_CALL_URL, VK_PHONE_DISPLAY, VK_WEBSITE, getGeneralWhatsAppUrl } from '../utils/whatsapp';
 
 export const Footer: React.FC = () => {
@@ -33,6 +33,15 @@ export const Footer: React.FC = () => {
                 <Phone className="h-4 w-4 shrink-0 text-[#E8D9A8]" aria-hidden="true" />
                 <a href={VK_CALL_URL} className="tabular-nums hover:text-[#E8D9A8] transition-colors">
                   {VK_PHONE_DISPLAY}
+                </a>
+              </div>
+              <div className="flex items-center gap-2.5">
+                <Mail className="h-4 w-4 shrink-0 text-[#E8D9A8]" aria-hidden="true" />
+                <a
+                  href="mailto:vktravels.tirupati@gmail.com"
+                  className="hover:text-[#E8D9A8] transition-colors break-all"
+                >
+                  vktravels.tirupati@gmail.com
                 </a>
               </div>
               <div className="flex items-center gap-2.5">
