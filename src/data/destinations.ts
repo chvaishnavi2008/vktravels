@@ -807,6 +807,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     country: 'Thailand',
     scope: 'international',
     featured: true,
+    heroImage: '/assets/aistudio/image_d3527833.png',
     scenicTheme: 'tropical-lagoon',
     paletteSeed: 8,
     tagline: 'Gilded Bangkok spires, Coral Island turquoise shallows, Krabi limestone karsts, and night markets.',
@@ -817,11 +818,11 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     indicativeBudgetInr: '₹28,000 – ₹58,000 per person excluding flights (indicative estimate, subject to confirmation)',
     categories: ['Beach Holidays', 'Family Holidays', 'Honeymoon', 'Cultural Experiences'],
     attractions: [
-      { name: 'Coral Island (Koh Larn)', location: 'Off Pattaya', description: 'Speedboat getaway known for clear turquoise swimming coves and coral beaches.', theme: 'tropical-lagoon' },
-      { name: 'Phi Phi & Krabi Limestone Islands', location: 'Andaman Coast', description: 'Towering karst cliffs rising from emerald lagoons and soft white sandbars.', theme: 'island-cliff' },
-      { name: 'Bangkok Golden Temple Circuit', location: 'Bangkok', description: 'Wat Traimit Golden Buddha and Wat Pho reclining marble sanctuaries.', theme: 'temple-gopuram' },
-      { name: 'Chao Phraya River Dinner Cruise', location: 'Bangkok', description: 'Illuminated riverside landmarks viewed gently from an evening dining deck.', theme: 'cruise-holidays' as ScenicTheme },
-    ].map((a) => ({ ...a, theme: (a.theme === ('cruise-holidays' as ScenicTheme) ? 'city-skyline' : a.theme) as ScenicTheme })),
+      { name: 'Coral Island (Koh Larn)', location: 'Off Pattaya', description: 'Speedboat getaway known for clear turquoise swimming coves and coral beaches.', theme: 'tropical-lagoon', image: '/assets/aistudio/image_c9525e66.png' },
+      { name: 'Phi Phi & Krabi Limestone Islands', location: 'Andaman Coast', description: 'Towering karst cliffs rising from emerald lagoons and soft white sandbars.', theme: 'island-cliff', image: '/assets/aistudio/image_99a8727f.png' },
+      { name: 'Bangkok Golden Temple Circuit', location: 'Bangkok', description: 'Wat Traimit Golden Buddha and Wat Pho reclining marble sanctuaries.', theme: 'temple-gopuram', image: '/assets/aistudio/image_18670579.png' },
+      { name: 'Chao Phraya River Dinner Cruise', location: 'Bangkok', description: 'Illuminated riverside landmarks viewed gently from an evening dining deck.', theme: 'city-skyline', image: '/assets/aistudio/image_bfe0f117.png' },
+    ],
     thingsToDo: [
       { title: 'Coral Island Speedboat Excursion', category: 'Beach Holidays', detail: 'Morning boat ride from Pattaya pier for beach relaxation and water sports.' },
       { title: 'Safari World & Marine Park', category: 'Family Holidays', detail: 'Full-day drive-through wildlife reserve and family entertainment shows near Bangkok.' },
@@ -851,6 +852,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Confirmed per package selection',
           overnight: 'Pattaya',
           theme: 'coastal-palm',
+          image: '/assets/aistudio/image_f73f65f3.png',
         },
         {
           day: 2,
@@ -864,6 +866,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Breakfast & island lunch if package-inclusive',
           overnight: 'Pattaya',
           theme: 'tropical-lagoon',
+          image: '/assets/aistudio/image_c9525e66.png',
         },
         {
           day: 3,
@@ -877,6 +880,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Breakfast per hotel plan',
           overnight: 'Bangkok',
           theme: 'temple-gopuram',
+          image: '/assets/aistudio/image_18670579.png',
         },
         {
           day: 4,
@@ -890,6 +894,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Breakfast + park lunch if selected',
           overnight: 'Bangkok',
           theme: 'city-skyline',
+          image: '/assets/aistudio/image_89872889.png',
         },
         {
           day: 5,
@@ -902,6 +907,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Breakfast per hotel plan',
           overnight: 'Departure',
           theme: 'city-skyline',
+          image: '/assets/aistudio/image_61923da2.png',
         },
       ],
     },

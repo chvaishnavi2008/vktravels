@@ -97,7 +97,12 @@ export const PackagesPage: React.FC = () => {
           <p className="mt-2 text-xs leading-relaxed text-[#4A6274]">
             {pkg.shortDescription}
           </p>
-          <p className="mt-3 text-xs font-semibold text-[#087EAA]">
+          {pkg.accommodationSummary && (
+            <p className="mt-2 text-[11px] font-semibold text-[#073B5C]">
+              Stay: {pkg.accommodationSummary}
+            </p>
+          )}
+          <p className="mt-2.5 text-xs font-semibold text-[#087EAA]">
             {pkg.verifiedPriceInr ? `Starting ${pkg.verifiedPriceInr}` : 'Price on Enquiry · Custom Quote'}
           </p>
         </div>
@@ -107,7 +112,7 @@ export const PackagesPage: React.FC = () => {
             to={`/packages/${pkg.slug}`}
             className="inline-flex min-h-[42px] items-center justify-center rounded-md bg-[#073B5C] px-3 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 hover:bg-[#087EAA] transition-colors"
           >
-            View Itinerary
+            View Details
           </Link>
           <a
             href={getPackageWhatsAppUrl(pkg.title, pkg.durationLabel)}

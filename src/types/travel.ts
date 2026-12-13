@@ -106,12 +106,18 @@ export interface HolidayPackage {
   paletteSeed: number;
   highlights: string[];
   mealsAndStayNote: string;
+  accommodationSummary?: string;
   inclusions: string[];
   exclusions: string[];
   visaInfo?: string;
   importantInfo: string[];
   paymentPolicy: string;
+  paymentPolicyPoints?: string[];
   cancellationPolicy: string;
+  cancellationPolicyPoints?: string[];
+  seoTitle?: string;
+  seoDescription?: string;
+  whatsappMessage?: string;
   days: DayItineraryItem[];
   featured?: boolean;
 }
@@ -141,6 +147,7 @@ export interface ExperienceItem {
   categoryFilter?: TravelCategory;
   subtitle: string;
   description: string;
+  photo?: string;
   scenicTheme: ScenicTheme;
   paletteSeed: number;
   recommendedSlugs: string[];

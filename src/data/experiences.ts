@@ -8,6 +8,7 @@ export const TRAVEL_EXPERIENCES: ExperienceItem[] = [
     subtitle: 'Misty valleys, tea slopes & alpine air',
     description:
       'Escape the plains into cool forested ridges from Araku Valley, Ooty, and Munnar to Shimla, Manali, and Nuwara Eliya.',
+    photo: '/assets/aistudio/image_1150768d.png',
     scenicTheme: 'eastern-ghats',
     paletteSeed: 1,
     recommendedSlugs: ['araku-valley', 'ooty', 'munnar', 'kodaikanal', 'manali'],
@@ -19,6 +20,7 @@ export const TRAVEL_EXPERIENCES: ExperienceItem[] = [
     subtitle: 'Coral lagoons, crescent bays & golden shores',
     description:
       'Sunlit coastal getaways spanning Andaman’s white sands, Goa’s coves, Varkala cliffs, Bali, and the Maldives.',
+    photo: '/assets/aistudio/image_b35a842f.png',
     scenicTheme: 'tropical-lagoon',
     paletteSeed: 5,
     recommendedSlugs: ['andaman', 'baga', 'palolem', 'varkala', 'maldives'],
@@ -30,6 +32,7 @@ export const TRAVEL_EXPERIENCES: ExperienceItem[] = [
     subtitle: 'Citadels, stone ruins & royal palaces',
     description:
       'Walk through centuries of living stone architecture across Hampi, Jaipur, Udaipur, Agra, Delhi, and Sri Lanka.',
+    photo: '/assets/aistudio/image_8c876223.png',
     scenicTheme: 'heritage-ruins',
     paletteSeed: 22,
     recommendedSlugs: ['hampi', 'jaipur', 'udaipur', 'agra', 'mysore'],
@@ -41,6 +44,7 @@ export const TRAVEL_EXPERIENCES: ExperienceItem[] = [
     subtitle: 'Sacred hill shrines & timeless ghats',
     description:
       'Thoughtfully paced pilgrimage journeys rooted in Tirupati and extending to Rameswaram, Madurai, Varanasi, Kedarnath, and Pashupatinath.',
+    photo: '/assets/aistudio/image_45c75e3a.png',
     scenicTheme: 'temple-gopuram',
     paletteSeed: 2,
     recommendedSlugs: ['tirupati', 'rameswaram', 'madurai', 'varanasi', 'nepal'],
@@ -52,6 +56,7 @@ export const TRAVEL_EXPERIENCES: ExperienceItem[] = [
     subtitle: 'High passes, canyons & island waters',
     description:
       'Road expeditions and active trails across Ladakh, Spiti, Gandikota canyon, Rishikesh rapids, and Dubai red dunes.',
+    photo: '/assets/aistudio/image_19de0005.png',
     scenicTheme: 'himalayan-peaks',
     paletteSeed: 25,
     recommendedSlugs: ['leh', 'spiti', 'gandikota', 'rishikesh', 'dubai'],
@@ -63,6 +68,7 @@ export const TRAVEL_EXPERIENCES: ExperienceItem[] = [
     subtitle: 'Forested reserves & grassland safaris',
     description:
       'Explore biodiversity corridors from Periyar and Wayanad in the Western Ghats to Assam, Madhya Pradesh, and Chitwan.',
+    photo: '/assets/aistudio/image_ae8fbc99.png',
     scenicTheme: 'waterfall-mist',
     paletteSeed: 28,
     recommendedSlugs: ['kerala', 'wayanad', 'assam', 'madhya-pradesh', 'nepal'],

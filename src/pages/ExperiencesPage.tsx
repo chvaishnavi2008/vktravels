@@ -35,6 +35,7 @@ export const ExperiencesPage: React.FC = () => {
               >
                 <div>
                   <ScenicVisual
+                    imageSrc={exp.photo}
                     alt={exp.title}
                     theme={exp.scenicTheme}
                     seed={exp.paletteSeed}

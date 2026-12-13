@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import {
   ArrowLeft,
@@ -12,15 +12,50 @@ import {
   ChevronUp,
   Info,
   FileCheck,
+  BedDouble,
+  CalendarCheck,
 } from 'lucide-react';
 import { HOLIDAY_PACKAGES, getPackageBySlug } from '../data/packages';
 import { ScenicVisual } from '../components/ScenicVisual';
-import { VK_CALL_URL, VK_PHONE_DISPLAY, getPackageWhatsAppUrl } from '../utils/whatsapp';
+import {
+  VK_CALL_URL,
+  VK_PHONE_DISPLAY,
+  buildWhatsAppUrl,
+  getPackageWhatsAppUrl,
+} from '../utils/whatsapp';
 
 export const PackageDetailPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
   const pkg = getPackageBySlug(slug);
-  const [openPolicy, setOpenPolicy] = useState<'payment' | 'cancellation' | null>(null);
+  const [openDays, setOpenDays] = useState<number[]>([1]);
+  const [openPayment, setOpenPayment] = useState(true);
+  const [openCancellation, setOpenCancellation] = useState(false);
+
+  // Reset accordion state & sync page title/meta description per package route
+  useEffect(() => {
+    setOpenDays([1]);
+    setOpenPayment(true);
+    setOpenCancellation(false);
+
+    if (!pkg) return;
+
+    const prevTitle = document.title;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    const prevDesc = metaDesc?.getAttribute('content') || '';
+
+    document.title = pkg.seoTitle || `${pkg.title} (${pkg.durationLabel}) | VK Travels`;
+    if (metaDesc) {
+      metaDesc.setAttribute(
+        'content',
+        pkg.seoDescription || `${pkg.title} — ${pkg.shortDescription}`
+      );
+    }
+
+    return () => {
+      document.title = prevTitle;
+      if (metaDesc && prevDesc) metaDesc.setAttribute('content', prevDesc);
+    };
+  }, [pkg]);
 
   if (!pkg) {
     return (
@@ -66,7 +101,7 @@ export const PackageDetailPage: React.FC = () => {
             priority
             className="h-full w-full"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#052A42]/92 via-[#052A42]/55 to-[#052A42]/30" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#052A42]/80 via-[#052A42]/32 to-[#052A42]/18" />
         </div>
 
         <div className="relative z-10 mx-auto w-full max-w-[1360px] px-5 lg:px-8 text-[#F7FAFC]">
@@ -85,11 +120,17 @@ export const PackageDetailPage: React.FC = () => {
             {pkg.title}
           </h1>
 
-          <div className="mt-4 flex flex-wrap items-center gap-5 text-sm text-[#F7FAFC]/90">
+          <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-[#F7FAFC]/90">
             <span className="inline-flex items-center gap-2 font-mono">
               <Clock className="h-4 w-4 text-[#F5B84B]" aria-hidden="true" />
               {pkg.durationLabel}
             </span>
+            {pkg.accommodationSummary && (
+              <span className="inline-flex items-center gap-2">
+                <BedDouble className="h-4 w-4 text-[#F5B84B]" aria-hidden="true" />
+                {pkg.accommodationSummary}
+              </span>
+            )}
             <Link
               to={`/destinations/${pkg.destinationSlug}`}
               className="inline-flex items-center gap-1.5 hover:text-[#F5B84B] underline-offset-4 hover:underline"
@@ -145,53 +186,99 @@ export const PackageDetailPage: React.FC = () => {
               </ul>
             </section>
 
-            {/* Day-Wise Editorial Timeline */}
+            {/* Day-Wise Expandable Accordion Itinerary */}
             <section className="rounded-xl border border-[#073B5C]/12 bg-white p-6 md:p-8">
-              <p className="text-xs font-semibold uppercase tracking-wider text-[#FF762E]">
-                Day-by-Day Brochure
-              </p>
-              <h2 className="mt-1 font-display text-3xl font-semibold text-[#073B5C]">
-                Detailed Itinerary ({pkg.durationLabel})
-              </h2>
+              <div className="flex flex-wrap items-end justify-between gap-3">
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-wider text-[#FF762E]">
+                    Day-by-Day Brochure
+                  </p>
+                  <h2 className="mt-1 font-display text-3xl font-semibold text-[#073B5C]">
+                    Detailed Itinerary ({pkg.durationLabel})
+                  </h2>
+                </div>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setOpenDays(
+                      openDays.length === pkg.days.length
+                        ? []
+                        : pkg.days.map((d) => d.day)
+                    )
+                  }
+                  className="text-xs font-semibold text-[#087EAA] hover:text-[#FF762E] transition-colors"
+                >
+                  {openDays.length === pkg.days.length ? 'Collapse All Days' : 'Expand All Days'}
+                </button>
+              </div>
 
-              <div className="mt-6 space-y-6">
-                {pkg.days.map((day) => (
-                  <div
-                    key={day.day}
-                    className="grid gap-5 border-b border-[#073B5C]/10 pb-6 last:border-b-0 last:pb-0 md:grid-cols-12"
-                  >
-                    <div className="md:col-span-2">
-                      <span className="font-mono text-xs font-semibold uppercase tracking-wider text-[#FF762E]">
-                        Day {String(day.day).padStart(2, '0')}
-                      </span>
+              <div className="mt-6 space-y-3">
+                {pkg.days.map((day) => {
+                  const isOpen = openDays.includes(day.day);
+                  return (
+                    <div
+                      key={day.day}
+                      className="overflow-hidden rounded-xl border border-[#073B5C]/12 bg-[#F7FAFC]/50"
+                    >
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setOpenDays((prev) =>
+                            prev.includes(day.day)
+                              ? prev.filter((d) => d !== day.day)
+                              : [...prev, day.day]
+                          )
+                        }
+                        aria-expanded={isOpen}
+                        className="flex w-full items-center justify-between gap-4 bg-white px-5 py-4 text-left hover:bg-[#EAF5FA]/45 transition-colors"
+                      >
+                        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+                          <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#FF762E]">
+                            Day {String(day.day).padStart(2, '0')}
+                          </span>
+                          <h3 className="font-display text-xl font-semibold text-[#073B5C] sm:text-2xl">
+                            {day.title}
+                          </h3>
+                        </div>
+                        {isOpen ? (
+                          <ChevronUp className="h-4 w-4 shrink-0 text-[#073B5C]" aria-hidden="true" />
+                        ) : (
+                          <ChevronDown className="h-4 w-4 shrink-0 text-[#073B5C]" aria-hidden="true" />
+                        )}
+                      </button>
+
+                      {isOpen && (
+                        <div className="grid gap-5 border-t border-[#073B5C]/10 bg-white p-5 md:grid-cols-12">
+                          <div className="md:col-span-8 space-y-3">
+                            <p className="text-xs font-medium text-[#087EAA]">{day.placesCovered}</p>
+                            <ul className="space-y-1.5 text-sm leading-relaxed text-[#172B3A]">
+                              {day.activities.map((a, idx) => (
+                                <li key={idx} className="flex items-start gap-2">
+                                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#FF762E]" aria-hidden="true" />
+                                  <span>{a}</span>
+                                </li>
+                              ))}
+                            </ul>
+                            <div className="grid gap-1.5 pt-2 text-xs text-[#4A6274] sm:grid-cols-3 border-t border-[#073B5C]/8">
+                              <p><strong className="text-[#073B5C] block">Transfer</strong>{day.travelInfo}</p>
+                              <p><strong className="text-[#073B5C] block">Meals</strong>{day.meals}</p>
+                              <p><strong className="text-[#073B5C] block">Overnight</strong>{day.overnight}</p>
+                            </div>
+                          </div>
+                          <div className="md:col-span-4">
+                            <ScenicVisual
+                              imageSrc={day.image}
+                              alt={`Day ${day.day}: ${day.title} — ${pkg.destinationName}`}
+                              theme={day.theme}
+                              seed={pkg.paletteSeed + day.day}
+                              className="aspect-[4/3] w-full rounded-lg"
+                            />
+                          </div>
+                        </div>
+                      )}
                     </div>
-                    <div className="md:col-span-7 space-y-2.5">
-                      <h3 className="font-display text-2xl font-semibold text-[#073B5C]">
-                        {day.title}
-                      </h3>
-                      <p className="text-xs font-medium text-[#4A6274]">{day.placesCovered}</p>
-                      <ul className="space-y-1.5 text-sm text-[#172B3A]">
-                        {day.activities.map((a, idx) => (
-                          <li key={idx}>• {a}</li>
-                        ))}
-                      </ul>
-                      <div className="pt-2 text-xs text-[#4A6274] space-y-1">
-                        <p><strong className="text-[#172B3A]">Transfer:</strong> {day.travelInfo}</p>
-                        <p><strong className="text-[#172B3A]">Meals:</strong> {day.meals}</p>
-                        <p><strong className="text-[#172B3A]">Overnight:</strong> {day.overnight}</p>
-                      </div>
-                    </div>
-                    <div className="md:col-span-3">
-                      <ScenicVisual
-                        imageSrc={day.image}
-                        alt={`Day ${day.day}: ${day.title}`}
-                        theme={day.theme}
-                        seed={pkg.paletteSeed + day.day}
-                        className="aspect-[4/3] w-full rounded-lg"
-                      />
-                    </div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </section>
 
@@ -264,54 +351,121 @@ export const PackageDetailPage: React.FC = () => {
 
             {/* Expandable Payment & Cancellation Policies */}
             <section className="space-y-3">
-              <div className="rounded-xl border border-[#073B5C]/12 bg-white">
+              <div className="overflow-hidden rounded-xl border border-[#073B5C]/12 bg-white">
                 <button
                   type="button"
-                  onClick={() =>
-                    setOpenPolicy(openPolicy === 'payment' ? null : 'payment')
-                  }
-                  aria-expanded={openPolicy === 'payment'}
-                  className="flex w-full items-center justify-between px-6 py-4 text-left"
+                  onClick={() => setOpenPayment((prev) => !prev)}
+                  aria-expanded={openPayment}
+                  className="flex w-full items-center justify-between px-6 py-4 text-left hover:bg-[#EAF5FA]/40 transition-colors"
                 >
                   <span className="font-display text-xl font-semibold text-[#073B5C]">
                     Payment Policy
                   </span>
-                  {openPolicy === 'payment' ? (
+                  {openPayment ? (
                     <ChevronUp className="h-4 w-4 text-[#073B5C]" aria-hidden="true" />
                   ) : (
                     <ChevronDown className="h-4 w-4 text-[#073B5C]" aria-hidden="true" />
                   )}
                 </button>
-                {openPolicy === 'payment' && (
+                {openPayment && (
                   <div className="border-t border-[#073B5C]/10 px-6 py-4 text-sm leading-relaxed text-[#4A6274]">
-                    {pkg.paymentPolicy}
+                    {pkg.paymentPolicyPoints ? (
+                      <ul className="space-y-2 text-[#172B3A]">
+                        {pkg.paymentPolicyPoints.map((pt) => (
+                          <li key={pt} className="flex items-start gap-2.5">
+                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#087EAA]" aria-hidden="true" />
+                            <span>{pt}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    ) : (
+                      pkg.paymentPolicy
+                    )}
                   </div>
                 )}
               </div>
 
-              <div className="rounded-xl border border-[#073B5C]/12 bg-white">
+              <div className="overflow-hidden rounded-xl border border-[#073B5C]/12 bg-white">
                 <button
                   type="button"
-                  onClick={() =>
-                    setOpenPolicy(openPolicy === 'cancellation' ? null : 'cancellation')
-                  }
-                  aria-expanded={openPolicy === 'cancellation'}
-                  className="flex w-full items-center justify-between px-6 py-4 text-left"
+                  onClick={() => setOpenCancellation((prev) => !prev)}
+                  aria-expanded={openCancellation}
+                  className="flex w-full items-center justify-between px-6 py-4 text-left hover:bg-[#EAF5FA]/40 transition-colors"
                 >
                   <span className="font-display text-xl font-semibold text-[#073B5C]">
-                    Cancellation & Refund Policy
+                    Refund & Cancellation Policy
                   </span>
-                  {openPolicy === 'cancellation' ? (
+                  {openCancellation ? (
                     <ChevronUp className="h-4 w-4 text-[#073B5C]" aria-hidden="true" />
                   ) : (
                     <ChevronDown className="h-4 w-4 text-[#073B5C]" aria-hidden="true" />
                   )}
                 </button>
-                {openPolicy === 'cancellation' && (
+                {openCancellation && (
                   <div className="border-t border-[#073B5C]/10 px-6 py-4 text-sm leading-relaxed text-[#4A6274]">
-                    {pkg.cancellationPolicy}
+                    {pkg.cancellationPolicyPoints ? (
+                      <ul className="space-y-2 text-[#172B3A]">
+                        {pkg.cancellationPolicyPoints.map((pt) => (
+                          <li key={pt} className="flex items-start gap-2.5">
+                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#FF762E]" aria-hidden="true" />
+                            <span>{pt}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    ) : (
+                      pkg.cancellationPolicy
+                    )}
                   </div>
                 )}
+              </div>
+            </section>
+
+            {/* Prominent Bottom Booking / Contact Section */}
+            <section
+              id="package-booking-section"
+              className="rounded-xl border border-[#073B5C]/15 bg-[#073B5C] p-6 md:p-8 text-[#F7FAFC]"
+            >
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#F5B84B]">
+                Ready to Plan Your Trip?
+              </p>
+              <h2 className="mt-1 font-display text-3xl font-semibold text-white">
+                Book {pkg.title}
+              </h2>
+              <p className="mt-2 max-w-2xl text-sm text-[#F7FAFC]/82">
+                Contact VK Travels directly for live availability, hotel tier options, flight assistance, and your official quotation.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <a
+                  href={buildWhatsAppUrl(
+                    `Hello VK Travels, I would like to book the ${pkg.title}. Please confirm availability and the official quotation.`
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg btn-primary-gradient px-6 py-3 text-sm font-semibold text-white"
+                >
+                  <CalendarCheck className="h-4 w-4" aria-hidden="true" />
+                  <span>Book This Package</span>
+                </a>
+                <a
+                  href={
+                    pkg.whatsappMessage
+                      ? buildWhatsAppUrl(pkg.whatsappMessage)
+                      : getPackageWhatsAppUrl(pkg.title, pkg.durationLabel)
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg border border-[#F5B84B]/60 bg-white/10 px-6 py-3 text-sm font-semibold text-white hover:bg-white/20 transition-colors"
+                >
+                  <MessageCircle className="h-4 w-4 text-[#F5B84B]" aria-hidden="true" />
+                  <span>WhatsApp Enquiry</span>
+                </a>
+                <a
+                  href={VK_CALL_URL}
+                  className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg border border-white/25 bg-white/10 px-6 py-3 text-sm font-semibold text-white hover:bg-white/20 transition-colors"
+                >
+                  <Phone className="h-4 w-4 text-[#F5B84B]" aria-hidden="true" />
+                  <span className="tabular-nums">Call Now · {VK_PHONE_DISPLAY}</span>
+                </a>
               </div>
             </section>
           </div>
@@ -331,26 +485,44 @@ export const PackageDetailPage: React.FC = () => {
 
               <div className="mt-5 space-y-2 border-t border-white/15 pt-5 text-xs text-[#F7FAFC]/85">
                 <p>· Duration: {pkg.durationLabel}</p>
+                {pkg.accommodationSummary && (
+                  <p>· Stay: {pkg.accommodationSummary}</p>
+                )}
                 <p>· Categories: {pkg.categories.join(', ')}</p>
                 <p>· Customizable departure city & hotel tier</p>
               </div>
 
-              <div className="mt-6 space-y-3">
+              <div className="mt-6 space-y-2.5">
                 <a
-                  href={getPackageWhatsAppUrl(pkg.title, pkg.durationLabel)}
+                  href={buildWhatsAppUrl(
+                    `Hello VK Travels, I would like to book the ${pkg.title}. Please confirm availability and the official quotation.`
+                  )}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-md btn-primary-gradient px-5 py-3 text-sm font-semibold text-white transition-colors"
+                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-lg btn-primary-gradient px-5 py-3 text-sm font-semibold text-white"
                 >
-                  <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                  <span>Enquire on WhatsApp</span>
+                  <CalendarCheck className="h-4 w-4" aria-hidden="true" />
+                  <span>Book This Package</span>
+                </a>
+                <a
+                  href={
+                    pkg.whatsappMessage
+                      ? buildWhatsAppUrl(pkg.whatsappMessage)
+                      : getPackageWhatsAppUrl(pkg.title, pkg.durationLabel)
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg border border-[#F5B84B]/55 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/20 transition-colors"
+                >
+                  <MessageCircle className="h-4 w-4 text-[#F5B84B]" aria-hidden="true" />
+                  <span>WhatsApp Enquiry</span>
                 </a>
                 <a
                   href={VK_CALL_URL}
-                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-md border border-white/25 bg-white/10 px-5 py-3 text-sm font-semibold text-white hover:bg-white/20 transition-colors"
+                  className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg border border-white/25 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/20 transition-colors"
                 >
                   <Phone className="h-4 w-4 text-[#F5B84B]" aria-hidden="true" />
-                  <span className="tabular-nums">Call {VK_PHONE_DISPLAY}</span>
+                  <span className="tabular-nums">Call Now · {VK_PHONE_DISPLAY}</span>
                 </a>
               </div>
             </div>

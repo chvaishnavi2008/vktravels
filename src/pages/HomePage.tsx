@@ -514,6 +514,7 @@ export const HomePage: React.FC = () => {
                 >
                   <div className="h-20 w-24 shrink-0 overflow-hidden rounded-lg">
                     <ScenicVisual
+                      imageSrc={exp.photo}
                       alt={exp.title}
                       theme={exp.scenicTheme}
                       seed={exp.paletteSeed}
