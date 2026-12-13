@@ -12,7 +12,6 @@ interface HeroSlide {
   titlePrefix: string;
   titleAccent: string;
   titleSuffix?: string;
-  accentColor?: 'gold' | 'orange';
   subtitle: string;
   packagesUrl: string;
   destinationUrl: string;
@@ -29,13 +28,12 @@ const HERO_SLIDES: HeroSlide[] = [
     destination: 'Tirupati',
     titlePrefix: 'Your Journey Begins with ',
     titleAccent: 'VK Travels.',
-    accentColor: 'gold',
     subtitle:
       'Discover sacred temple hills, tranquil lakes, and thoughtfully paced family journeys crafted from our Tirupati base.',
     packagesUrl: '/packages?scope=domestic&q=Tirupati',
     destinationUrl: '/destinations/tirupati',
-    imageSrc: '/src/assets/images/hero_vk_travels_1797001239374.jpg',
-    alt: 'Misty emerald South Indian hills with a tranquil reflective lake and temple gopuram at sunrise',
+    imageSrc: '/src/assets/images/hero_tirupati_bright_1797179002209.jpg',
+    alt: 'Vibrant sunlit South Indian hills near Tirupati with a crystal-blue reflective lake and carved temple gopuram under a clear blue sky',
     theme: 'temple-gopuram',
     seed: 1,
   },
@@ -45,9 +43,8 @@ const HERO_SLIDES: HeroSlide[] = [
     destination: 'Araku Valley',
     titlePrefix: 'Misty Ridges of ',
     titleAccent: 'Araku Valley.',
-    accentColor: 'gold',
     subtitle:
-      'Trace winding mountain roads past organic coffee estates, Borra Caves, and golden dawn valleys above Visakhapatnam.',
+      'Trace winding mountain roads past organic coffee estates, Borra Caves, and sunlit dawn valleys above Visakhapatnam.',
     packagesUrl: '/packages?scope=domestic&q=Araku',
     destinationUrl: '/destinations/araku-valley',
     imageSrc: '/src/assets/images/dest_araku_valley_1797001241262.jpg',
@@ -61,13 +58,12 @@ const HERO_SLIDES: HeroSlide[] = [
     destination: 'Kerala',
     titlePrefix: 'Serene Waters of ',
     titleAccent: 'Kerala.',
-    accentColor: 'orange',
     subtitle:
-      'Glide across emerald backwater canals aboard traditional wooden houseboats paired with misty Western Ghats tea slopes.',
+      'Glide across emerald backwater canals aboard traditional wooden houseboats paired with lush Western Ghats tea slopes.',
     packagesUrl: '/packages?scope=domestic&q=Kerala',
     destinationUrl: '/destinations/kerala',
-    imageSrc: '/src/assets/images/dest_kerala_backwaters_1797001242919.jpg',
-    alt: 'Traditional wooden kettuvallam houseboat gliding across calm Kerala backwaters at golden sunset',
+    imageSrc: '/src/assets/images/hero_kerala_daylight_1797179006029.jpg',
+    alt: 'Traditional wooden kettuvallam houseboat gliding across bright sunlit turquoise-blue Kerala backwaters bordered by vivid green palm trees',
     theme: 'coastal-palm',
     seed: 3,
   },
@@ -77,7 +73,6 @@ const HERO_SLIDES: HeroSlide[] = [
     destination: 'Singapore',
     titlePrefix: 'Iconic Horizons of ',
     titleAccent: 'Singapore.',
-    accentColor: 'gold',
     subtitle:
       'Experience Marina Bay twilight lights, Sentosa Island adventures, and multicultural heritage quarters with seamless planning.',
     packagesUrl: '/packages?scope=international&q=Singapore',
@@ -93,13 +88,12 @@ const HERO_SLIDES: HeroSlide[] = [
     destination: 'Bali',
     titlePrefix: 'Timeless Cliffs of ',
     titleAccent: 'Bali.',
-    accentColor: 'orange',
     subtitle:
-      'Unwind across dramatic Uluwatu ocean cliffs, emerald Ubud rice terraces, and warm tropical sunsets curated for couples and families.',
+      'Unwind across dramatic Uluwatu ocean cliffs, emerald Ubud rice terraces, and serene island coastlines curated for couples and families.',
     packagesUrl: '/packages?scope=international&q=Bali',
     destinationUrl: '/destinations/bali',
     imageSrc: '/src/assets/images/dest_bali_coast_1797001241830.jpg',
-    alt: 'Dramatic coastal stone cliff overlooking clear turquoise ocean waves in Bali at sunset',
+    alt: 'Dramatic coastal stone cliff overlooking clear turquoise ocean waves in Bali',
     theme: 'island-cliff',
     seed: 7,
   },
@@ -109,13 +103,12 @@ const HERO_SLIDES: HeroSlide[] = [
     destination: 'Andaman Islands',
     titlePrefix: 'Turquoise Lagoons of ',
     titleAccent: 'Andaman.',
-    accentColor: 'gold',
     subtitle:
-      'Sail between Havelock and Neil Island for powdery crescent beaches, coral reef shallows, and unhurried coastal calm.',
+      'Sail between Havelock and Neil Island for powdery crescent beaches, coral reef shallows, and sunlit coastal calm.',
     packagesUrl: '/packages?scope=domestic&q=Andaman',
     destinationUrl: '/destinations/andaman',
-    imageSrc: '/src/assets/images/hero_andaman_lagoon_1797069064508.jpg',
-    alt: 'Aerial view of a turquoise coral lagoon and white-sand crescent beach in the Andaman Islands at sunrise',
+    imageSrc: '/src/assets/images/hero_andaman_daylight_1797179005851.jpg',
+    alt: 'Bright sunlit aerial view of a luminous turquoise coral lagoon, white-sand crescent beach, and emerald rainforest hills in the Andaman Islands',
     theme: 'tropical-lagoon',
     seed: 5,
   },
@@ -196,7 +189,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
       }}
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
-      className="group relative min-h-[540px] sm:min-h-[580px] lg:min-h-[600px] xl:min-h-[630px] flex items-end pt-28 pb-28 sm:pb-32 md:items-center md:pb-24 overflow-hidden bg-[#413075]"
+      className="group relative min-h-[540px] sm:min-h-[580px] lg:min-h-[600px] xl:min-h-[630px] flex items-end pt-28 pb-28 sm:pb-32 md:items-center md:pb-24 overflow-hidden bg-[#35245F]"
     >
       {/* Background Slides — Smooth Compositor Crossfade with Subtle Drift */}
       <div className="absolute inset-0">
@@ -229,7 +222,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
                   onError={() =>
                     setFailedImages((prev) => ({ ...prev, [slide.id]: true }))
                   }
-                  className={`h-full w-full object-cover saturate-[1.14] contrast-[1.04] brightness-[1.03] transition-transform ease-out ${
+                  className={`h-full w-full object-cover saturate-[1.06] contrast-[1.03] brightness-[1.02] transition-transform ease-out ${
                     isActive
                       ? 'scale-[1.04] duration-[5500ms]'
                       : 'scale-100 duration-1000'
@@ -240,21 +233,21 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
           );
         })}
 
-        {/* Light Localized Navy Scrims — Keeps Photos Vibrant & Text Crisp */}
+        {/* Subtle Royal Purple / Navy Directional Gradient Scrim — Bright Natural Photos & Crisp Contrast */}
         <div
           className="absolute inset-0 z-[2]"
           style={{
             background:
-              'linear-gradient(95deg, rgba(44, 31, 82,0.68) 0%, rgba(65, 48, 117,0.36) 42%, rgba(65, 48, 117,0.08) 70%, rgba(65, 48, 117,0) 100%)',
+              'linear-gradient(95deg, rgba(53,36,95,0.72) 0%, rgba(53,36,95,0.44) 40%, rgba(8,126,170,0.12) 68%, rgba(8,126,170,0) 100%)',
           }}
           aria-hidden="true"
         />
         <div
-          className="absolute inset-x-0 top-0 z-[2] h-32 bg-gradient-to-b from-[#2C1F52]/38 via-[#413075]/14 to-transparent"
+          className="absolute inset-x-0 top-0 z-[2] h-28 bg-gradient-to-b from-[#35245F]/28 via-[#35245F]/10 to-transparent"
           aria-hidden="true"
         />
         <div
-          className="absolute inset-x-0 bottom-0 z-[2] h-36 bg-gradient-to-t from-[#2C1F52]/50 via-[#413075]/16 to-transparent"
+          className="absolute inset-x-0 bottom-0 z-[2] h-32 bg-gradient-to-t from-[#35245F]/42 via-[#35245F]/14 to-transparent"
           aria-hidden="true"
         />
       </div>
@@ -264,30 +257,24 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
         <div className="max-w-[740px]">
           <div key={currentSlide.id} aria-live="polite" aria-atomic="true" className="hero-copy-enter">
             <div className="inline-flex flex-col gap-1.5">
-              <p className="hero-text-shadow text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[#F2994A]">
+              <p className="hero-text-shadow text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[#E8D9A8]">
                 {currentSlide.kicker}
               </p>
               <span
                 aria-hidden="true"
-                className="h-[1.5px] w-28 bg-gradient-to-r from-[#E07536] via-[#F2994A] to-transparent"
+                className="h-[1.5px] w-28 bg-gradient-to-r from-[#E8D9A8] via-[#E8D9A8]/65 to-transparent"
               />
             </div>
 
-            <h1 className="hero-text-shadow mt-4 font-display text-[clamp(2.7rem,5.4vw,4.7rem)] font-bold leading-[1.03] tracking-[-0.015em] text-white">
+            <h1 className="hero-text-shadow mt-4 font-display text-[clamp(2.7rem,5.4vw,4.7rem)] font-bold leading-[1.03] tracking-[-0.015em] text-[#FFFFFF]">
               {currentSlide.titlePrefix}
-              <span
-                className={
-                  currentSlide.accentColor === 'orange'
-                    ? 'text-[#EE833C]'
-                    : 'text-[#F2994A]'
-                }
-              >
+              <span className="text-[#E8D9A8]">
                 {currentSlide.titleAccent}
               </span>
               {currentSlide.titleSuffix}
             </h1>
 
-            <p className="hero-text-shadow mt-4 max-w-xl text-[15px] leading-relaxed text-white/95 sm:text-base md:text-lg">
+            <p className="hero-text-shadow mt-4 max-w-xl text-[15px] leading-relaxed text-[#FFFFFF]/95 sm:text-base md:text-lg">
               {currentSlide.subtitle}
             </p>
           </div>
@@ -295,7 +282,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
           <div className="mt-7 flex flex-wrap items-center gap-3 sm:gap-3.5">
             <Link
               to={currentSlide.packagesUrl}
-              className="group/cta inline-flex min-h-[48px] items-center gap-2.5 rounded-full btn-primary-gradient px-7 py-3 text-sm font-bold text-white whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              className="group/cta inline-flex min-h-[48px] items-center gap-2.5 rounded-full btn-hero-ocean px-7 py-3 text-sm font-bold text-[#FFFFFF] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFFFFF]"
             >
               <span>Explore Packages</span>
               <ArrowRight
@@ -306,17 +293,17 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
             <button
               type="button"
               onClick={onPlanJourney}
-              className="inline-flex min-h-[48px] items-center gap-2 rounded-full hero-glass-btn px-6 py-3 text-sm font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F2994A]"
+              className="inline-flex min-h-[48px] items-center gap-2 rounded-full hero-glass-btn px-6 py-3 text-sm font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8D9A8]"
             >
-              <Calendar className="h-4 w-4 text-[#F2994A]" aria-hidden="true" />
+              <Calendar className="h-4 w-4 text-[#E8D9A8]" aria-hidden="true" />
               <span>Plan Your Journey</span>
             </button>
-            <span aria-hidden="true" className="hidden sm:inline-block h-7 w-px bg-white/30" />
+            <span aria-hidden="true" className="hidden sm:inline-block h-7 w-px bg-white/35" />
             <a
               href={VK_CALL_URL}
-              className="inline-flex min-h-[48px] items-center gap-2 rounded-full hero-glass-btn px-6 py-3 text-sm font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F2994A]"
+              className="inline-flex min-h-[48px] items-center gap-2 rounded-full hero-glass-btn px-6 py-3 text-sm font-semibold whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8D9A8]"
             >
-              <Phone className="h-4 w-4 text-[#EE833C]" aria-hidden="true" />
+              <Phone className="h-4 w-4 text-[#E8D9A8]" aria-hidden="true" />
               <span>Call Now</span>
             </a>
           </div>
@@ -328,7 +315,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
         type="button"
         onClick={goToPrev}
         aria-label="Previous destination slide"
-        className="hidden lg:inline-flex absolute left-5 top-1/2 z-20 -translate-y-1/2 h-11 w-11 items-center justify-center rounded-full border border-white/40 bg-[#2C1F52]/38 text-white backdrop-blur-md shadow-[0_6px_20px_rgba(44,31,82,0.28)] transition-all duration-200 hover:scale-105 hover:border-[#F2994A] hover:bg-[#413075]/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F2994A]"
+        className="hidden lg:inline-flex absolute left-5 top-1/2 z-20 -translate-y-1/2 h-11 w-11 items-center justify-center rounded-full border border-white/45 bg-[#35245F]/42 text-[#FFFFFF] backdrop-blur-md shadow-[0_6px_20px_rgba(53,36,95,0.28)] transition-all duration-200 hover:scale-105 hover:border-[#E8D9A8] hover:bg-[#35245F]/75 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8D9A8]"
       >
         <ChevronLeft className="h-5 w-5" aria-hidden="true" />
       </button>
@@ -336,7 +323,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
         type="button"
         onClick={goToNext}
         aria-label="Next destination slide"
-        className="hidden lg:inline-flex absolute right-5 top-1/2 z-20 -translate-y-1/2 h-11 w-11 items-center justify-center rounded-full border border-white/40 bg-[#2C1F52]/38 text-white backdrop-blur-md shadow-[0_6px_20px_rgba(44,31,82,0.28)] transition-all duration-200 hover:scale-105 hover:border-[#F2994A] hover:bg-[#413075]/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F2994A]"
+        className="hidden lg:inline-flex absolute right-5 top-1/2 z-20 -translate-y-1/2 h-11 w-11 items-center justify-center rounded-full border border-white/45 bg-[#35245F]/42 text-[#FFFFFF] backdrop-blur-md shadow-[0_6px_20px_rgba(53,36,95,0.28)] transition-all duration-200 hover:scale-105 hover:border-[#E8D9A8] hover:bg-[#35245F]/75 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8D9A8]"
       >
         <ChevronRight className="h-5 w-5" aria-hidden="true" />
       </button>
@@ -345,14 +332,14 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
       <div className="absolute inset-x-0 bottom-[64px] sm:bottom-[68px] z-20">
         <div className="mx-auto flex max-w-[1360px] items-center justify-between lg:justify-center gap-4 px-5 lg:px-8">
           {/* Quiet Slide Label on Tablet+ */}
-          <div className="hidden lg:flex absolute left-14 xl:left-16 items-center gap-2.5 text-xs text-white/90 hero-text-shadow">
-            <span className="font-mono tabular-nums text-[#F2994A] font-semibold">
+          <div className="hidden lg:flex absolute left-14 xl:left-16 items-center gap-2.5 text-xs text-white/95 hero-text-shadow">
+            <span className="font-mono tabular-nums text-[#E8D9A8] font-semibold">
               {String(activeIndex + 1).padStart(2, '0')} / {String(totalSlides).padStart(2, '0')}
             </span>
             <span aria-hidden="true" className="h-3 w-px bg-white/40" />
             <Link
               to={currentSlide.destinationUrl}
-              className="font-medium hover:text-[#F2994A] transition-colors"
+              className="font-medium hover:text-[#E8D9A8] transition-colors"
             >
               {currentSlide.destination}
             </Link>
@@ -370,9 +357,9 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
                   aria-selected={isActive}
                   aria-label={`Show slide ${index + 1}: ${slide.destination}`}
                   onClick={() => goToSlide(index)}
-                  className={`h-2.5 rounded-full transition-all duration-300 shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F2994A] ${
+                  className={`h-2.5 rounded-full transition-all duration-300 shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8D9A8] ${
                     isActive
-                      ? 'w-7 bg-gradient-to-r from-[#E07536] to-[#F2994A]'
+                      ? 'w-7 bg-[#E8D9A8]'
                       : 'w-2.5 bg-white/65 hover:bg-white'
                   }`}
                 />
@@ -386,7 +373,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
               type="button"
               onClick={goToPrev}
               aria-label="Previous destination slide"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-[#2C1F52]/45 text-white backdrop-blur-md transition-colors hover:border-[#F2994A]"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/45 bg-[#35245F]/48 text-[#FFFFFF] backdrop-blur-md transition-colors hover:border-[#E8D9A8]"
             >
               <ChevronLeft className="h-4 w-4" aria-hidden="true" />
             </button>
@@ -394,7 +381,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
               type="button"
               onClick={goToNext}
               aria-label="Next destination slide"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-[#2C1F52]/45 text-white backdrop-blur-md transition-colors hover:border-[#F2994A]"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/45 bg-[#35245F]/48 text-[#FFFFFF] backdrop-blur-md transition-colors hover:border-[#E8D9A8]"
             >
               <ChevronRight className="h-4 w-4" aria-hidden="true" />
             </button>

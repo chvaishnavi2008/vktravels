@@ -98,11 +98,11 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
     <section
       id={id}
       aria-labelledby="custom-planner-heading"
-      className="rounded-xl bg-[#413075] p-6 text-[#F7F8FC] md:p-10"
+      className="rounded-xl bg-[#35245F] p-6 text-[#F5F8FC] md:p-10"
     >
       <div className="grid gap-8 lg:grid-cols-12 lg:items-start">
         <div className="lg:col-span-5">
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#F2994A]">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#E8D9A8]">
             Custom Journey Planner
           </p>
           <h2
@@ -113,22 +113,22 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
               ? `Plan Your Trip to ${defaultDestination}`
               : 'Plan Your Custom Journey'}
           </h2>
-          <p className="mt-3 text-sm leading-relaxed text-[#F7F8FC]/80 md:text-base">
+          <p className="mt-3 text-sm leading-relaxed text-[#F5F8FC]/80 md:text-base">
             Tell us your travel preferences and let VK Travels help plan your journey. Every enquiry connects directly with our Tirupati travel desk—no automated bookings or hidden fees.
           </p>
 
-          <div className="mt-8 space-y-3 border-t border-white/15 pt-6 text-sm text-[#F7F8FC]/85">
+          <div className="mt-8 space-y-3 border-t border-white/15 pt-6 text-sm text-[#F5F8FC]/85">
             <p>· Flexible departure cities (Tirupati, Chennai, Bengaluru, Hyderabad & pan-India)</p>
             <p>· Choice of hotel category, meal plan, and private cab or flight connections</p>
             <p>· Direct WhatsApp confirmation before any reservation is finalized</p>
           </div>
         </div>
 
-        <div className="lg:col-span-7 rounded-xl bg-[#F7F8FC] p-5 text-[#241C40] md:p-7">
+        <div className="lg:col-span-7 rounded-xl bg-[#F5F8FC] p-5 text-[#25243A] md:p-7">
           <form onSubmit={handleSubmit} noValidate className="space-y-4">
             <div className="grid gap-4 sm:grid-cols-2">
               <div>
-                <label htmlFor={`${id}-name`} className="block text-xs font-semibold text-[#413075]">
+                <label htmlFor={`${id}-name`} className="block text-xs font-semibold text-[#35245F]">
                   Customer Name *
                 </label>
                 <input
@@ -137,13 +137,13 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="Your full name"
-                  className="mt-1.5 w-full rounded-md border border-[#413075]/20 bg-white px-3.5 py-2.5 text-sm text-[#241C40] focus:border-[#E07536] focus:outline-none"
+                  className="mt-1.5 w-full rounded-md border border-[#35245F]/20 bg-white px-3.5 py-2.5 text-sm text-[#25243A] focus:border-[#087EAA] focus:outline-none"
                 />
                 {errors.name && <p className="mt-1 text-xs text-red-700">{errors.name}</p>}
               </div>
 
               <div>
-                <label htmlFor={`${id}-phone`} className="block text-xs font-semibold text-[#413075]">
+                <label htmlFor={`${id}-phone`} className="block text-xs font-semibold text-[#35245F]">
                   Phone Number *
                 </label>
                 <input
@@ -152,7 +152,7 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="+91 98XXXXXXXX"
-                  className="mt-1.5 w-full rounded-md border border-[#413075]/20 bg-white px-3.5 py-2.5 text-sm text-[#241C40] focus:border-[#E07536] focus:outline-none"
+                  className="mt-1.5 w-full rounded-md border border-[#35245F]/20 bg-white px-3.5 py-2.5 text-sm text-[#25243A] focus:border-[#087EAA] focus:outline-none"
                 />
                 {errors.phone && <p className="mt-1 text-xs text-red-700">{errors.phone}</p>}
               </div>
@@ -160,7 +160,7 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
 
             <div className="grid gap-4 sm:grid-cols-2">
               <div>
-                <label htmlFor={`${id}-email`} className="block text-xs font-semibold text-[#413075]">
+                <label htmlFor={`${id}-email`} className="block text-xs font-semibold text-[#35245F]">
                   Email Address *
                 </label>
                 <input
@@ -169,13 +169,13 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="name@example.com"
-                  className="mt-1.5 w-full rounded-md border border-[#413075]/20 bg-white px-3.5 py-2.5 text-sm text-[#241C40] focus:border-[#E07536] focus:outline-none"
+                  className="mt-1.5 w-full rounded-md border border-[#35245F]/20 bg-white px-3.5 py-2.5 text-sm text-[#25243A] focus:border-[#087EAA] focus:outline-none"
                 />
                 {errors.email && <p className="mt-1 text-xs text-red-700">{errors.email}</p>}
               </div>
 
               <div>
-                <label htmlFor={`${id}-dest`} className="block text-xs font-semibold text-[#413075]">
+                <label htmlFor={`${id}-dest`} className="block text-xs font-semibold text-[#35245F]">
                   Destination *
                 </label>
                 <input
@@ -184,7 +184,7 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
                   value={destination}
                   onChange={(e) => setDestination(e.target.value)}
                   placeholder="e.g., Araku Valley, Singapore, Kerala"
-                  className="mt-1.5 w-full rounded-md border border-[#413075]/20 bg-white px-3.5 py-2.5 text-sm text-[#241C40] focus:border-[#E07536] focus:outline-none"
+                  className="mt-1.5 w-full rounded-md border border-[#35245F]/20 bg-white px-3.5 py-2.5 text-sm text-[#25243A] focus:border-[#087EAA] focus:outline-none"
                 />
                 {errors.destination && <p className="mt-1 text-xs text-red-700">{errors.destination}</p>}
               </div>
@@ -192,7 +192,7 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
 
             <div className="grid gap-4 sm:grid-cols-2">
               <div>
-                <label htmlFor={`${id}-dates`} className="block text-xs font-semibold text-[#413075]">
+                <label htmlFor={`${id}-dates`} className="block text-xs font-semibold text-[#35245F]">
                   Preferred Travel Dates *
                 </label>
                 <input
@@ -201,13 +201,13 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
                   value={travelDates}
                   onChange={(e) => setTravelDates(e.target.value)}
                   placeholder="e.g., 18–22 Dec or January"
-                  className="mt-1.5 w-full rounded-md border border-[#413075]/20 bg-white px-3.5 py-2.5 text-sm text-[#241C40] focus:border-[#E07536] focus:outline-none"
+                  className="mt-1.5 w-full rounded-md border border-[#35245F]/20 bg-white px-3.5 py-2.5 text-sm text-[#25243A] focus:border-[#087EAA] focus:outline-none"
                 />
                 {errors.travelDates && <p className="mt-1 text-xs text-red-700">{errors.travelDates}</p>}
               </div>
 
               <div>
-                <label htmlFor={`${id}-travellers`} className="block text-xs font-semibold text-[#413075]">
+                <label htmlFor={`${id}-travellers`} className="block text-xs font-semibold text-[#35245F]">
                   Number of Travellers *
                 </label>
                 <input
@@ -217,7 +217,7 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
                   max={60}
                   value={travellers}
                   onChange={(e) => setTravellers(e.target.value)}
-                  className="mt-1.5 w-full rounded-md border border-[#413075]/20 bg-white px-3.5 py-2.5 text-sm tabular-nums text-[#241C40] focus:border-[#E07536] focus:outline-none"
+                  className="mt-1.5 w-full rounded-md border border-[#35245F]/20 bg-white px-3.5 py-2.5 text-sm tabular-nums text-[#25243A] focus:border-[#087EAA] focus:outline-none"
                 />
                 {errors.travellers && <p className="mt-1 text-xs text-red-700">{errors.travellers}</p>}
               </div>
@@ -225,14 +225,14 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
 
             <div className="grid gap-4 sm:grid-cols-2">
               <div>
-                <label htmlFor={`${id}-budget`} className="block text-xs font-semibold text-[#413075]">
+                <label htmlFor={`${id}-budget`} className="block text-xs font-semibold text-[#35245F]">
                   Budget Range (INR)
                 </label>
                 <select
                   id={`${id}-budget`}
                   value={budget}
                   onChange={(e) => setBudget(e.target.value)}
-                  className="mt-1.5 w-full rounded-md border border-[#413075]/20 bg-white px-3.5 py-2.5 text-sm text-[#241C40] focus:border-[#E07536] focus:outline-none"
+                  className="mt-1.5 w-full rounded-md border border-[#35245F]/20 bg-white px-3.5 py-2.5 text-sm text-[#25243A] focus:border-[#087EAA] focus:outline-none"
                 >
                   {BUDGET_OPTIONS.map((opt) => (
                     <option key={opt} value={opt}>
@@ -243,14 +243,14 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
               </div>
 
               <div>
-                <label htmlFor={`${id}-category`} className="block text-xs font-semibold text-[#413075]">
+                <label htmlFor={`${id}-category`} className="block text-xs font-semibold text-[#35245F]">
                   Travel Category
                 </label>
                 <select
                   id={`${id}-category`}
                   value={category}
                   onChange={(e) => setCategory(e.target.value as TravelCategory)}
-                  className="mt-1.5 w-full rounded-md border border-[#413075]/20 bg-white px-3.5 py-2.5 text-sm text-[#241C40] focus:border-[#E07536] focus:outline-none"
+                  className="mt-1.5 w-full rounded-md border border-[#35245F]/20 bg-white px-3.5 py-2.5 text-sm text-[#25243A] focus:border-[#087EAA] focus:outline-none"
                 >
                   {CATEGORIES.map((cat) => (
                     <option key={cat} value={cat}>
@@ -262,7 +262,7 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
             </div>
 
             <div>
-              <label htmlFor={`${id}-req`} className="block text-xs font-semibold text-[#413075]">
+              <label htmlFor={`${id}-req`} className="block text-xs font-semibold text-[#35245F]">
                 Special Requirements
               </label>
               <textarea
@@ -271,7 +271,7 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
                 value={requirements}
                 onChange={(e) => setRequirements(e.target.value)}
                 placeholder="Hotel preference, pickup point (e.g. Tirupati / Chennai / Hyderabad), vegetarian meals, senior citizen pace..."
-                className="mt-1.5 w-full rounded-md border border-[#413075]/20 bg-white px-3.5 py-2.5 text-sm text-[#241C40] focus:border-[#E07536] focus:outline-none"
+                className="mt-1.5 w-full rounded-md border border-[#35245F]/20 bg-white px-3.5 py-2.5 text-sm text-[#25243A] focus:border-[#087EAA] focus:outline-none"
               />
             </div>
 
@@ -284,28 +284,28 @@ export const CustomJourneyPlanner: React.FC<CustomJourneyPlannerProps> = ({
 
             <button
               type="submit"
-              className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-md btn-primary-gradient px-6 py-3 text-sm font-semibold text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E07536]"
+              className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-md btn-primary-gradient px-6 py-3 text-sm font-semibold text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#087EAA]"
             >
               <MessageCircle className="h-4 w-4" aria-hidden="true" />
               <span>Request Custom Itinerary</span>
             </button>
 
             {preparedUrl && (
-              <div className="rounded-lg border border-[#1F5D9A]/25 bg-[#1F5D9A]/8 p-4 text-sm text-[#241C40]">
+              <div className="rounded-lg border border-[#087EAA]/25 bg-[#087EAA]/8 p-4 text-sm text-[#25243A]">
                 <div className="flex items-start gap-2.5">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1F5D9A]" aria-hidden="true" />
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
                   <div className="space-y-2">
-                    <p className="font-semibold text-[#413075]">
+                    <p className="font-semibold text-[#35245F]">
                       Your enquiry summary is ready for WhatsApp.
                     </p>
-                    <p className="text-xs leading-relaxed text-[#565270]">
+                    <p className="text-xs leading-relaxed text-[#54526D]">
                       Sending this message opens a direct chat with VK Travels (+91 8977675136). Availability and quotations are confirmed directly by our team—no booking is finalized until you approve.
                     </p>
                     <a
                       href={preparedUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-[42px] items-center gap-2 rounded-md bg-[#1F5D9A] px-4 py-2 text-xs font-semibold text-white hover:bg-[#413075] transition-colors"
+                      className="inline-flex min-h-[42px] items-center gap-2 rounded-md bg-[#087EAA] px-4 py-2 text-xs font-semibold text-white hover:bg-[#35245F] transition-colors"
                     >
                       <MessageCircle className="h-4 w-4" aria-hidden="true" />
                       <span>Send Enquiry on WhatsApp</span>

@@ -37,7 +37,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
-      <div className="flex min-h-screen flex-col bg-[#F7F8FC] text-[#241C40]">
+      <div className="flex min-h-screen flex-col bg-[#F5F8FC] text-[#25243A]">
         <Navbar />
         <main className="flex-1">
           <Routes>

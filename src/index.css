@@ -1,21 +1,19 @@
 @import "tailwindcss";
 
 :root {
-  --vk-navy: #413075;
-  --vk-navy-deep: #2C1F52;
-  --vk-purple: #413075;
-  --vk-purple-deep: #2C1F52;
-  --vk-ocean: #1F5D9A;
-  --vk-ocean-light: #5298C4;
-  --vk-orange: #E07536;
-  --vk-orange-end: #F2994A;
-  --vk-orange-hover: #C86124;
-  --vk-gold: #F2994A;
-  --vk-cloud: #F7F8FC;
+  --vk-purple: #35245F;
+  --vk-purple-deep: #241843;
+  --vk-navy: #35245F;
+  --vk-navy-deep: #241843;
+  --vk-ocean: #087EAA;
+  --vk-ocean-light: #0A92C4;
+  --vk-ocean-hover: #066287;
+  --vk-gold: #E8D9A8;
+  --vk-cloud: #F5F8FC;
   --vk-white: #FFFFFF;
-  --vk-text: #241C40;
-  --vk-muted: #565270;
-  --vk-sky: #EDF1F9;
+  --vk-text: #25243A;
+  --vk-muted: #54526D;
+  --vk-sky: #EBF1F8;
 }
 
 @theme {
@@ -26,9 +24,7 @@
   --color-navy: var(--vk-purple);
   --color-navy-deep: var(--vk-purple-deep);
   --color-ocean: var(--vk-ocean);
-  --color-sunset: var(--vk-orange);
-  --color-sunset-end: var(--vk-orange-end);
-  --color-sunset-hover: var(--vk-orange-hover);
+  --color-ocean-hover: var(--vk-ocean-hover);
   --color-gold: var(--vk-gold);
   --color-cloud: var(--vk-cloud);
   --color-sky: var(--vk-sky);
@@ -57,15 +53,15 @@
 
 @layer components {
   .btn-primary-gradient {
-    background-image: linear-gradient(135deg, #E07536 0%, #EE833C 52%, #F2994A 100%);
-    color: #ffffff;
-    box-shadow: 0 8px 22px rgba(224, 117, 54, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    background-image: linear-gradient(135deg, #087EAA 0%, #066287 100%);
+    color: #FFFFFF;
+    box-shadow: 0 8px 22px rgba(8,126,170,0.28), inset 0 1px 0 rgba(255,255,255,0.22);
     transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1), filter 220ms ease;
   }
   .btn-primary-gradient:hover {
     transform: translateY(-2px);
-    box-shadow: 0 12px 28px rgba(224, 117, 54, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.35);
-    filter: brightness(1.03);
+    background-image: linear-gradient(135deg, #066287 0%, #054E6B 100%);
+    box-shadow: 0 12px 26px rgba(6,98,135,0.38), inset 0 1px 0 rgba(255,255,255,0.26);
   }
   .btn-primary-gradient:active {
     transform: translateY(0);
@@ -73,59 +69,74 @@
 
   .white-header {
     background: rgba(255, 255, 255, 0.98);
-    border-bottom: 1px solid rgba(65, 48, 117, 0.10);
-    box-shadow: 0 2px 14px rgba(65, 48, 117, 0.06);
+    border-bottom: 1px solid rgba(53,36,95, 0.10);
+    box-shadow: 0 2px 14px rgba(53,36,95, 0.06);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
   }
 
   .white-header-scrolled {
     background: rgba(255, 255, 255, 0.96);
-    border-bottom: 1px solid rgba(65, 48, 117, 0.14);
-    box-shadow: 0 8px 28px rgba(65, 48, 117, 0.11);
+    border-bottom: 1px solid rgba(53,36,95, 0.14);
+    box-shadow: 0 8px 28px rgba(53,36,95, 0.11);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
   }
 
+  .btn-hero-ocean {
+    background-image: linear-gradient(135deg, #087EAA 0%, #0A92C4 100%);
+    color: #FFFFFF;
+    box-shadow: 0 8px 22px rgba(8, 126, 170, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1), filter 220ms ease;
+  }
+  .btn-hero-ocean:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(8, 126, 170, 0.46), inset 0 1px 0 rgba(255, 255, 255, 0.38);
+    filter: brightness(1.06);
+  }
+  .btn-hero-ocean:active {
+    transform: translateY(0);
+  }
+
   .hero-glass-btn {
-    background: rgba(44, 31, 82, 0.36);
-    border: 1px solid rgba(255, 255, 255, 0.46);
-    color: #ffffff;
-    box-shadow: 0 6px 20px rgba(44, 31, 82, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    background: rgba(53, 36, 95, 0.42);
+    border: 1px solid rgba(255, 255, 255, 0.50);
+    color: #FFFFFF;
+    box-shadow: 0 6px 20px rgba(53, 36, 95, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.20);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1), background-color 220ms ease, border-color 220ms ease;
   }
   .hero-glass-btn:hover {
-    background: rgba(255, 255, 255, 0.18);
-    border-color: rgba(242, 153, 74, 0.90);
+    background: rgba(53, 36, 95, 0.60);
+    border-color: rgba(232, 217, 168, 0.92);
     transform: translateY(-2px);
   }
 
   .hero-text-shadow {
-    text-shadow: 0 4px 24px rgba(44, 31, 82, 0.45), 0 1px 4px rgba(44, 31, 82, 0.38);
+    text-shadow: 0 4px 22px rgba(53, 36, 95, 0.52), 0 1px 4px rgba(53, 36, 95, 0.42);
   }
 
   .search-float-panel {
     background: rgba(255, 255, 255, 0.99);
-    border: 1px solid rgba(65, 48, 117, 0.10);
+    border: 1px solid rgba(53, 36, 95, 0.10);
     box-shadow:
-      0 22px 54px rgba(65, 48, 117, 0.14),
-      0 4px 14px rgba(31, 93, 154, 0.08);
+      0 22px 54px rgba(53, 36, 95, 0.14),
+      0 4px 14px rgba(8, 126, 170, 0.10);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
   }
 
   .vk-card {
     background-color: var(--vk-white);
-    border: 1px solid rgba(65, 48, 117, 0.08);
-    box-shadow: 0 6px 24px rgba(65, 48, 117, 0.06);
+    border: 1px solid rgba(53,36,95, 0.08);
+    box-shadow: 0 6px 24px rgba(53,36,95, 0.06);
     transition: box-shadow 260ms ease, transform 260ms cubic-bezier(0.16, 1, 0.3, 1), border-color 260ms ease;
   }
   .vk-card:hover {
     transform: translateY(-3px);
-    box-shadow: 0 16px 38px rgba(65, 48, 117, 0.13);
-    border-color: rgba(31, 93, 154, 0.3);
+    box-shadow: 0 16px 38px rgba(53,36,95, 0.13);
+    border-color: rgba(8,126,170, 0.3);
   }
 }
 

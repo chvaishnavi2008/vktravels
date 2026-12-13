@@ -29,17 +29,17 @@ export const DestinationDetailPage: React.FC = () => {
 
   if (!destination) {
     return (
-      <div className="bg-[#F7F8FC] pt-32 pb-24">
+      <div className="bg-[#F5F8FC] pt-32 pb-24">
         <div className="mx-auto max-w-2xl px-5 text-center">
-          <h1 className="font-display text-4xl font-semibold text-[#413075]">
+          <h1 className="font-display text-4xl font-semibold text-[#35245F]">
             Destination Not Found
           </h1>
-          <p className="mt-3 text-sm text-[#565270]">
+          <p className="mt-3 text-sm text-[#54526D]">
             The destination guide you requested is unavailable. Browse our complete India and International directory below.
           </p>
           <Link
             to="/destinations"
-            className="mt-6 inline-flex items-center gap-2 rounded-md bg-[#413075] px-5 py-2.5 text-sm font-semibold text-white"
+            className="mt-6 inline-flex items-center gap-2 rounded-md bg-[#35245F] px-5 py-2.5 text-sm font-semibold text-white"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
             <span>Back to All Destinations</span>
@@ -55,7 +55,7 @@ export const DestinationDetailPage: React.FC = () => {
     .filter((d): d is NonNullable<typeof d> => Boolean(d));
 
   return (
-    <div className="bg-[#F7F8FC]">
+    <div className="bg-[#F5F8FC]">
       {/* A. DESTINATION HERO */}
       <section className="relative min-h-[480px] lg:min-h-[560px] flex items-end pt-28 pb-12">
         <div className="absolute inset-0">
@@ -67,35 +67,35 @@ export const DestinationDetailPage: React.FC = () => {
             priority
             className="h-full w-full"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#2C1F52]/92 via-[#2C1F52]/50 to-[#2C1F52]/25" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#241843]/92 via-[#241843]/50 to-[#241843]/25" />
         </div>
 
-        <div className="relative z-10 mx-auto w-full max-w-[1360px] px-5 lg:px-8 text-[#F7F8FC]">
+        <div className="relative z-10 mx-auto w-full max-w-[1360px] px-5 lg:px-8 text-[#F5F8FC]">
           <Link
             to="/destinations"
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-[#F7F8FC]/80 hover:text-[#F2994A]"
+            className="inline-flex items-center gap-1.5 text-xs font-medium text-[#F5F8FC]/80 hover:text-[#E8D9A8]"
           >
             <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
             <span>All Destinations</span>
           </Link>
 
-          <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-[#F2994A]">
+          <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-[#E8D9A8]">
             {destination.stateOrRegion} · {destination.country}
           </p>
           <h1 className="mt-1 font-display text-[clamp(2.5rem,5vw,4.25rem)] font-semibold leading-tight text-white">
             {destination.name}
           </h1>
-          <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#F7F8FC]/90">
+          <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#F5F8FC]/90">
             {destination.tagline}
           </p>
 
-          <div className="mt-6 flex flex-wrap items-center gap-6 border-t border-white/15 pt-5 text-xs text-[#F7F8FC]/90">
+          <div className="mt-6 flex flex-wrap items-center gap-6 border-t border-white/15 pt-5 text-xs text-[#F5F8FC]/90">
             <div className="flex items-center gap-2">
-              <Calendar className="h-4 w-4 text-[#F2994A]" aria-hidden="true" />
+              <Calendar className="h-4 w-4 text-[#E8D9A8]" aria-hidden="true" />
               <span>Best Time: {destination.bestTime}</span>
             </div>
             <div className="flex items-center gap-2">
-              <Clock className="h-4 w-4 text-[#F2994A]" aria-hidden="true" />
+              <Clock className="h-4 w-4 text-[#E8D9A8]" aria-hidden="true" />
               <span>Suggested Stay: {destination.suggestedDuration}</span>
             </div>
           </div>
@@ -104,7 +104,7 @@ export const DestinationDetailPage: React.FC = () => {
             <button
               type="button"
               onClick={() => scrollToSection('destination-overview')}
-              className="inline-flex min-h-[44px] items-center rounded-md bg-white px-5 py-2.5 text-sm font-semibold text-[#413075] hover:bg-[#F7F8FC] transition-colors"
+              className="inline-flex min-h-[44px] items-center rounded-md bg-white px-5 py-2.5 text-sm font-semibold text-[#35245F] hover:bg-[#F5F8FC] transition-colors"
             >
               Explore Guide
             </button>
@@ -126,43 +126,43 @@ export const DestinationDetailPage: React.FC = () => {
           className="grid gap-8 lg:grid-cols-12 lg:items-start"
         >
           <div className="lg:col-span-7">
-            <p className="text-xs font-semibold uppercase tracking-wider text-[#E07536]">
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
               Destination Overview
             </p>
-            <h2 className="mt-1.5 font-display text-3xl font-semibold text-[#413075] md:text-4xl">
+            <h2 className="mt-1.5 font-display text-3xl font-semibold text-[#35245F] md:text-4xl">
               Discover {destination.name}
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-[#241C40]">
+            <p className="mt-4 text-base leading-relaxed text-[#25243A]">
               {destination.overview}
             </p>
-            <p className="mt-4 text-xs text-[#565270]">
+            <p className="mt-4 text-xs text-[#54526D]">
               Experiences: {destination.categories.join(' · ')}
             </p>
           </div>
 
           {/* G. Suggested Duration & Indicative Budget */}
-          <aside className="lg:col-span-5 rounded-xl border border-[#413075]/15 bg-white p-6">
-            <h3 className="font-display text-2xl font-semibold text-[#413075]">
+          <aside className="lg:col-span-5 rounded-xl border border-[#35245F]/15 bg-white p-6">
+            <h3 className="font-display text-2xl font-semibold text-[#35245F]">
               Suggested Duration & Indicative Budget
             </h3>
             <div className="mt-4 space-y-4 text-sm">
-              <div className="flex items-start gap-3 border-b border-[#413075]/10 pb-3.5">
-                <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#E07536]" aria-hidden="true" />
+              <div className="flex items-start gap-3 border-b border-[#35245F]/10 pb-3.5">
+                <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
                 <div>
-                  <p className="font-semibold text-[#413075]">Suggested Travel Duration</p>
-                  <p className="mt-0.5 text-[#565270]">{destination.suggestedDuration}</p>
+                  <p className="font-semibold text-[#35245F]">Suggested Travel Duration</p>
+                  <p className="mt-0.5 text-[#54526D]">{destination.suggestedDuration}</p>
                 </div>
               </div>
-              <div className="flex items-start gap-3 border-b border-[#413075]/10 pb-3.5">
-                <IndianRupee className="mt-0.5 h-4 w-4 shrink-0 text-[#E07536]" aria-hidden="true" />
+              <div className="flex items-start gap-3 border-b border-[#35245F]/10 pb-3.5">
+                <IndianRupee className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
                 <div>
-                  <p className="font-semibold text-[#413075]">Indicative Budget Estimate</p>
-                  <p className="mt-0.5 tabular-nums text-[#565270]">
+                  <p className="font-semibold text-[#35245F]">Indicative Budget Estimate</p>
+                  <p className="mt-0.5 tabular-nums text-[#54526D]">
                     {destination.indicativeBudgetInr}
                   </p>
                 </div>
               </div>
-              <p className="text-xs leading-relaxed text-[#565270]">
+              <p className="text-xs leading-relaxed text-[#54526D]">
                 Note: Estimates are indicative guidance only, subject to travel season, hotel selection, and transport mode—not an official fixed VK Travels package tariff.
               </p>
             </div>
@@ -170,7 +170,7 @@ export const DestinationDetailPage: React.FC = () => {
               href={getDestinationWhatsAppUrl(destination.name)}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-5 inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-md bg-[#413075] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#1F5D9A] transition-colors"
+              className="mt-5 inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-md bg-[#35245F] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#087EAA] transition-colors"
             >
               <MessageCircle className="h-4 w-4" aria-hidden="true" />
               <span>Enquire Exact Quote on WhatsApp</span>
@@ -180,12 +180,12 @@ export const DestinationDetailPage: React.FC = () => {
 
         {/* C. POPULAR ATTRACTIONS */}
         <section aria-labelledby="attractions-heading">
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#E07536]">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
             Must-Visit Landmarks
           </p>
           <h2
             id="attractions-heading"
-            className="mt-1 font-display text-3xl font-semibold text-[#413075]"
+            className="mt-1 font-display text-3xl font-semibold text-[#35245F]"
           >
             Popular Attractions in {destination.name}
           </h2>
@@ -194,7 +194,7 @@ export const DestinationDetailPage: React.FC = () => {
             {destination.attractions.map((attr, idx) => (
               <div
                 key={attr.name}
-                className="overflow-hidden rounded-xl border border-[#413075]/12 bg-white"
+                className="overflow-hidden rounded-xl border border-[#35245F]/12 bg-white"
               >
                 <ScenicVisual
                   imageSrc={attr.image}
@@ -204,14 +204,14 @@ export const DestinationDetailPage: React.FC = () => {
                   className="aspect-[4/3] w-full"
                 />
                 <div className="p-4">
-                  <p className="flex items-center gap-1 text-[11px] font-medium text-[#565270]">
-                    <MapPin className="h-3 w-3 text-[#E07536]" aria-hidden="true" />
+                  <p className="flex items-center gap-1 text-[11px] font-medium text-[#54526D]">
+                    <MapPin className="h-3 w-3 text-[#087EAA]" aria-hidden="true" />
                     <span>{attr.location}</span>
                   </p>
-                  <h3 className="mt-1 font-display text-xl font-semibold text-[#413075]">
+                  <h3 className="mt-1 font-display text-xl font-semibold text-[#35245F]">
                     {attr.name}
                   </h3>
-                  <p className="mt-1.5 text-xs leading-relaxed text-[#565270]">
+                  <p className="mt-1.5 text-xs leading-relaxed text-[#54526D]">
                     {attr.description}
                   </p>
                 </div>
@@ -222,27 +222,27 @@ export const DestinationDetailPage: React.FC = () => {
 
         {/* D. THINGS TO DO & E. LOCAL FOOD RECOMMENDATIONS */}
         <section className="grid gap-8 lg:grid-cols-12">
-          <div className="lg:col-span-6 rounded-xl border border-[#413075]/12 bg-white p-6">
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#E07536]">
+          <div className="lg:col-span-6 rounded-xl border border-[#35245F]/12 bg-white p-6">
+            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
               <Compass className="h-4 w-4" aria-hidden="true" />
               <span>Activities & Experiences</span>
             </div>
-            <h2 className="mt-1.5 font-display text-3xl font-semibold text-[#413075]">
+            <h2 className="mt-1.5 font-display text-3xl font-semibold text-[#35245F]">
               Things to Do
             </h2>
             <div className="mt-5 space-y-4">
               {destination.thingsToDo.map((todo) => (
                 <div
                   key={todo.title}
-                  className="border-b border-[#413075]/10 pb-4 last:border-b-0 last:pb-0"
+                  className="border-b border-[#35245F]/10 pb-4 last:border-b-0 last:pb-0"
                 >
-                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#1F5D9A]">
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#087EAA]">
                     {todo.category}
                   </p>
-                  <h3 className="mt-0.5 text-base font-semibold text-[#413075]">
+                  <h3 className="mt-0.5 text-base font-semibold text-[#35245F]">
                     {todo.title}
                   </h3>
-                  <p className="mt-1 text-xs leading-relaxed text-[#565270]">
+                  <p className="mt-1 text-xs leading-relaxed text-[#54526D]">
                     {todo.detail}
                   </p>
                 </div>
@@ -250,27 +250,27 @@ export const DestinationDetailPage: React.FC = () => {
             </div>
           </div>
 
-          <div className="lg:col-span-6 rounded-xl border border-[#413075]/12 bg-white p-6">
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#E07536]">
+          <div className="lg:col-span-6 rounded-xl border border-[#35245F]/12 bg-white p-6">
+            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
               <Utensils className="h-4 w-4" aria-hidden="true" />
               <span>Culinary Notes</span>
             </div>
-            <h2 className="mt-1.5 font-display text-3xl font-semibold text-[#413075]">
+            <h2 className="mt-1.5 font-display text-3xl font-semibold text-[#35245F]">
               Local Food Recommendations
             </h2>
             <div className="mt-5 space-y-4">
               {destination.localFood.map((dish) => (
                 <div
                   key={dish.name}
-                  className="border-b border-[#413075]/10 pb-4 last:border-b-0 last:pb-0"
+                  className="border-b border-[#35245F]/10 pb-4 last:border-b-0 last:pb-0"
                 >
-                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#1F5D9A]">
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#087EAA]">
                     {dish.type}
                   </p>
-                  <h3 className="mt-0.5 text-base font-semibold text-[#413075]">
+                  <h3 className="mt-0.5 text-base font-semibold text-[#35245F]">
                     {dish.name}
                   </h3>
-                  <p className="mt-1 text-xs leading-relaxed text-[#565270]">
+                  <p className="mt-1 text-xs leading-relaxed text-[#54526D]">
                     {dish.description}
                   </p>
                 </div>
@@ -281,12 +281,12 @@ export const DestinationDetailPage: React.FC = () => {
 
         {/* H. AVAILABLE TOUR PACKAGES */}
         <section aria-labelledby="dest-packages-heading">
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#E07536]">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
             Curated Itineraries
           </p>
           <h2
             id="dest-packages-heading"
-            className="mt-1 font-display text-3xl font-semibold text-[#413075]"
+            className="mt-1 font-display text-3xl font-semibold text-[#35245F]"
           >
             Available Packages for {destination.name}
           </h2>
@@ -296,7 +296,7 @@ export const DestinationDetailPage: React.FC = () => {
               {matchingPackages.map((pkg) => (
                 <div
                   key={pkg.slug}
-                  className="flex flex-col justify-between overflow-hidden rounded-xl border border-[#413075]/15 bg-white"
+                  className="flex flex-col justify-between overflow-hidden rounded-xl border border-[#35245F]/15 bg-white"
                 >
                   <div>
                     <ScenicVisual
@@ -307,22 +307,22 @@ export const DestinationDetailPage: React.FC = () => {
                       className="aspect-[16/10] w-full"
                     />
                     <div className="p-5">
-                      <p className="text-xs font-medium text-[#565270]">{pkg.durationLabel}</p>
-                      <h3 className="mt-1 font-display text-2xl font-semibold text-[#413075]">
+                      <p className="text-xs font-medium text-[#54526D]">{pkg.durationLabel}</p>
+                      <h3 className="mt-1 font-display text-2xl font-semibold text-[#35245F]">
                         {pkg.title}
                       </h3>
-                      <p className="mt-2 text-xs leading-relaxed text-[#565270]">
+                      <p className="mt-2 text-xs leading-relaxed text-[#54526D]">
                         {pkg.shortDescription}
                       </p>
-                      <p className="mt-3 text-xs font-medium text-[#1F5D9A]">
+                      <p className="mt-3 text-xs font-medium text-[#087EAA]">
                         {pkg.verifiedPriceInr ? `From ${pkg.verifiedPriceInr}` : 'Price on Enquiry'}
                       </p>
                     </div>
                   </div>
-                  <div className="grid grid-cols-2 gap-2.5 border-t border-[#413075]/10 p-4">
+                  <div className="grid grid-cols-2 gap-2.5 border-t border-[#35245F]/10 p-4">
                     <Link
                       to={`/packages/${pkg.slug}`}
-                      className="inline-flex min-h-[40px] items-center justify-center rounded-md bg-[#413075] px-3 py-2 text-xs font-semibold text-white hover:bg-[#1F5D9A]"
+                      className="inline-flex min-h-[40px] items-center justify-center rounded-md bg-[#35245F] px-3 py-2 text-xs font-semibold text-white hover:bg-[#087EAA]"
                     >
                       View Itinerary
                     </Link>
@@ -330,9 +330,9 @@ export const DestinationDetailPage: React.FC = () => {
                       href={getPackageWhatsAppUrl(pkg.title, pkg.durationLabel)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-md border border-[#413075]/25 px-3 py-2 text-xs font-semibold text-[#413075] hover:bg-[#413075]/5"
+                      className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-md border border-[#35245F]/25 px-3 py-2 text-xs font-semibold text-[#35245F] hover:bg-[#35245F]/5"
                     >
-                      <MessageCircle className="h-3.5 w-3.5 text-[#E07536]" aria-hidden="true" />
+                      <MessageCircle className="h-3.5 w-3.5 text-[#087EAA]" aria-hidden="true" />
                       <span>WhatsApp</span>
                     </a>
                   </div>
@@ -340,12 +340,12 @@ export const DestinationDetailPage: React.FC = () => {
               ))}
             </div>
           ) : (
-            <div className="mt-6 flex flex-col items-start justify-between gap-4 rounded-xl border border-[#413075]/15 bg-white p-6 md:flex-row md:items-center">
+            <div className="mt-6 flex flex-col items-start justify-between gap-4 rounded-xl border border-[#35245F]/15 bg-white p-6 md:flex-row md:items-center">
               <div>
-                <h3 className="font-display text-2xl font-semibold text-[#413075]">
+                <h3 className="font-display text-2xl font-semibold text-[#35245F]">
                   Custom {destination.name} Itinerary on Request
                 </h3>
-                <p className="mt-1 max-w-2xl text-sm text-[#565270]">
+                <p className="mt-1 max-w-2xl text-sm text-[#54526D]">
                   We design {destination.name} trips to order based on your departure city, travel dates, and preferred vehicle or hotel standard.
                 </p>
               </div>
@@ -371,12 +371,12 @@ export const DestinationDetailPage: React.FC = () => {
         {/* F. NEARBY DESTINATIONS */}
         {nearbyDestinations.length > 0 && (
           <section aria-labelledby="nearby-heading">
-            <p className="text-xs font-semibold uppercase tracking-wider text-[#E07536]">
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
               Continue Exploring
             </p>
             <h2
               id="nearby-heading"
-              className="mt-1 font-display text-3xl font-semibold text-[#413075]"
+              className="mt-1 font-display text-3xl font-semibold text-[#35245F]"
             >
               Nearby & Combinable Destinations
             </h2>
@@ -385,7 +385,7 @@ export const DestinationDetailPage: React.FC = () => {
                 <Link
                   key={near.slug}
                   to={`/destinations/${near.slug}`}
-                  className="group overflow-hidden rounded-xl border border-[#413075]/12 bg-white transition-colors hover:border-[#E07536]/45"
+                  className="group overflow-hidden rounded-xl border border-[#35245F]/12 bg-white transition-colors hover:border-[#087EAA]/45"
                 >
                   <ScenicVisual
                     imageSrc={near.heroImage}
@@ -395,11 +395,11 @@ export const DestinationDetailPage: React.FC = () => {
                     className="aspect-[16/10] w-full"
                   />
                   <div className="p-4">
-                    <p className="text-[11px] text-[#565270]">{near.stateOrRegion}</p>
-                    <h3 className="mt-0.5 font-display text-xl font-semibold text-[#413075]">
+                    <p className="text-[11px] text-[#54526D]">{near.stateOrRegion}</p>
+                    <h3 className="mt-0.5 font-display text-xl font-semibold text-[#35245F]">
                       {near.name}
                     </h3>
-                    <span className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-[#E07536]">
+                    <span className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-[#087EAA]">
                       <span>Explore</span>
                       <ArrowRight className="h-3 w-3" aria-hidden="true" />
                     </span>

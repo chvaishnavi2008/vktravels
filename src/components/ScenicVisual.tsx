@@ -12,12 +12,12 @@ interface ScenicVisualProps {
 }
 
 const PALETTES = [
-  { skyTop: '#413075', skyBot: '#F2994A', hill1: '#1F5D9A', hill2: '#413075', hill3: '#2C1F52', accent: '#F2994A' },
-  { skyTop: '#2C1F52', skyBot: '#E07536', hill1: '#0B5E86', hill2: '#413075', hill3: '#042033', accent: '#F2994A' },
-  { skyTop: '#1F5D9A', skyBot: '#EDF1F9', hill1: '#0A648F', hill2: '#413075', hill3: '#2C1F52', accent: '#F2994A' },
-  { skyTop: '#0B466C', skyBot: '#F2994A', hill1: '#1F5D9A', hill2: '#413075', hill3: '#2C1F52', accent: '#F2994A' },
-  { skyTop: '#1F5D9A', skyBot: '#8ED1EA', hill1: '#0B668E', hill2: '#413075', hill3: '#2C1F52', accent: '#F2994A' },
-  { skyTop: '#413075', skyBot: '#E07536', hill1: '#11547A', hill2: '#413075', hill3: '#2C1F52', accent: '#F2994A' },
+  { skyTop: '#35245F', skyBot: '#087EAA', hill1: '#0A92C4', hill2: '#35245F', hill3: '#241843', accent: '#E8D9A8' },
+  { skyTop: '#241843', skyBot: '#087EAA', hill1: '#066287', hill2: '#35245F', hill3: '#1B1233', accent: '#E8D9A8' },
+  { skyTop: '#087EAA', skyBot: '#EBF1F8', hill1: '#066287', hill2: '#35245F', hill3: '#241843', accent: '#E8D9A8' },
+  { skyTop: '#35245F', skyBot: '#0A92C4', hill1: '#087EAA', hill2: '#35245F', hill3: '#241843', accent: '#E8D9A8' },
+  { skyTop: '#087EAA', skyBot: '#A8D8EA', hill1: '#066287', hill2: '#35245F', hill3: '#241843', accent: '#E8D9A8' },
+  { skyTop: '#35245F', skyBot: '#EBF1F8', hill1: '#087EAA', hill2: '#35245F', hill3: '#241843', accent: '#E8D9A8' },
 ];
 
 export const ScenicVisual: React.FC<ScenicVisualProps> = ({
@@ -35,7 +35,7 @@ export const ScenicVisual: React.FC<ScenicVisualProps> = ({
 
   if (imageSrc && !imgFailed) {
     return (
-      <div className={`relative overflow-hidden bg-[#413075] ${className}`}>
+      <div className={`relative overflow-hidden bg-[#35245F] ${className}`}>
         <img
           src={imageSrc}
           alt={alt}
@@ -50,7 +50,7 @@ export const ScenicVisual: React.FC<ScenicVisualProps> = ({
 
   return (
     <div
-      className={`relative overflow-hidden select-none bg-[#413075] ${className}`}
+      className={`relative overflow-hidden select-none bg-[#35245F] ${className}`}
       role="img"
       aria-label={alt}
     >
@@ -122,9 +122,9 @@ export const ScenicVisual: React.FC<ScenicVisualProps> = ({
           <>
             <polygon points="0,330 140,190 280,310 430,150 580,295 705,175 800,275 800,500 0,500" fill={p.hill1} />
             {/* Snow crest highlights */}
-            <polygon points="430,150 480,200 442,192 415,212 388,195" fill="#F7F8FC" opacity="0.45" />
-            <polygon points="140,190 185,235 150,226 125,244 102,226" fill="#F7F8FC" opacity="0.35" />
-            <polygon points="705,175 745,218 712,208 688,224 668,208" fill="#F7F8FC" opacity="0.35" />
+            <polygon points="430,150 480,200 442,192 415,212 388,195" fill="#F5F8FC" opacity="0.45" />
+            <polygon points="140,190 185,235 150,226 125,244 102,226" fill="#F5F8FC" opacity="0.35" />
+            <polygon points="705,175 745,218 712,208 688,224 668,208" fill="#F5F8FC" opacity="0.35" />
             <path d="M0 355 Q300 330 600 360 T800 350 L800 500 L0 500 Z" fill={p.hill2} />
             <rect x="0" y="395" width="800" height="105" fill={p.hill3} opacity="0.92" />
             {theme === 'alpine-lake' && (
@@ -174,10 +174,10 @@ export const ScenicVisual: React.FC<ScenicVisualProps> = ({
             <path d="M0 240 L290 260 L330 430 L0 440 Z" fill={p.hill2} />
             <path d="M465 255 L800 225 L800 445 L440 430 Z" fill={p.hill2} />
             {/* Vertical cascade ribbons */}
-            <rect x="330" y="255" width="26" height="175" rx="6" fill="#F7F8FC" opacity="0.65" />
-            <rect x="372" y="255" width="18" height="175" rx="5" fill="#F7F8FC" opacity="0.52" />
-            <rect x="405" y="260" width="24" height="170" rx="6" fill="#F7F8FC" opacity="0.6" />
-            <ellipse cx="382" cy="432" rx="145" ry="22" fill="#F7F8FC" opacity="0.32" />
+            <rect x="330" y="255" width="26" height="175" rx="6" fill="#F5F8FC" opacity="0.65" />
+            <rect x="372" y="255" width="18" height="175" rx="5" fill="#F5F8FC" opacity="0.52" />
+            <rect x="405" y="260" width="24" height="170" rx="6" fill="#F5F8FC" opacity="0.6" />
+            <ellipse cx="382" cy="432" rx="145" ry="22" fill="#F5F8FC" opacity="0.32" />
             <path d="M0 435 Q400 412 800 438 L800 500 L0 500 Z" fill={p.hill3} />
           </>
         )}
@@ -220,28 +220,28 @@ export const ScenicVisual: React.FC<ScenicVisualProps> = ({
               {theme === 'sedan-profile' && (
                 <path
                   d="M25 85 L45 55 L115 35 L235 35 L295 55 L350 68 L355 95 L20 95 Z"
-                  fill="#F7F8FC"
+                  fill="#F5F8FC"
                   opacity="0.92"
                 />
               )}
               {theme === 'suv-profile' && (
                 <path
                   d="M25 90 L38 42 L105 25 L275 25 L325 52 L355 62 L355 95 L22 95 Z"
-                  fill="#F7F8FC"
+                  fill="#F5F8FC"
                   opacity="0.92"
                 />
               )}
               {theme === 'innova-profile' && (
                 <path
                   d="M22 92 L42 36 L118 22 L292 22 L336 52 L358 64 L358 95 L22 95 Z"
-                  fill="#F7F8FC"
+                  fill="#F5F8FC"
                   opacity="0.92"
                 />
               )}
               {theme === 'tempo-profile' && (
                 <path
                   d="M20 92 L28 18 L310 18 L345 48 L360 66 L360 95 L20 95 Z"
-                  fill="#F7F8FC"
+                  fill="#F5F8FC"
                   opacity="0.92"
                 />
               )}
@@ -253,7 +253,7 @@ export const ScenicVisual: React.FC<ScenicVisualProps> = ({
       </svg>
 
       {labelOverlay && (
-        <span className="pointer-events-none absolute bottom-3 left-3 text-[11px] font-medium tracking-wide text-[#F7F8FC]/80">
+        <span className="pointer-events-none absolute bottom-3 left-3 text-[11px] font-medium tracking-wide text-[#F5F8FC]/80">
           {labelOverlay}
         </span>
       )}
