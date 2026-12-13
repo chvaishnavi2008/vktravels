@@ -118,7 +118,73 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-4 border-t border-white/12 pt-8 text-xs text-[#F5F8FC]/60 sm:flex-row sm:items-center sm:justify-between">
+        {/* Dedicated Our Office & Follow Us row */}
+        <div className="mt-10 grid gap-8 border-t border-white/12 pt-8 md:grid-cols-2 lg:grid-cols-12 lg:items-center">
+          <div className="lg:col-span-7">
+            <h3 className="font-sans text-xs font-semibold uppercase tracking-wider text-[#E8D9A8]">
+              Our Office
+            </h3>
+            <address className="mt-3 flex items-start gap-3 not-italic text-sm leading-relaxed text-[#F5F8FC]/88">
+              <span className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#E8D9A8]/30 bg-white/8 text-[#E8D9A8]">
+                <MapPin className="h-4 w-4" aria-hidden="true" />
+              </span>
+              <div>
+                <p className="font-semibold text-white">VK Travels</p>
+                <p className="text-[#F5F8FC]/82">
+                  #20-3-125/2, 2nd Floor, Pillar No.67, Leelamhal Circle, Tirupati, A.P – 517501.
+                </p>
+              </div>
+            </address>
+          </div>
+
+          <div className="lg:col-span-5 lg:flex lg:flex-col lg:items-end">
+            <h3 className="font-sans text-xs font-semibold uppercase tracking-wider text-[#E8D9A8]">
+              Follow Us
+            </h3>
+            <div className="mt-3 flex items-center gap-3">
+              <a
+                href="https://www.instagram.com/vktravels.in?gwpx=MXJ0c3NzNHJjbnA3Mg=="
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow VK Travels on Instagram"
+                title="Instagram"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-white/8 text-[#FFFFFF] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#087EAA] hover:bg-[#087EAA] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8D9A8]"
+              >
+                <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+                  <circle cx="12" cy="12" r="4.2" />
+                  <circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+              <a
+                href="https://www.facebook.com/share/1JNmFkt5c3/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow VK Travels on Facebook"
+                title="Facebook"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-white/8 text-[#FFFFFF] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#087EAA] hover:bg-[#087EAA] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8D9A8]"
+              >
+                <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="currentColor" aria-hidden="true">
+                  <path d="M13.5 21v-8.1h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.6 1.6-1.6h1.7V3.2c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.4v3.2h2.7V21h3.4z" />
+                </svg>
+              </a>
+              <a
+                href="https://youtube.com/@vktravelsforyourjoy?si=s6efWrl0OTh-Vm3s"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Subscribe to VK Travels on YouTube"
+                title="YouTube"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-white/8 text-[#FFFFFF] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#087EAA] hover:bg-[#087EAA] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8D9A8]"
+              >
+                <svg viewBox="0 0 24 24" className="h-[19px] w-[19px]" fill="currentColor" aria-hidden="true">
+                  <path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9C2 8.9 2 12 2 12s0 3.1.4 4.8a2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.4-1.7.4-4.8.4-4.8s0-3.1-.4-4.8zM10 15.1V8.9l5.2 3.1L10 15.1z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-10 flex flex-col gap-4 border-t border-white/12 pt-8 text-xs text-[#F5F8FC]/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} VK Travels, Tirupati. All rights reserved.</p>
           <p>
             Indicative budgets and draft tariffs shown across pages are subject to final confirmation on quotation.
