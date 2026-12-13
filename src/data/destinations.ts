@@ -292,6 +292,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     scope: 'domestic',
     featured: true,
     scenicTheme: 'temple-gopuram',
+    heroImage: '/assets/aistudio/image_67cb7efd.png',
     paletteSeed: 2,
     tagline: 'Sacred Seven Hills of Tirumala, ancient Dravidian gopurams, and peaceful forest waterfalls.',
     overview:
@@ -301,10 +302,10 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     indicativeBudgetInr: '₹5,000 – ₹12,000 per person (indicative estimate, subject to confirmation)',
     categories: ['Temple Tours', 'Family Holidays', 'Weekend Getaways'],
     attractions: [
-      { name: 'Sri Venkateswara Temple, Tirumala', location: 'Tirumala Hills', description: 'One of the world’s most visited sacred hill shrines, nestled amidst the seven forested peaks of Seshachalam.', theme: 'temple-gopuram' },
-      { name: 'Sri Padmavathi Ammavari Temple', location: 'Tiruchanur', description: 'Serene temple complex 5 km from central Tirupati, integral to every pilgrimage circuit.', theme: 'temple-gopuram' },
-      { name: 'Kapila Theertham & Talakona Falls', location: 'Seshachalam Forest', description: 'Sacred cliffside Shiva shrine beneath monsoon cascades and Andhra’s tallest forest waterfall.', theme: 'waterfall-mist' },
-      { name: 'Chandragiri Fort', location: 'Chandragiri', description: '11th-century Vijayanagara royal citadel with Raja and Rani Mahal stone pavilions.', theme: 'heritage-ruins' },
+      { name: 'Sri Venkateswara Temple, Tirumala', location: 'Tirumala Hills', description: 'One of the world’s most visited sacred hill shrines, nestled amidst the seven forested peaks of Seshachalam.', theme: 'temple-gopuram', image: '/assets/aistudio/image_878b96fa.png' },
+      { name: 'Sri Padmavathi Ammavari Temple', location: 'Tiruchanur', description: 'Serene temple complex 5 km from central Tirupati, integral to every pilgrimage circuit.', theme: 'temple-gopuram', image: '/assets/aistudio/image_af50fc1d.png' },
+      { name: 'Kapila Theertham & Talakona Falls', location: 'Seshachalam Forest', description: 'Sacred cliffside Shiva shrine beneath monsoon cascades and Andhra’s tallest forest waterfall.', theme: 'waterfall-mist', image: '/assets/aistudio/image_7d6075af.png' },
+      { name: 'Chandragiri Fort', location: 'Chandragiri', description: '11th-century Vijayanagara royal citadel with Raja and Rani Mahal stone pavilions.', theme: 'heritage-ruins', image: '/assets/aistudio/image_4b690c86.png' },
     ],
     thingsToDo: [
       { title: 'Tirupati–Kalahasti Temple Circuit', category: 'Temple Tours', detail: 'Chauffeured temple circuit covering Tiruchanur, Govindaraja Swamy, Kapila Theertham, and Sri Kalahasti.' },
@@ -336,6 +337,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Confirmed per hotel selection',
           overnight: 'Tirupati hotel (category confirmed on enquiry)',
           theme: 'temple-gopuram',
+          image: '/assets/aistudio/image_2550b0c6.png',
         },
         {
           day: 2,
@@ -350,6 +352,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Vegetarian dining options along Tirumala & Tirupati',
           overnight: 'Tirupati',
           theme: 'eastern-ghats',
+          image: '/assets/aistudio/image_b8873dda.png',
         },
         {
           day: 3,
@@ -364,6 +367,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Subject to final itinerary confirmation',
           overnight: 'Departure',
           theme: 'heritage-ruins',
+          image: '/assets/aistudio/image_bb057240.png',
         },
       ],
     },

@@ -22,6 +22,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Operated directly from VK Travels’ home base in Tirupati, this comfortable 3-day circuit handles seamless station or airport pickups, local shrine transfers, and flexible timing around your darshan schedule.',
     priceNote: 'Custom quote based on vehicle choice & hotel category (subject to confirmation)',
     scenicTheme: 'temple-gopuram',
+    heroImage: '/assets/aistudio/image_57d03653.png',
     paletteSeed: 2,
     highlights: [
       'Private AC vehicle from arrival to departure',
@@ -58,6 +59,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'As per chosen hotel plan',
         overnight: 'Tirupati',
         theme: 'temple-gopuram',
+        image: '/assets/aistudio/image_2550b0c6.png',
       },
       {
         day: 2,
@@ -71,6 +73,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'As per chosen hotel plan',
         overnight: 'Tirupati',
         theme: 'eastern-ghats',
+        image: '/assets/aistudio/image_b8873dda.png',
       },
       {
         day: 3,
@@ -84,6 +87,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Breakfast if included in hotel selection',
         overnight: 'Departure',
         theme: 'heritage-ruins',
+        image: '/assets/aistudio/image_bb057240.png',
       },
     ],
   },

@@ -160,7 +160,7 @@ export const TRAVEL_GALLERY: GalleryItem[] = [
     location: 'Andhra Pradesh',
     category: 'Indian Destinations',
     slug: 'tirupati',
-    photo: '/src/assets/images/hero_vk_travels_1797001239374.jpg',
+    photo: '/assets/aistudio/image_67cb7efd.png',
     scenicTheme: 'temple-gopuram',
     paletteSeed: 2,
     caption: 'Editorial travel scene depicting morning mist across forested temple hills.',

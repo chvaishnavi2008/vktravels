@@ -268,7 +268,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
 
             <h1 className="hero-text-shadow mt-4 font-display text-[clamp(2.7rem,5.4vw,4.7rem)] font-bold leading-[1.03] tracking-[-0.015em] text-[#FFFFFF]">
               {currentSlide.titlePrefix}
-              <span className="hero-wine-accent">
+              <span className="hero-gold-accent">
                 {currentSlide.titleAccent}
               </span>
               {currentSlide.titleSuffix}
