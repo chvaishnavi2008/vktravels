@@ -10,6 +10,8 @@ export interface StateDirectoryGroup {
     highlight: string;
     categories: TravelCategory[];
     theme: ScenicTheme;
+    heroImage?: string;
+    attractionImages?: [string, string, string];
   }[];
 }
 
@@ -43,7 +45,19 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
     region: 'South India',
     summary: 'Tranquil emerald backwaters, spice-scented Western Ghats tea slopes, and palm-fringed Arabian Sea cliffs.',
     destinations: [
-      { name: 'Munnar', slug: 'munnar', highlight: 'High-altitude tea estates & Eravikulam rolling meadows', categories: ['Hill Stations', 'Honeymoon', 'Family Holidays'], theme: 'tea-gardens' },
+      {
+        name: 'Munnar',
+        slug: 'munnar',
+        highlight: 'High-altitude tea estates & Eravikulam rolling meadows',
+        categories: ['Hill Stations', 'Honeymoon', 'Family Holidays'],
+        theme: 'tea-gardens',
+        heroImage: '/assets/aistudio/image_3b7cf134.png',
+        attractionImages: [
+          '/assets/aistudio/image_669e0537.png',
+          '/assets/aistudio/image_2830d9ca.png',
+          '/assets/aistudio/image_82c8eb7a.png',
+        ],
+      },
       { name: 'Alleppey', slug: 'alleppey', highlight: 'Traditional houseboat cruises on Vembanad canals', categories: ['Honeymoon', 'Family Holidays', 'Cruise Holidays'], theme: 'coastal-palm' },
       { name: 'Wayanad', slug: 'wayanad', highlight: 'Chembra peaks, Edakkal caves & spice plantations', categories: ['Hill Stations', 'Adventure', 'Weekend Getaways'], theme: 'waterfall-mist' },
       { name: 'Kochi', slug: 'kochi', highlight: 'Fort Kochi Chinese fishing nets & maritime heritage', categories: ['Cultural Experiences', 'Family Holidays'], theme: 'coastal-palm' },
@@ -1122,6 +1136,7 @@ function buildDirectoryDestinations(): Destination[] {
         scope: 'domestic',
         scenicTheme: item.theme,
         paletteSeed: seed,
+        ...(item.heroImage ? { heroImage: item.heroImage } : {}),
         tagline: `${item.highlight} in ${group.state}.`,
         overview: `${item.name} is one of ${group.state}'s celebrated destinations, prized for ${item.highlight.toLowerCase()}. VK Travels arranges customized private road trips, curated stays, and flexible sightseeing plans starting from Tirupati or your preferred arrival city.`,
         bestTime: group.region === 'North & Himalayas' ? 'March to June & September to November' : 'October to March',
@@ -1134,18 +1149,21 @@ function buildDirectoryDestinations(): Destination[] {
             location: item.name,
             description: `Explore ${item.highlight} along with surrounding viewpoints and heritage sites.`,
             theme: item.theme,
+            ...(item.attractionImages?.[0] ? { image: item.attractionImages[0] } : {}),
           },
           {
             name: `${group.state} Cultural & Nature Trails`,
             location: `${item.name} Surroundings`,
             description: `Unhurried day excursions showcasing the distinctive landscape and local traditions of ${group.state}.`,
             theme: 'eastern-ghats',
+            ...(item.attractionImages?.[1] ? { image: item.attractionImages[1] } : {}),
           },
           {
             name: 'Local Bazaars & Artisan Markets',
             location: `Central ${item.name}`,
             description: 'Evening strolls for regional crafts, handlooms, spices, and warm hospitality.',
             theme: 'heritage-ruins',
+            ...(item.attractionImages?.[2] ? { image: item.attractionImages[2] } : {}),
           },
         ],
         thingsToDo: [
