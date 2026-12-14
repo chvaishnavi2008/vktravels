@@ -107,6 +107,22 @@ export interface HolidayPackage {
   highlights: string[];
   mealsAndStayNote: string;
   accommodationSummary?: string;
+  accommodationDetails?: string[];
+  collectionGroup?: 'kerala-family-gateway';
+  seasonalNote?: string;
+  verificationNotes?: string[];
+  houseboatExperience?: {
+    title: string;
+    subtitle: string;
+    imageSrc?: string;
+    features: string[];
+    meals: {
+      label: string;
+      description: string;
+    }[];
+    acTimingLabel: string;
+    acTiming: string;
+  };
   inclusions: string[];
   exclusions: string[];
   visaInfo?: string;

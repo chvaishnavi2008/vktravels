@@ -58,6 +58,12 @@ export const PackagesPage: React.FC = () => {
   }, [scope, category, durationFilter, budgetFilter, query]);
 
   const domesticPackages = filtered.filter((p) => p.scope === 'domestic');
+  const keralaGatewayPackages = domesticPackages.filter(
+    (p) => p.collectionGroup === 'kerala-family-gateway'
+  );
+  const otherDomesticPackages = domesticPackages.filter(
+    (p) => p.collectionGroup !== 'kerala-family-gateway'
+  );
   const internationalPackages = filtered.filter((p) => p.scope === 'international');
 
   const resetFilters = () => {
@@ -112,7 +118,7 @@ export const PackagesPage: React.FC = () => {
             to={`/packages/${pkg.slug}`}
             className="inline-flex min-h-[42px] items-center justify-center rounded-md bg-[#35245F] px-3 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 hover:bg-[#087EAA] transition-colors"
           >
-            View Details
+            View Package
           </Link>
           <a
             href={getPackageWhatsAppUrl(pkg.title, pkg.durationLabel)}
@@ -121,7 +127,7 @@ export const PackagesPage: React.FC = () => {
             className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-md btn-whatsapp px-3 py-2 text-xs font-semibold text-[#FFFFFF] whitespace-nowrap shrink-0"
           >
             <MessageCircle className="h-3.5 w-3.5 text-[#FFFFFF]" aria-hidden="true" />
-            <span>Enquire Now</span>
+            <span>WhatsApp</span>
           </a>
         </div>
       </div>
@@ -245,15 +251,35 @@ export const PackagesPage: React.FC = () => {
               </h2>
             </div>
 
-            {domesticPackages.length > 0 ? (
-              <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-                {domesticPackages.map(renderPackageCard)}
+            {/* Dedicated Kerala Tour Packages Showcase (3 separate Family Gateway itineraries) */}
+            {keralaGatewayPackages.length > 0 && (
+              <div className="mt-8 overflow-hidden rounded-2xl border border-[#35245F]/15 bg-white shadow-[0_14px_38px_rgba(53,36,95,0.08)]">
+                <div className="bg-gradient-to-r from-[#241843] via-[#35245F] to-[#066287] px-6 py-7 sm:px-8">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#E8D9A8]">
+                    God’s Own Country · Three Separate Itineraries
+                  </p>
+                  <h3 className="hero-text-shadow mt-1.5 font-display text-3xl font-semibold text-white sm:text-4xl">
+                    <span className="hero-gold-accent">Kerala</span> Tour Packages
+                  </h3>
+                  <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/88">
+                    Choose between our hotel-based 3N/4D getaway, the 3N/4D Alleppey houseboat edition, or the extended 4N/5D Munnar, Thekkady &amp; houseboat circuit.
+                  </p>
+                </div>
+                <div className="grid gap-6 p-6 md:grid-cols-2 lg:grid-cols-3 sm:p-7">
+                  {keralaGatewayPackages.map(renderPackageCard)}
+                </div>
               </div>
-            ) : (
+            )}
+
+            {otherDomesticPackages.length > 0 ? (
+              <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {otherDomesticPackages.map(renderPackageCard)}
+              </div>
+            ) : domesticPackages.length === 0 ? (
               <p className="mt-6 text-sm text-[#54526D]">
                 No domestic packages match your selected filters.
               </p>
-            )}
+            ) : null}
           </section>
         )}
 

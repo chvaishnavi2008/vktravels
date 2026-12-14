@@ -14,6 +14,10 @@ import {
   FileCheck,
   BedDouble,
   CalendarCheck,
+  AlertCircle,
+  Ship,
+  UtensilsCrossed,
+  Wind,
 } from 'lucide-react';
 import { HOLIDAY_PACKAGES, getPackageBySlug } from '../data/packages';
 import { ScenicVisual } from '../components/ScenicVisual';
@@ -28,12 +32,18 @@ export const PackageDetailPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
   const pkg = getPackageBySlug(slug);
   const [openDays, setOpenDays] = useState<number[]>([1]);
+  const [openHouseboat, setOpenHouseboat] = useState(true);
+  const [openInclusions, setOpenInclusions] = useState(true);
+  const [openExclusions, setOpenExclusions] = useState(false);
   const [openPayment, setOpenPayment] = useState(true);
   const [openCancellation, setOpenCancellation] = useState(false);
 
   // Reset accordion state & sync page title/meta description per package route
   useEffect(() => {
     setOpenDays([1]);
+    setOpenHouseboat(true);
+    setOpenInclusions(true);
+    setOpenExclusions(false);
     setOpenPayment(true);
     setOpenCancellation(false);
 
@@ -116,8 +126,17 @@ export const PackageDetailPage: React.FC = () => {
           <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-[#E8D9A8]">
             {pkg.scope === 'domestic' ? 'Domestic Package' : 'International Package'} · {pkg.regionLabel}
           </p>
-          <h1 className="mt-1 font-display text-[clamp(2.25rem,4.5vw,3.85rem)] font-semibold leading-tight text-white">
-            {pkg.title}
+          <h1 className="hero-text-shadow mt-1 font-display text-[clamp(2.25rem,4.5vw,3.85rem)] font-semibold leading-tight text-white">
+            {pkg.title.toLowerCase().startsWith(pkg.destinationName.toLowerCase()) ? (
+              <>
+                <span className="hero-gold-accent">
+                  {pkg.title.slice(0, pkg.destinationName.length)}
+                </span>
+                {pkg.title.slice(pkg.destinationName.length)}
+              </>
+            ) : (
+              pkg.title
+            )}
           </h1>
 
           <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-[#F5F8FC]/90">
@@ -184,6 +203,23 @@ export const PackageDetailPage: React.FC = () => {
                   </li>
                 ))}
               </ul>
+
+              {pkg.accommodationDetails && pkg.accommodationDetails.length > 0 && (
+                <div className="mt-6 rounded-lg border border-[#35245F]/12 bg-[#F5F8FC] p-4 sm:p-5">
+                  <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
+                    <BedDouble className="h-4 w-4" aria-hidden="true" />
+                    <span>Accommodation</span>
+                  </p>
+                  <ul className="mt-2.5 space-y-1.5 text-sm text-[#25243A]">
+                    {pkg.accommodationDetails.map((item) => (
+                      <li key={item} className="flex items-start gap-2">
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#35245F]" aria-hidden="true" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </section>
 
             {/* Day-Wise Expandable Accordion Itinerary */}
@@ -282,6 +318,135 @@ export const PackageDetailPage: React.FC = () => {
               </div>
             </section>
 
+            {/* Expandable Houseboat Experience Section (Both Houseboat Packages) */}
+            {pkg.houseboatExperience && (
+              <section className="overflow-hidden rounded-xl border border-[#35245F]/15 bg-white shadow-[0_10px_28px_rgba(53,36,95,0.06)]">
+                <button
+                  type="button"
+                  onClick={() => setOpenHouseboat((prev) => !prev)}
+                  aria-expanded={openHouseboat}
+                  className="flex w-full items-center justify-between gap-4 bg-gradient-to-r from-[#241843] via-[#35245F] to-[#066287] px-6 py-5 text-left transition-opacity hover:opacity-95"
+                >
+                  <div>
+                    <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#E8D9A8]">
+                      <Ship className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Included Onboard Experience</span>
+                    </p>
+                    <h2 className="hero-text-shadow mt-1 font-display text-2xl font-semibold text-white sm:text-3xl">
+                      {pkg.houseboatExperience.title}
+                    </h2>
+                    <p className="mt-0.5 text-xs text-white/80">
+                      {pkg.houseboatExperience.subtitle}
+                    </p>
+                  </div>
+                  {openHouseboat ? (
+                    <ChevronUp className="h-5 w-5 shrink-0 text-[#E8D9A8]" aria-hidden="true" />
+                  ) : (
+                    <ChevronDown className="h-5 w-5 shrink-0 text-[#E8D9A8]" aria-hidden="true" />
+                  )}
+                </button>
+
+                {openHouseboat && (
+                  <div className="space-y-6 p-6 md:p-8">
+                    <div className="grid gap-6 md:grid-cols-12 md:items-start">
+                      {pkg.houseboatExperience.imageSrc && (
+                        <div className="md:col-span-5">
+                          <ScenicVisual
+                            imageSrc={pkg.houseboatExperience.imageSrc}
+                            alt="Kerala houseboat cruising along sunlit Alleppey backwaters"
+                            theme="coastal-palm"
+                            seed={pkg.paletteSeed}
+                            className="aspect-[4/3] w-full rounded-xl"
+                          />
+                        </div>
+                      )}
+                      <div className={pkg.houseboatExperience.imageSrc ? 'md:col-span-7' : 'md:col-span-12'}>
+                        <h3 className="font-display text-2xl font-semibold text-[#35245F]">
+                          Onboard Comfort &amp; Crew
+                        </h3>
+                        <ul className="mt-3 space-y-2 text-sm leading-relaxed text-[#25243A]">
+                          {pkg.houseboatExperience.features.map((feat) => (
+                            <li key={feat} className="flex items-start gap-2.5">
+                              <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
+                              <span>{feat}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div className="border-t border-[#35245F]/10 pt-6">
+                      <h3 className="flex items-center gap-2 font-display text-2xl font-semibold text-[#35245F]">
+                        <UtensilsCrossed className="h-5 w-5 text-[#087EAA]" aria-hidden="true" />
+                        <span>Houseboat Meal Details</span>
+                      </h3>
+                      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                        {pkg.houseboatExperience.meals.map((meal) => (
+                          <div
+                            key={meal.label}
+                            className="rounded-lg border border-[#35245F]/10 bg-[#F5F8FC] p-4"
+                          >
+                            <p className="text-xs font-bold uppercase tracking-wider text-[#087EAA]">
+                              {meal.label}
+                            </p>
+                            <p className="mt-1.5 text-sm leading-relaxed text-[#25243A]">
+                              {meal.description}
+                            </p>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div className="flex flex-wrap items-center gap-3 rounded-lg border border-[#087EAA]/25 bg-[#EBF1F8] px-4 py-3.5 text-sm text-[#25243A]">
+                      <Wind className="h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
+                      <span className="font-semibold text-[#35245F]">
+                        {pkg.houseboatExperience.acTimingLabel}:
+                      </span>
+                      <span className="font-mono font-semibold text-[#087EAA]">
+                        {pkg.houseboatExperience.acTiming}
+                      </span>
+                    </div>
+                  </div>
+                )}
+              </section>
+            )}
+
+            {/* Seasonal & Confirmation Notices */}
+            {(pkg.seasonalNote || (pkg.verificationNotes && pkg.verificationNotes.length > 0)) && (
+              <section
+                aria-label="Details requiring confirmation"
+                className="rounded-xl border border-[#087EAA]/30 bg-[#EBF1F8]/75 p-5 sm:p-6 space-y-4"
+              >
+                <div className="flex items-start gap-3">
+                  <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-[#087EAA]" aria-hidden="true" />
+                  <div className="space-y-3">
+                    <h2 className="font-display text-2xl font-semibold text-[#35245F]">
+                      Confirmation Notes
+                    </h2>
+                    {pkg.seasonalNote && (
+                      <p className="text-sm leading-relaxed text-[#25243A]">
+                        <strong className="text-[#35245F]">Seasonal Notice: </strong>
+                        {pkg.seasonalNote}
+                      </p>
+                    )}
+                    {pkg.verificationNotes && pkg.verificationNotes.length > 0 && (
+                      <ul className="space-y-2 text-sm leading-relaxed text-[#25243A]">
+                        {pkg.verificationNotes.map((note) => (
+                          <li key={note} className="flex items-start gap-2.5">
+                            <span
+                              className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#35245F]"
+                              aria-hidden="true"
+                            />
+                            <span>{note}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                </div>
+              </section>
+            )}
+
             {/* Meals & Accommodation + Visa */}
             <section className="rounded-xl border border-[#35245F]/12 bg-white p-6 md:p-8 space-y-6">
               <div>
@@ -318,34 +483,66 @@ export const PackageDetailPage: React.FC = () => {
               </div>
             </section>
 
-            {/* Inclusions & Exclusions */}
-            <section className="grid gap-6 md:grid-cols-2">
-              <div className="rounded-xl border border-[#35245F]/12 bg-white p-6">
-                <h2 className="font-display text-2xl font-semibold text-[#35245F]">
-                  Inclusions
-                </h2>
-                <ul className="mt-4 space-y-2.5 text-sm text-[#25243A]">
-                  {pkg.inclusions.map((inc) => (
-                    <li key={inc} className="flex items-start gap-2.5">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
-                      <span>{inc}</span>
-                    </li>
-                  ))}
-                </ul>
+            {/* Expandable Inclusions & Exclusions */}
+            <section className="space-y-3">
+              <div className="overflow-hidden rounded-xl border border-[#35245F]/12 bg-white">
+                <button
+                  type="button"
+                  onClick={() => setOpenInclusions((prev) => !prev)}
+                  aria-expanded={openInclusions}
+                  className="flex w-full items-center justify-between px-6 py-4 text-left hover:bg-[#EBF1F8]/40 transition-colors"
+                >
+                  <span className="font-display text-xl font-semibold text-[#35245F]">
+                    Inclusions
+                  </span>
+                  {openInclusions ? (
+                    <ChevronUp className="h-4 w-4 text-[#35245F]" aria-hidden="true" />
+                  ) : (
+                    <ChevronDown className="h-4 w-4 text-[#35245F]" aria-hidden="true" />
+                  )}
+                </button>
+                {openInclusions && (
+                  <div className="border-t border-[#35245F]/10 px-6 py-4">
+                    <ul className="space-y-2.5 text-sm text-[#25243A]">
+                      {pkg.inclusions.map((inc) => (
+                        <li key={inc} className="flex items-start gap-2.5">
+                          <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
+                          <span>{inc}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </div>
 
-              <div className="rounded-xl border border-[#35245F]/12 bg-white p-6">
-                <h2 className="font-display text-2xl font-semibold text-[#35245F]">
-                  Exclusions
-                </h2>
-                <ul className="mt-4 space-y-2.5 text-sm text-[#54526D]">
-                  {pkg.exclusions.map((exc) => (
-                    <li key={exc} className="flex items-start gap-2.5">
-                      <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
-                      <span>{exc}</span>
-                    </li>
-                  ))}
-                </ul>
+              <div className="overflow-hidden rounded-xl border border-[#35245F]/12 bg-white">
+                <button
+                  type="button"
+                  onClick={() => setOpenExclusions((prev) => !prev)}
+                  aria-expanded={openExclusions}
+                  className="flex w-full items-center justify-between px-6 py-4 text-left hover:bg-[#EBF1F8]/40 transition-colors"
+                >
+                  <span className="font-display text-xl font-semibold text-[#35245F]">
+                    Exclusions
+                  </span>
+                  {openExclusions ? (
+                    <ChevronUp className="h-4 w-4 text-[#35245F]" aria-hidden="true" />
+                  ) : (
+                    <ChevronDown className="h-4 w-4 text-[#35245F]" aria-hidden="true" />
+                  )}
+                </button>
+                {openExclusions && (
+                  <div className="border-t border-[#35245F]/10 px-6 py-4">
+                    <ul className="space-y-2.5 text-sm text-[#54526D]">
+                      {pkg.exclusions.map((exc) => (
+                        <li key={exc} className="flex items-start gap-2.5">
+                          <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
+                          <span>{exc}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </div>
             </section>
 
@@ -457,7 +654,7 @@ export const PackageDetailPage: React.FC = () => {
                   className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg btn-whatsapp px-6 py-3 text-sm font-semibold text-[#FFFFFF]"
                 >
                   <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
-                  <span>WhatsApp Enquiry</span>
+                  <span>Enquire on WhatsApp</span>
                 </a>
                 <a
                   href={VK_CALL_URL}
@@ -515,7 +712,7 @@ export const PackageDetailPage: React.FC = () => {
                   className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg btn-whatsapp px-5 py-2.5 text-sm font-semibold text-[#FFFFFF]"
                 >
                   <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
-                  <span>WhatsApp Enquiry</span>
+                  <span>Enquire on WhatsApp</span>
                 </a>
                 <a
                   href={VK_CALL_URL}

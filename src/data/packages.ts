@@ -1,5 +1,67 @@
 import { HolidayPackage } from '../types/travel';
 
+import keralaMunnarTeaImg from '../assets/images/kerala_munnar_tea_hills_1797253841234.jpg';
+import keralaHouseboatImg from '../assets/images/kerala_alleppey_houseboat_1797253840247.jpg';
+import keralaThekkadyImg from '../assets/images/kerala_thekkady_periyar_1797253840852.jpg';
+import keralaWaterfallsImg from '../assets/images/kerala_waterfalls_munnar_1797253841942.jpg';
+import keralaFortKochiImg from '../assets/images/kerala_fort_kochi_1797253841288.jpg';
+import keralaBackwatersImg from '../assets/images/dest_kerala_backwaters_1797001242919.jpg';
+
+const KERALA_EXCLUSIONS = [
+  'Train, flight or bus tickets where applicable.',
+  'Lunch and dinner outside the houseboat arrangements, unless specifically included.',
+  'Entry tickets and optional activities.',
+  'Any service not specifically mentioned in the inclusions.',
+];
+
+const KERALA_PAYMENT_POLICY_POINTS = [
+  '30 days or more before departure: 25% of total cost.',
+  '29–20 days before departure: 50% of total cost.',
+  '19 days or less before departure: 100% of total cost.',
+  'Full payment must be received as required to confirm the booking. Supplied cancellation conditions apply.',
+];
+
+const KERALA_CANCELLATION_POLICY_POINTS = [
+  'Cancellation must be communicated in writing by the person who made the booking.',
+  '30 days or more before departure: 25% of total cost.',
+  '29–20 days before departure: 50% of total cost.',
+  'Less than 19 days before departure: 100% of total cost.',
+];
+
+const KERALA_HOUSEBOAT_FEATURES = [
+  'Comfortable bedroom with attached clean toilet.',
+  'Personal cook/chef and three experienced boat crew members.',
+  'Daytime cruise through villages, islands and Kerala backwaters.',
+  'Fishing rod and water safety equipment on board.',
+  'Welcome drinks such as lime juice, tender coconut or soft drinks, plus a fruit basket.',
+  'Vegetarian, Jain and non-vegetarian food options available.',
+  'Rice, Kerala-style meals, curries, snacks and breakfast served fresh on board.',
+  'Evening tea/coffee with snacks during the backwater cruise.',
+  'Special menu requests and beverages brought by guests, subject to the supplied arrangements.',
+];
+
+const KERALA_HOUSEBOAT_MEALS = [
+  {
+    label: 'Lunch',
+    description:
+      'Rice, sambar, vegetable dishes, rasam, curd, pappad, pickle and salad; fish for non-vegetarian guests.',
+  },
+  {
+    label: 'Evening',
+    description: 'Tea/coffee with banana fry or onion pakoda.',
+  },
+  {
+    label: 'Dinner',
+    description:
+      'Rice, chapati, dal, mixed vegetable curry, curd, pickle and salad; chicken options for non-vegetarian guests.',
+  },
+  {
+    label: 'Breakfast',
+    description:
+      'Kerala idly, appam, puttu, poori, chutney, sambar, egg roast and toast.',
+  },
+];
+
 export const HOLIDAY_PACKAGES: HolidayPackage[] = [
   // ========================
   // DOMESTIC HOLIDAY PACKAGES
@@ -273,6 +335,440 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     ],
   },
   {
+    slug: 'kerala-family-gateway-3n-4d',
+    title: 'Kerala Family Gateway – 3 Nights / 4 Days',
+    destinationName: 'Kerala',
+    destinationSlug: 'kerala',
+    scope: 'domestic',
+    collectionGroup: 'kerala-family-gateway',
+    regionLabel: 'Kerala · Munnar & Alleppey',
+    durationLabel: '3 Nights / 4 Days',
+    nights: 3,
+    daysCount: 4,
+    categories: ['Family Holidays', 'Hill Stations', 'Beach Holidays'],
+    featured: true,
+    shortDescription:
+      'Hotel-based family getaway pairing 2 nights in Munnar’s misty tea hills and waterfalls with 1 night in coastal Alleppey before Cochin sightseeing.',
+    overview:
+      'Designed for families looking for a comfortable hotel-based Kerala break, this 3 Nights / 4 Days itinerary covers Cochin, Munnar’s waterfalls and tea estates, Alleppey’s beach and lighthouse, and Fort Kochi landmarks before your airport drop.',
+    priceNote: 'Price on enquiry — final quote confirmed on official VK Travels quotation',
+    heroImage: keralaMunnarTeaImg,
+    scenicTheme: 'tea-gardens',
+    paletteSeed: 21,
+    accommodationSummary: '2N Munnar Hotel + 1N Alleppey Hotel',
+    accommodationDetails: [
+      '2 nights in a standard 3-star or similar hotel in Munnar.',
+      '1 night in a standard hotel in Alleppey.',
+    ],
+    highlights: [
+      '2 nights standard 3-star or similar hotel in Munnar',
+      '1 night standard hotel in Alleppey',
+      'Cheeyappara & Valara Waterfalls, tea plantations & Eravikulam National Park',
+      'Chokramudi Peak viewpoint, Rose Garden & Botanical Garden',
+      'Alappuzha Beach, Lighthouse, Fort Kochi & Mattancherry Palace',
+    ],
+    mealsAndStayNote:
+      'Includes breakfast and dinner for 3 days as per the hotel-based 3N/4D package arrangement. Exact hotel names and arrival/check-in timings are confirmed prior to booking.',
+    inclusions: [
+      '2 nights Munnar hotel accommodation.',
+      '1 night Alleppey hotel accommodation.',
+      'Breakfast and dinner for 3 days.',
+      'AC vehicle for sightseeing.',
+      'Driver allowance, tolls and parking.',
+      'Service tax.',
+    ],
+    exclusions: KERALA_EXCLUSIONS,
+    importantInfo: [
+      'Sightseeing points such as Eravikulam National Park and waterfalls are covered as applicable to arrival and operating schedules.',
+      'Exact hotel properties, pickup time, and final quotation are shared directly by VK Travels prior to confirmation.',
+    ],
+    verificationNotes: [
+      'Accommodation covers 3 nights total: 2 nights in Munnar and 1 night in Alleppey.',
+      'The supplied 3N/4D arrival time is written as 10:00 PM while also referencing morning arrival and afternoon check-in. Confirm exact flight arrival and hotel check-in timings before publishing/confirming.',
+    ],
+    paymentPolicy:
+      '25% (30+ days before departure), 50% (29–20 days), 100% (19 days or less).',
+    paymentPolicyPoints: KERALA_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Written cancellation required. 25% (30+ days), 50% (29–20 days), 100% (less than 19 days).',
+    cancellationPolicyPoints: KERALA_CANCELLATION_POLICY_POINTS,
+    seoTitle: 'Kerala Family Gateway – 3 Nights / 4 Days | VK Travels',
+    seoDescription:
+      'Explore Munnar tea gardens, waterfalls, Alleppey beach, and Fort Kochi on this 3 Nights / 4 Days hotel-based Kerala Family Gateway package by VK Travels.',
+    days: [
+      {
+        day: 1,
+        title: 'Cochin to Munnar',
+        placesCovered:
+          'Cochin Airport · Cheeyappara & Valara Waterfalls · Tea Plantations · Eravikulam National Park · Mattupetty Dam',
+        activities: [
+          'Arrival at Cochin Airport.',
+          'Meet the travel representative and drive to Munnar (approximately 130 km).',
+          'Visit Cheeyappara and Valara Waterfalls, tea plantations, Eravikulam National Park and Mattupetty Dam, as applicable.',
+          'Hotel check-in and overnight stay in Munnar.',
+        ],
+        travelInfo: 'Approx. 130 km drive from Cochin Airport',
+        meals: 'Dinner (breakfast/dinner plan for 3 days as per confirmation)',
+        overnight: 'Munnar',
+        theme: 'waterfall-mist',
+        image: keralaWaterfallsImg,
+      },
+      {
+        day: 2,
+        title: 'Munnar Sightseeing',
+        placesCovered:
+          'Chokramudi Peak Viewpoint · CSI Christ Church · Carmelagiri Elephant Park · Munnar Rose Garden · Government Botanical Garden',
+        activities: [
+          'Breakfast at the hotel.',
+          'Visit Chokramudi Peak viewpoint, CSI Christ Church, Carmelagiri Elephant Park, Munnar Rose Garden, Government Botanical Garden and scenic viewpoints.',
+          'Return to the hotel for an overnight stay.',
+        ],
+        travelInfo: 'Munnar local sightseeing by AC vehicle',
+        meals: 'Breakfast & Dinner (as per 3-day plan)',
+        overnight: 'Munnar',
+        theme: 'tea-gardens',
+        image: keralaMunnarTeaImg,
+      },
+      {
+        day: 3,
+        title: 'Munnar to Alleppey',
+        placesCovered:
+          'Alappuzha Beach · Alappuzha Lighthouse · St. Andrew’s Basilica Church',
+        activities: [
+          'Breakfast and hotel checkout.',
+          'Drive to Alleppey (approximately 170 km).',
+          'Check in to the hotel.',
+          'Visit Alappuzha Beach, Alappuzha Lighthouse and St. Andrew’s Basilica Church.',
+          'Overnight stay in Alleppey.',
+        ],
+        travelInfo: 'Approx. 170 km drive',
+        meals: 'Breakfast & Dinner (as per 3-day plan)',
+        overnight: 'Alleppey',
+        theme: 'coastal-palm',
+        image: keralaBackwatersImg,
+      },
+      {
+        day: 4,
+        title: 'Alleppey to Cochin',
+        placesCovered:
+          'Fort Kochi · Mattancherry Palace · Lulu Shopping Mall · Cochin Airport',
+        activities: [
+          'Breakfast and checkout.',
+          'Drive to Cochin (approximately 55 km).',
+          'Visit Fort Kochi, Mattancherry Palace and Lulu Shopping Mall.',
+          'Drop at Cochin Airport.',
+        ],
+        travelInfo: 'Approx. 55 km drive to Cochin Airport',
+        meals: 'Breakfast (as per 3-day plan)',
+        overnight: 'Departure',
+        theme: 'heritage-ruins',
+        image: keralaFortKochiImg,
+      },
+    ],
+  },
+  {
+    slug: 'kerala-family-gateway-houseboat-3n-4d',
+    title: 'Kerala Family Gateway – Houseboat – 3 Nights / 4 Days',
+    destinationName: 'Kerala',
+    destinationSlug: 'kerala',
+    scope: 'domestic',
+    collectionGroup: 'kerala-family-gateway',
+    regionLabel: 'Kerala · Munnar & Alleppey Houseboat',
+    durationLabel: '3 Nights / 4 Days',
+    nights: 3,
+    daysCount: 4,
+    categories: ['Family Holidays', 'Hill Stations', 'Cruise Holidays'],
+    featured: true,
+    shortDescription:
+      'Signature 4-day Kerala holiday combining 2 nights in Munnar with an overnight standard sharing houseboat cruise on the Alleppey backwaters.',
+    overview:
+      'Enjoy two full nights amidst Munnar’s tea hills and viewpoints before heading to Alleppey for a classic Kerala backwater cruise and overnight stay aboard a standard sharing houseboat, followed by Alappuzha and Fort Kochi sightseeing.',
+    priceNote: 'Price on enquiry — final quote confirmed on official VK Travels quotation',
+    heroImage: keralaHouseboatImg,
+    scenicTheme: 'coastal-palm',
+    paletteSeed: 22,
+    accommodationSummary: '2N Munnar Hotel + 1N Alleppey Houseboat',
+    accommodationDetails: [
+      '2 nights in a standard 3-star or similar hotel in Munnar.',
+      '1 night in a standard sharing houseboat in Alleppey.',
+    ],
+    highlights: [
+      '2 nights standard 3-star or similar hotel in Munnar',
+      '1 night standard sharing houseboat in Alleppey with all onboard meals',
+      'Daytime cruise through villages, islands & Kerala backwaters',
+      'Houseboat AC timing: 9:00 PM to 6:30 AM',
+      'Fort Kochi, Mattancherry Palace & Chinese Fishing Nets',
+    ],
+    mealsAndStayNote:
+      'Daily breakfast at the hotel except on the arrival day, plus all meals during the houseboat stay (welcome drinks, lunch, evening tea/snacks, dinner, and breakfast).',
+    houseboatExperience: {
+      title: 'Experience the Kerala Houseboat',
+      subtitle: 'Standard sharing houseboat stay in Alleppey · 3 Nights / 4 Days edition',
+      imageSrc: keralaHouseboatImg,
+      features: KERALA_HOUSEBOAT_FEATURES,
+      meals: KERALA_HOUSEBOAT_MEALS,
+      acTimingLabel: 'Air-Conditioning Timings (3N/4D Houseboat)',
+      acTiming: '9:00 PM to 6:30 AM',
+    },
+    inclusions: [
+      'Accommodation as specified: 2 nights in Munnar hotel and 1 night in Alleppey sharing houseboat.',
+      'Daily breakfast at the hotel except on the arrival day.',
+      'All meals during the houseboat stay.',
+      'AC vehicle for sightseeing.',
+      'Driver allowance, tolls and parking.',
+      'Service charge.',
+    ],
+    exclusions: KERALA_EXCLUSIONS,
+    importantInfo: [
+      'Houseboat check-in is around noon; daytime cruising covers villages, islands, and backwaters.',
+      'Exact hotel names, houseboat allocation, and pickup timings are confirmed prior to booking.',
+    ],
+    verificationNotes: [
+      'Discrepancy flagged: The supplied Day 4 itinerary mentions an overnight stay at a Cochin hotel, although only 3 nights are listed in the package accommodation (2 nights Munnar + 1 night Alleppey houseboat). This has NOT been added to accommodation or duration—please confirm before publishing.',
+      'The supplied 3N/4D arrival time is written as 10:00 PM while also referencing morning arrival and afternoon check-in. Confirm exact arrival and check-in timings before confirming.',
+    ],
+    paymentPolicy:
+      '25% (30+ days before departure), 50% (29–20 days), 100% (19 days or less).',
+    paymentPolicyPoints: KERALA_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Written cancellation required. 25% (30+ days), 50% (29–20 days), 100% (less than 19 days).',
+    cancellationPolicyPoints: KERALA_CANCELLATION_POLICY_POINTS,
+    seoTitle: 'Kerala Family Gateway – Houseboat – 3 Nights / 4 Days | VK Travels',
+    seoDescription:
+      '2 nights Munnar plus 1 night Alleppey sharing houseboat with onboard Kerala meals, waterfalls, viewpoints, and Fort Kochi sightseeing.',
+    days: [
+      {
+        day: 1,
+        title: 'Cochin to Munnar',
+        placesCovered:
+          'Cochin Airport · Cheeyappara & Valara Waterfalls · Tea Plantations · Eravikulam National Park · Mattupetty Dam',
+        activities: [
+          'Arrival at Cochin Airport.',
+          'Meet the representative and drive to Munnar (approximately 130 km).',
+          'Visit Cheeyappara and Valara Waterfalls, tea plantations, Eravikulam National Park and Mattupetty Dam.',
+          'Hotel check-in and overnight stay in Munnar.',
+        ],
+        travelInfo: 'Approx. 130 km drive from Cochin Airport',
+        meals: 'As per hotel confirmation (breakfast excluded on arrival day)',
+        overnight: 'Munnar',
+        theme: 'waterfall-mist',
+        image: keralaWaterfallsImg,
+      },
+      {
+        day: 2,
+        title: 'Munnar Sightseeing',
+        placesCovered:
+          'Eravikulam National Park · Mattupetty Dam · Pothamedu View Point · CSI Christ Church · Carmelagiri Elephant Park · Chokramudi Peak · Munnar Rose Garden',
+        activities: [
+          'Breakfast at the hotel.',
+          'Visit Eravikulam National Park, Mattupetty Dam, Pothamedu View Point, CSI Christ Church, Carmelagiri Elephant Park, Chokramudi Peak, Munnar Rose Garden and scenic viewpoints.',
+          'Return to the hotel for an overnight stay.',
+        ],
+        travelInfo: 'Munnar local sightseeing by AC vehicle',
+        meals: 'Breakfast at hotel',
+        overnight: 'Munnar',
+        theme: 'tea-gardens',
+        image: keralaMunnarTeaImg,
+      },
+      {
+        day: 3,
+        title: 'Munnar to Alleppey Houseboat',
+        placesCovered: 'Alleppey · Kerala Backwater Cruise',
+        activities: [
+          'Breakfast and checkout.',
+          'Drive to Alleppey (approximately 145 km).',
+          'Houseboat check-in around noon.',
+          'Enjoy the Kerala backwater cruise and overnight stay on the houseboat.',
+        ],
+        travelInfo: 'Approx. 145 km drive',
+        meals: 'Hotel breakfast + All houseboat meals (lunch, evening snacks, dinner)',
+        overnight: 'Alleppey Houseboat',
+        theme: 'coastal-palm',
+        image: keralaHouseboatImg,
+      },
+      {
+        day: 4,
+        title: 'Alleppey and Cochin',
+        placesCovered:
+          'Alappuzha Beach · Lighthouse · St. Andrew’s Basilica Church · Fort Kochi · Mattancherry Palace · Chinese Fishing Nets · Saint Bascilla Church · Cochin Beach',
+        activities: [
+          'Breakfast and checkout from the houseboat.',
+          'Visit Alappuzha Beach, Lighthouse and St. Andrew’s Basilica Church.',
+          'Drive to Cochin (approximately 50 km).',
+          'Visit Fort Kochi, Mattancherry Palace, Chinese Fishing Nets, Saint Bascilla Church and Cochin Beach.',
+          'Pending confirmation: Supplied notes mention a Cochin hotel overnight on Day 4, though only 3 nights are included in this 3N/4D package.',
+        ],
+        travelInfo: 'Approx. 50 km drive to Cochin',
+        meals: 'Houseboat breakfast',
+        overnight: 'Pending confirmation (3N package ends Day 4)',
+        theme: 'heritage-ruins',
+        image: keralaFortKochiImg,
+      },
+    ],
+  },
+  {
+    slug: 'kerala-family-gateway-houseboat-4n-5d',
+    title: 'Kerala Family Gateway – Houseboat – 4 Nights / 5 Days',
+    destinationName: 'Kerala',
+    destinationSlug: 'kerala',
+    scope: 'domestic',
+    collectionGroup: 'kerala-family-gateway',
+    regionLabel: 'Kerala · Munnar, Thekkady & Alleppey Houseboat',
+    durationLabel: '4 Nights / 5 Days',
+    nights: 4,
+    daysCount: 5,
+    categories: ['Family Holidays', 'Hill Stations', 'Cruise Holidays', 'Adventure'],
+    featured: true,
+    shortDescription:
+      'Extended 5-day Kerala family journey adding Periyar/Thekkady wildlife forest to 2 nights in Munnar and an overnight Alleppey sharing houseboat.',
+    overview:
+      'With an added night in Periyar/Thekkady between Munnar’s tea hills and Alleppey’s backwaters, this 4 Nights / 5 Days itinerary begins and concludes at Ernakulam/Cochin Railway Station and showcases Kerala’s hills, wildlife, backwaters, and Fort Kochi coast.',
+    priceNote: 'Price on enquiry — final quote confirmed on official VK Travels quotation',
+    heroImage: keralaThekkadyImg,
+    scenicTheme: 'eastern-ghats',
+    paletteSeed: 23,
+    accommodationSummary: '2N Munnar + 1N Periyar/Thekkady + 1N Alleppey Houseboat',
+    accommodationDetails: [
+      '2 nights in a standard 3-star or similar hotel in Munnar.',
+      '1 night in a standard 3-star or similar hotel in Periyar/Thekkady.',
+      '1 night in a standard sharing houseboat in Alleppey.',
+    ],
+    highlights: [
+      '2 nights Munnar + 1 night Periyar/Thekkady + 1 night Alleppey sharing houseboat',
+      'Echo Point, Mattupetty Dam, Tea Museum, Tea Factory & Hydel Park',
+      'Periyar Forest Wildlife Sanctuary & Lake boat ride (at own expense)',
+      'Houseboat AC timing: 8:30 PM to 6:30 AM with all onboard meals',
+      'Alappuzha, Fort Kochi & final drop at Ernakulam Railway Station',
+    ],
+    mealsAndStayNote:
+      'Daily breakfast at the hotel except on the arrival day, plus all meals during the houseboat stay (welcome drinks, lunch, evening tea/snacks, dinner, and breakfast).',
+    seasonalNote:
+      'Seasonal Note (Requires Confirmation): The supplied itinerary notes that Rajamalai Eravikulam National Park may be closed up to April. Exact opening status will be confirmed prior to travel.',
+    houseboatExperience: {
+      title: 'Experience the Kerala Houseboat',
+      subtitle: 'Standard sharing houseboat stay in Alleppey · 4 Nights / 5 Days edition',
+      imageSrc: keralaHouseboatImg,
+      features: KERALA_HOUSEBOAT_FEATURES,
+      meals: KERALA_HOUSEBOAT_MEALS,
+      acTimingLabel: 'Air-Conditioning Timings (4N/5D Houseboat)',
+      acTiming: '8:30 PM to 6:30 AM',
+    },
+    inclusions: [
+      'Accommodation as specified: 2 nights in Munnar, 1 night in Periyar/Thekkady, and 1 night in Alleppey sharing houseboat.',
+      'Daily breakfast at the hotel except on the arrival day.',
+      'All meals during the houseboat stay.',
+      'AC vehicle for sightseeing.',
+      'Driver allowance, tolls and parking.',
+      'Service charge.',
+    ],
+    exclusions: KERALA_EXCLUSIONS,
+    importantInfo: [
+      'Periyar Lake boat ride is available at the traveller’s own expense.',
+      'Houseboat checkout on Day 5 is around 9:30 AM; final drop is at Ernakulam Railway Station.',
+    ],
+    verificationNotes: [
+      'The supplied 4N/5D itinerary mentions a 6:00 AM arrival and a 10:00–11:00 PM hotel check-in on Day 1. Please confirm exact arrival and hotel check-in timings prior to confirming.',
+      'Eravikulam National Park seasonal note: supplied itinerary states it may be closed up to April—confirm opening status before departure.',
+      'Final drop on Day 5 is preserved at Ernakulam Railway Station as supplied.',
+    ],
+    paymentPolicy:
+      '25% (30+ days before departure), 50% (29–20 days), 100% (19 days or less).',
+    paymentPolicyPoints: KERALA_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Written cancellation required. 25% (30+ days), 50% (29–20 days), 100% (less than 19 days).',
+    cancellationPolicyPoints: KERALA_CANCELLATION_POLICY_POINTS,
+    seoTitle: 'Kerala Family Gateway – Houseboat – 4 Nights / 5 Days | VK Travels',
+    seoDescription:
+      '2 nights Munnar, 1 night Periyar/Thekkady, and 1 night Alleppey sharing houseboat with onboard Kerala meals, Fort Kochi sightseeing, and Ernakulam Railway Station drop.',
+    days: [
+      {
+        day: 1,
+        title: 'Cochin to Munnar',
+        placesCovered:
+          'Ernakulam/Cochin Railway Station · Cheeyappara & Valara Waterfalls · Echo Point · Mattupetty Lake & Dam · Tea/Spice Plantations',
+        activities: [
+          'Arrival at Ernakulam/Cochin Railway Station.',
+          'Meet the representative and drive to Munnar (approximately 130 km).',
+          'En route visit Cheeyappara and Valara Waterfalls, if applicable.',
+          'Visit Echo Point, Mattupetty Lake, Mattupetty Dam, boating and tea/spice plantations.',
+          'Overnight stay in Munnar.',
+        ],
+        travelInfo: 'Approx. 130 km drive from Ernakulam/Cochin Railway Station',
+        meals: 'As per hotel confirmation (breakfast excluded on arrival day)',
+        overnight: 'Munnar',
+        theme: 'waterfall-mist',
+        image: keralaWaterfallsImg,
+      },
+      {
+        day: 2,
+        title: 'Munnar Sightseeing',
+        placesCovered:
+          'Munnar Tea Gardens · Tea Museum & Factory · Elephant Ride · Rose/Blossom Garden · Pothamedu View Point · Hydel Park · Pine Forest · Rajamalai Eravikulam National Park',
+        activities: [
+          'Breakfast at the hotel.',
+          'Visit Munnar Tea Gardens, Tea Museum and Tea Factory, Munnar Elephant Ride, Rose/Blossom Garden, Pothamedu View Point, Hydel Park, Pine Forest photo points, Rajamalai Eravikulam National Park and Tea Powder Shopping.',
+          'Return to the hotel for an overnight stay.',
+          'Seasonal note (requires confirmation): Eravikulam National Park may be closed up to April.',
+        ],
+        travelInfo: 'Munnar local sightseeing by AC vehicle',
+        meals: 'Breakfast at hotel',
+        overnight: 'Munnar',
+        theme: 'tea-gardens',
+        image: keralaMunnarTeaImg,
+      },
+      {
+        day: 3,
+        title: 'Munnar to Thekkady',
+        placesCovered: 'Periyar Forest Wildlife Sanctuary · Periyar Lake',
+        activities: [
+          'Breakfast and checkout.',
+          'Drive to Periyar/Thekkady.',
+          'Visit Periyar Forest Wildlife Sanctuary and enjoy the Periyar Lake boat ride (at own expense).',
+          'Overnight stay in Periyar/Thekkady.',
+        ],
+        travelInfo: 'Scenic Western Ghats drive to Periyar/Thekkady',
+        meals: 'Breakfast at hotel',
+        overnight: 'Periyar / Thekkady',
+        theme: 'alpine-lake',
+        image: keralaThekkadyImg,
+      },
+      {
+        day: 4,
+        title: 'Thekkady to Alleppey Houseboat',
+        placesCovered: 'Alleppey · Kerala Backwater Cruise',
+        activities: [
+          'Breakfast and checkout.',
+          'Drive to Alleppey.',
+          'Houseboat check-in around noon.',
+          'Enjoy the backwater cruise and overnight stay on the houseboat.',
+        ],
+        travelInfo: 'Drive to Alleppey backwaters',
+        meals: 'Hotel breakfast + All houseboat meals (lunch, evening snacks, dinner)',
+        overnight: 'Alleppey Houseboat',
+        theme: 'coastal-palm',
+        image: keralaHouseboatImg,
+      },
+      {
+        day: 5,
+        title: 'Alleppey to Cochin',
+        placesCovered:
+          'Alappuzha Beach · Lighthouse · St. Andrew’s Basilica Church · Fort Kochi · Mattancherry Palace · Chinese Fishing Nets · Saint Bascilla Church · Cochin Beach · Ernakulam Railway Station',
+        activities: [
+          'Breakfast and houseboat checkout around 9:30 AM.',
+          'Visit Alappuzha Beach, Lighthouse and St. Andrew’s Basilica Church.',
+          'Drive to Cochin (approximately 50 km).',
+          'Visit Fort Kochi, Mattancherry Palace, Chinese Fishing Nets, Saint Bascilla Church and Cochin Beach.',
+          'Evening drop at Ernakulam Railway Station.',
+        ],
+        travelInfo: 'Approx. 50 km drive to Cochin · Drop at Ernakulam Railway Station',
+        meals: 'Houseboat breakfast',
+        overnight: 'Departure',
+        theme: 'heritage-ruins',
+        image: keralaFortKochiImg,
+      },
+    ],
+  },
+  {
     slug: 'kerala-munnar-alleppey-3n-4d',
     title: 'Munnar Hills & Alleppey Backwaters',
     destinationName: 'Kerala (Munnar & Alleppey)',
@@ -288,6 +784,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     overview:
       'Crafted for long weekends and short romantic breaks from South India, this 4-day plan pairs Munnar’s crisp mountain air with an authentic backwater cruise before returning via Kochi.',
     priceNote: 'Price on enquiry — varies by houseboat category & season',
+    heroImage: '/assets/aistudio/image_2819e55e.png',
     scenicTheme: 'tea-gardens',
     paletteSeed: 15,
     highlights: [
@@ -319,6 +816,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'As per hotel plan',
         overnight: 'Munnar',
         theme: 'tea-gardens',
+        image: '/assets/aistudio/image_28a5eaa4.png',
       },
       {
         day: 2,
@@ -329,6 +827,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Breakfast if hotel-inclusive',
         overnight: 'Munnar',
         theme: 'eastern-ghats',
+        image: '/assets/aistudio/image_af54d7f6.png',
       },
       {
         day: 3,
@@ -339,6 +838,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Houseboat meals typically included (confirmed on booking)',
         overnight: 'Alleppey Houseboat',
         theme: 'coastal-palm',
+        image: '/assets/aistudio/image_27a8a09f.png',
       },
       {
         day: 4,
@@ -349,6 +849,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Breakfast',
         overnight: 'Departure',
         theme: 'heritage-ruins',
+        image: '/assets/aistudio/image_367385f9.png',
       },
     ],
   },

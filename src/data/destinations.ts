@@ -390,10 +390,10 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     indicativeBudgetInr: '₹14,500 – ₹32,000 per person (indicative estimate, subject to confirmation)',
     categories: ['Honeymoon', 'Family Holidays', 'Hill Stations', 'Cruise Holidays'],
     attractions: [
-      { name: 'Alleppey Backwaters', location: 'Alappuzha', description: 'Interconnected lagoons and canals explored via private thatched wooden houseboats.', theme: 'coastal-palm' },
-      { name: 'Munnar Tea Estates', location: 'Idukki District', description: 'Rolling emerald hills carpeted in heritage tea plantations and mist-shrouded peaks.', theme: 'tea-gardens' },
-      { name: 'Periyar Wildlife Sanctuary', location: 'Thekkady', description: 'Forested lake reserve famed for spice gardens, bamboo rafting, and wildlife spotting.', theme: 'waterfall-mist' },
-      { name: 'Fort Kochi Waterfront', location: 'Kochi', description: 'Historic spice port known for cantilevered Chinese fishing nets and colonial lanes.', theme: 'heritage-ruins' },
+      { name: 'Alleppey Backwaters', location: 'Alappuzha', description: 'Interconnected lagoons and canals explored via private thatched wooden houseboats.', theme: 'coastal-palm', image: '/assets/aistudio/image_a1196195.png' },
+      { name: 'Munnar Tea Estates', location: 'Idukki District', description: 'Rolling emerald hills carpeted in heritage tea plantations and mist-shrouded peaks.', theme: 'tea-gardens', image: '/assets/aistudio/image_25ab3d00.png' },
+      { name: 'Periyar Wildlife Sanctuary', location: 'Thekkady', description: 'Forested lake reserve famed for spice gardens, bamboo rafting, and wildlife spotting.', theme: 'waterfall-mist', image: '/assets/aistudio/image_165bfc4e.png' },
+      { name: 'Fort Kochi Waterfront', location: 'Kochi', description: 'Historic spice port known for cantilevered Chinese fishing nets and colonial lanes.', theme: 'heritage-ruins', image: '/assets/aistudio/image_b8e2ab32.png' },
     ],
     thingsToDo: [
       { title: 'Overnight Houseboat Cruise', category: 'Cruise Holidays', detail: 'Drift through Vembanad and Punnamada canals with freshly prepared Kerala meals on board.' },
