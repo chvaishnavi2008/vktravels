@@ -1,4 +1,13 @@
 import { Destination, ScenicTheme, TravelCategory } from '../types/travel';
+import pondiStreetImg from '../assets/images/pondicherry_french_quarter_1797260332526.jpg';
+import pondiBeachImg from '../assets/images/pondicherry_paradise_beach_1797260331095.jpg';
+import pondiAurovilleImg from '../assets/images/pondicherry_auroville_1797260332741.jpg';
+import vietnamHeroImg from '../assets/images/vietnam_halong_hero_1797433250221.jpg';
+import vietnamHoiAnImg from '../assets/images/vietnam_hoian_card_1797433249538.jpg';
+import vietnamNinhBinhImg from '../assets/images/vietnam_ninhbinh_card_1797433251754.jpg';
+import europeHeroImg from '../assets/images/europe_alps_hero_1797433249817.jpg';
+import europeParisImg from '../assets/images/europe_paris_card_1797433252597.jpg';
+import europeVeniceImg from '../assets/images/europe_venice_card_1797433251321.jpg';
 
 export interface StateDirectoryGroup {
   state: string;
@@ -38,6 +47,19 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
       { name: 'Rameswaram', slug: 'rameswaram', highlight: 'Ramanathaswamy temple corridors & Pamban sea bridge', categories: ['Temple Tours', 'Family Holidays'], theme: 'temple-gopuram' },
       { name: 'Madurai', slug: 'madurai', highlight: 'Meenakshi Amman gopurams & living Pandyan heritage', categories: ['Temple Tours', 'Cultural Experiences'], theme: 'temple-gopuram' },
       { name: 'Kanyakumari', slug: 'kanyakumari', highlight: 'Confluence sunrise, Vivekananda Rock & coastal cliffs', categories: ['Cultural Experiences', 'Family Holidays'], theme: 'coastal-palm' },
+      {
+        name: 'Pondicherry',
+        slug: 'pondicherry',
+        highlight: 'French colonial White Town, Paradise Beach & Auroville',
+        categories: ['Beach Holidays', 'Cultural Experiences', 'Weekend Getaways'],
+        theme: 'coastal-palm',
+        heroImage: pondiStreetImg,
+        attractionImages: [
+          pondiStreetImg,
+          pondiBeachImg,
+          pondiAurovilleImg,
+        ],
+      },
     ],
   },
   {
@@ -58,9 +80,45 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
           '/assets/aistudio/image_82c8eb7a.png',
         ],
       },
-      { name: 'Alleppey', slug: 'alleppey', highlight: 'Traditional houseboat cruises on Vembanad canals', categories: ['Honeymoon', 'Family Holidays', 'Cruise Holidays'], theme: 'coastal-palm' },
-      { name: 'Wayanad', slug: 'wayanad', highlight: 'Chembra peaks, Edakkal caves & spice plantations', categories: ['Hill Stations', 'Adventure', 'Weekend Getaways'], theme: 'waterfall-mist' },
-      { name: 'Kochi', slug: 'kochi', highlight: 'Fort Kochi Chinese fishing nets & maritime heritage', categories: ['Cultural Experiences', 'Family Holidays'], theme: 'coastal-palm' },
+      {
+        name: 'Alleppey',
+        slug: 'alleppey',
+        highlight: 'Traditional houseboat cruises on Vembanad canals',
+        categories: ['Honeymoon', 'Family Holidays', 'Cruise Holidays'],
+        theme: 'coastal-palm',
+        heroImage: '/assets/aistudio/image_e3223e92.png',
+        attractionImages: [
+          '/assets/aistudio/image_0d640b58.png',
+          '/assets/aistudio/image_2830d9ca.png',
+          '/assets/aistudio/image_82c8eb7a.png',
+        ],
+      },
+      {
+        name: 'Wayanad',
+        slug: 'wayanad',
+        highlight: 'Chembra peaks, Edakkal caves & spice plantations',
+        categories: ['Hill Stations', 'Adventure', 'Weekend Getaways'],
+        theme: 'waterfall-mist',
+        heroImage: '/assets/aistudio/image_ca28fb4f.png',
+        attractionImages: [
+          '/assets/aistudio/image_43544384.png',
+          '/assets/aistudio/image_2830d9ca.png',
+          '/assets/aistudio/image_82c8eb7a.png',
+        ],
+      },
+      {
+        name: 'Kochi',
+        slug: 'kochi',
+        highlight: 'Fort Kochi Chinese fishing nets & maritime heritage',
+        categories: ['Cultural Experiences', 'Family Holidays'],
+        theme: 'coastal-palm',
+        heroImage: '/assets/aistudio/image_288ccab3.png',
+        attractionImages: [
+          '/assets/aistudio/image_20383ee3.png',
+          '/assets/aistudio/image_2830d9ca.png',
+          '/assets/aistudio/image_82c8eb7a.png',
+        ],
+      },
       { name: 'Varkala', slug: 'varkala', highlight: 'Red laterite sea cliffs & tranquil Arabian beaches', categories: ['Beach Holidays', 'Honeymoon'], theme: 'island-cliff' },
     ],
   },
@@ -506,6 +564,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     scope: 'domestic',
     featured: true,
     scenicTheme: 'tea-gardens',
+    heroImage: '/assets/aistudio/image_31a02a58.png',
     paletteSeed: 4,
     tagline: 'Queen of the Nilgiris with heritage mountain trains, rose terraces, and eucalyptus-scented ridges.',
     overview:
@@ -515,10 +574,10 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     indicativeBudgetInr: '₹9,000 – ₹21,000 per person (indicative estimate, subject to confirmation)',
     categories: ['Hill Stations', 'Family Holidays', 'Honeymoon', 'Weekend Getaways'],
     attractions: [
-      { name: 'Government Botanical Gardens', location: 'Ooty', description: '55-acre terraced gardens displaying rare ferns, Italian flower beds, and a 20-million-year-old fossilized tree.', theme: 'tea-gardens' },
-      { name: 'Doddabetta Peak', location: 'Nilgiris', description: 'Highest point in the Nilgiri mountains (2,637m) offering sweeping vistas of misty valleys.', theme: 'eastern-ghats' },
-      { name: 'Sim’s Park & Dolphin’s Nose', location: 'Coonoor', description: 'Short scenic excursion featuring deep ravine viewpoints and heritage tea estates.', theme: 'waterfall-mist' },
-      { name: 'Pykara Lake & Waterfalls', location: 'Gudalur Road', description: 'Pine-bordered alpine lake and gentle cascades ideal for serene afternoon drives.', theme: 'alpine-lake' },
+      { name: 'Government Botanical Gardens', location: 'Ooty', description: '55-acre terraced gardens displaying rare ferns, Italian flower beds, and a 20-million-year-old fossilized tree.', theme: 'tea-gardens', image: '/assets/aistudio/image_f5fd0dd8.png' },
+      { name: 'Doddabetta Peak', location: 'Nilgiris', description: 'Highest point in the Nilgiri mountains (2,637m) offering sweeping vistas of misty valleys.', theme: 'eastern-ghats', image: '/assets/aistudio/image_99ce22b7.png' },
+      { name: 'Sim’s Park & Dolphin’s Nose', location: 'Coonoor', description: 'Short scenic excursion featuring deep ravine viewpoints and heritage tea estates.', theme: 'waterfall-mist', image: '/assets/aistudio/image_9602eef0.png' },
+      { name: 'Pykara Lake & Waterfalls', location: 'Gudalur Road', description: 'Pine-bordered alpine lake and gentle cascades ideal for serene afternoon drives.', theme: 'alpine-lake', image: '/assets/aistudio/image_625a6a1b.png' },
     ],
     thingsToDo: [
       { title: 'Nilgiri Mountain Toy Train', category: 'Sightseeing', detail: 'Ride the blue heritage coaches between Coonoor and Ooty across stone viaducts.' },
@@ -549,6 +608,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Confirmed per selected hotel plan',
           overnight: 'Ooty',
           theme: 'tea-gardens',
+          image: '/assets/aistudio/image_08e7211b.png',
         },
         {
           day: 2,
@@ -562,6 +622,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Breakfast if included in hotel plan',
           overnight: 'Ooty',
           theme: 'eastern-ghats',
+          image: '/assets/aistudio/image_28b12a92.png',
         },
         {
           day: 3,
@@ -575,6 +636,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Subject to package confirmation',
           overnight: 'Departure',
           theme: 'alpine-lake',
+          image: '/assets/aistudio/image_4c4cbf2a.png',
         },
       ],
     },
@@ -1110,6 +1172,170 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     ],
     nearbySlugs: ['rameswaram', 'maldives', 'kanyakumari', 'singapore'],
   },
+  {
+    slug: 'vietnam',
+    name: 'Vietnam',
+    stateOrRegion: 'South-East Asia',
+    country: 'Vietnam',
+    scope: 'international',
+    featured: true,
+    isOverviewOnly: true,
+    heroImage: vietnamHeroImg,
+    scenicTheme: 'tropical-lagoon',
+    paletteSeed: 14,
+    tagline: 'Emerald Ha Long Bay karsts, lantern-lit Hoi An riverside lanes, misty limestone valleys, and timeless cultural heritage.',
+    overview:
+      'Vietnam weaves dramatic natural landscapes with centuries of living heritage—from the limestone islets of Ha Long Bay and emerald river valleys of Ninh Binh to the glowing silk lanterns of Hoi An and the vibrant street-life rhythms of its historic quarters. Every region unfolds its own distinct scenery, architecture, and warm local hospitality.',
+    bestTime: 'October to April (pleasant, generally dry conditions across many regions)',
+    categories: ['Cultural Experiences', 'Family Holidays', 'Honeymoon', 'Cruise Holidays'],
+    attractions: [
+      {
+        name: 'Ha Long Bay',
+        location: 'Northern Vietnam',
+        description: 'Emerald coastal waters dotted with towering limestone karst islands and traditional wooden sailing vessels.',
+        theme: 'tropical-lagoon',
+        image: vietnamHeroImg,
+      },
+      {
+        name: 'Hoi An Ancient Town',
+        location: 'Central Vietnam',
+        description: 'Riverside heritage town admired for ochre shophouses, curved tiled roofs, and glowing evening silk lanterns.',
+        theme: 'heritage-ruins',
+        image: vietnamHoiAnImg,
+      },
+      {
+        name: 'Ninh Binh & Tam Coc',
+        location: 'Red River Delta',
+        description: 'Tranquil waterways winding between vibrant green rice paddies and steep limestone peaks.',
+        theme: 'eastern-ghats',
+        image: vietnamNinhBinhImg,
+      },
+    ],
+    thingsToDo: [
+      {
+        title: 'Scenic Bay Cruising',
+        category: 'Cruise Holidays',
+        detail: 'Sail past dramatic limestone formations across calm turquoise waters in northern Vietnam.',
+      },
+      {
+        title: 'Lantern-Lit Heritage Walks',
+        category: 'Cultural Experiences',
+        detail: 'Explore riverside promenades, traditional shophouses, and evening lantern reflections in Hoi An.',
+      },
+      {
+        title: 'Traditional Sampan River Rides',
+        category: 'Nature & Scenery',
+        detail: 'Drift quietly along emerald valley rivers framed by rice terraces and karst cliffs in Ninh Binh.',
+      },
+      {
+        title: 'Historic Quarter & Café Culture',
+        category: 'Local Life',
+        detail: 'Experience bustling artisan lanes, heritage architecture, and Vietnam’s celebrated café traditions.',
+      },
+    ],
+    travelHighlights: [
+      {
+        title: 'Dramatic Coastal & Inland Contrasts',
+        detail: 'Move effortlessly from towering limestone sea bays to serene inland river valleys and historic ports.',
+      },
+      {
+        title: 'Timeless Architectural Charm',
+        detail: 'Well-preserved trading towns, ornate pagodas, and leafy heritage boulevards throughout the country.',
+      },
+      {
+        title: 'Rich Artisan & Cultural Identity',
+        detail: 'Handcrafted silk lanterns, woven textiles, lacquerware, and vibrant riverside community life.',
+      },
+      {
+        title: 'Tailored to Your Pace',
+        detail: 'Plan a relaxed cultural escape, family holiday, or scenic coastal journey directly with VK Travels.',
+      },
+    ],
+    localFood: [],
+    nearbySlugs: ['thailand', 'singapore', 'malaysia', 'bali'],
+  },
+  {
+    slug: 'europe',
+    name: 'Europe',
+    stateOrRegion: 'Multi-Country Continental Collection',
+    country: 'Europe',
+    scope: 'international',
+    featured: true,
+    isOverviewOnly: true,
+    heroImage: europeHeroImg,
+    scenicTheme: 'alpine-lake',
+    paletteSeed: 15,
+    tagline: 'Snow-dusted Swiss Alpine lakes, timeless Parisian boulevards, Venetian canals, and centuries of art and architecture.',
+    overview:
+      'Europe brings together extraordinary cultural richness and iconic scenery across close-knit countries—from snow-capped Swiss Alpine peaks reflected in turquoise glacial lakes to the grand stone bridges of Paris and the historic waterways of Venice. Whether drawn to museums, scenic rail routes, or charming old-town squares, every region offers unforgettable character.',
+    bestTime: 'April to October (bright spring blossoms, sunny summer days, and golden autumn hues)',
+    categories: ['Cultural Experiences', 'Family Holidays', 'Honeymoon', 'Hill Stations'],
+    attractions: [
+      {
+        name: 'Swiss Alps & Glacial Lakes',
+        location: 'Switzerland',
+        description: 'Sweeping alpine ridges, emerald lakeside meadows, and picturesque chalet villages set beside mirror-clear water.',
+        theme: 'alpine-lake',
+        image: europeHeroImg,
+      },
+      {
+        name: 'Paris & the Seine',
+        location: 'France',
+        description: 'Tree-lined riverside promenades, elegant arched bridges, Haussmann avenues, and the iconic Eiffel Tower skyline.',
+        theme: 'city-skyline',
+        image: europeParisImg,
+      },
+      {
+        name: 'Venice Grand Canal',
+        location: 'Italy',
+        description: 'Historic terracotta palazzos, ornate stone bridges, and classic wooden gondolas gliding across shimmering canals.',
+        theme: 'coastal-palm',
+        image: europeVeniceImg,
+      },
+    ],
+    thingsToDo: [
+      {
+        title: 'Alpine Lakes & Mountain Vistas',
+        category: 'Hill Stations',
+        detail: 'Take in crisp mountain air, lakeside walks, and sweeping views of snow-dusted European peaks.',
+      },
+      {
+        title: 'Art, Museums & Grand Boulevards',
+        category: 'Cultural Experiences',
+        detail: 'Stroll celebrated avenues, historic squares, and world-renowned architectural landmarks.',
+      },
+      {
+        title: 'Canal & Riverfront Cruising',
+        category: 'Scenery & Leisure',
+        detail: 'See iconic European skylines and heritage facades from the calm perspective of the water.',
+      },
+      {
+        title: 'Charming Old Towns & Scenic Rail',
+        category: 'Discovery',
+        detail: 'Connect historic cities and alpine villages smoothly while enjoying timeless European café culture.',
+      },
+    ],
+    travelHighlights: [
+      {
+        title: 'Alpine Peaks to Canal Cities',
+        detail: 'Combine dramatic mountain landscapes with romantic riverfront capitals and historic coastal towns.',
+      },
+      {
+        title: 'Centuries of Living Architecture',
+        detail: 'Discover Gothic spires, Renaissance bridges, classical boulevards, and picturesque lakeside villages.',
+      },
+      {
+        title: 'Seamless Multi-Country Diversity',
+        detail: 'Experience distinct languages, traditions, and visual landscapes within easy regional reach.',
+      },
+      {
+        title: 'Designed Around Your Interests',
+        detail: 'Speak with VK Travels to shape a personalised European journey around your preferred regions and season.',
+      },
+    ],
+    localFood: [],
+    nearbySlugs: ['dubai', 'maldives', 'singapore', 'thailand'],
+  },
 ];
 
 // Build automatic rich fallback destinations for all directory places not yet in FLAGSHIP_DESTINATIONS
@@ -1156,14 +1382,18 @@ function buildDirectoryDestinations(): Destination[] {
             location: `${item.name} Surroundings`,
             description: `Unhurried day excursions showcasing the distinctive landscape and local traditions of ${group.state}.`,
             theme: 'eastern-ghats',
-            ...(item.attractionImages?.[1] ? { image: item.attractionImages[1] } : {}),
+            ...(item.attractionImages?.[1] || group.state === 'Kerala'
+              ? { image: item.attractionImages?.[1] || '/assets/aistudio/image_2830d9ca.png' }
+              : {}),
           },
           {
             name: 'Local Bazaars & Artisan Markets',
             location: `Central ${item.name}`,
             description: 'Evening strolls for regional crafts, handlooms, spices, and warm hospitality.',
             theme: 'heritage-ruins',
-            ...(item.attractionImages?.[2] ? { image: item.attractionImages[2] } : {}),
+            ...(item.attractionImages?.[2] || group.state === 'Kerala'
+              ? { image: item.attractionImages?.[2] || '/assets/aistudio/image_82c8eb7a.png' }
+              : {}),
           },
         ],
         thingsToDo: [
@@ -1196,7 +1426,26 @@ export const ALL_DESTINATIONS: Destination[] = [
   ...buildDirectoryDestinations(),
 ];
 
-export const INTERNATIONAL_DESTINATIONS = ALL_DESTINATIONS.filter((d) => d.scope === 'international');
+const INTERNATIONAL_DISPLAY_ORDER = [
+  'thailand',
+  'singapore',
+  'malaysia',
+  'bali',
+  'vietnam',
+  'dubai',
+  'sri-lanka',
+  'maldives',
+  'europe',
+  'nepal',
+];
+
+export const INTERNATIONAL_DESTINATIONS = ALL_DESTINATIONS
+  .filter((d) => d.scope === 'international')
+  .sort((a, b) => {
+    const ia = INTERNATIONAL_DISPLAY_ORDER.indexOf(a.slug);
+    const ib = INTERNATIONAL_DISPLAY_ORDER.indexOf(b.slug);
+    return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
+  });
 export const DOMESTIC_FLAGSHIP_DESTINATIONS = FLAGSHIP_DESTINATIONS.filter((d) => d.scope === 'domestic');
 
 export function getDestinationBySlug(slug?: string): Destination | undefined {

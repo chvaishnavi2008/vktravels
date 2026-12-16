@@ -10,6 +10,8 @@ import {
   ArrowRight,
   MessageCircle,
   ArrowLeft,
+  Sparkles,
+  Globe,
 } from 'lucide-react';
 import { ALL_DESTINATIONS, getDestinationBySlug } from '../data/destinations';
 import { getPackagesForDestination } from '../data/packages';
@@ -94,10 +96,12 @@ export const DestinationDetailPage: React.FC = () => {
               <Calendar className="h-4 w-4 text-[#E8D9A8]" aria-hidden="true" />
               <span>Best Time: {destination.bestTime}</span>
             </div>
-            <div className="flex items-center gap-2">
-              <Clock className="h-4 w-4 text-[#E8D9A8]" aria-hidden="true" />
-              <span>Suggested Stay: {destination.suggestedDuration}</span>
-            </div>
+            {!destination.isOverviewOnly && destination.suggestedDuration && (
+              <div className="flex items-center gap-2">
+                <Clock className="h-4 w-4 text-[#E8D9A8]" aria-hidden="true" />
+                <span>Suggested Stay: {destination.suggestedDuration}</span>
+              </div>
+            )}
           </div>
 
           <div className="mt-6 flex flex-wrap gap-3">
@@ -140,42 +144,78 @@ export const DestinationDetailPage: React.FC = () => {
             </p>
           </div>
 
-          {/* G. Suggested Duration & Indicative Budget */}
-          <aside className="lg:col-span-5 rounded-xl border border-[#35245F]/15 bg-white p-6">
-            <h3 className="font-display text-2xl font-semibold text-[#35245F]">
-              Suggested Duration & Indicative Budget
-            </h3>
-            <div className="mt-4 space-y-4 text-sm">
-              <div className="flex items-start gap-3 border-b border-[#35245F]/10 pb-3.5">
-                <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
-                <div>
-                  <p className="font-semibold text-[#35245F]">Suggested Travel Duration</p>
-                  <p className="mt-0.5 text-[#54526D]">{destination.suggestedDuration}</p>
+          {/* G. Suggested Duration & Indicative Budget (or Travel Snapshot for overview-only guides) */}
+          {destination.isOverviewOnly ? (
+            <aside className="lg:col-span-5 rounded-xl border border-[#35245F]/15 bg-white p-6">
+              <h3 className="font-display text-2xl font-semibold text-[#35245F]">
+                Destination Snapshot
+              </h3>
+              <div className="mt-4 space-y-4 text-sm">
+                <div className="flex items-start gap-3 border-b border-[#35245F]/10 pb-3.5">
+                  <Globe className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
+                  <div>
+                    <p className="font-semibold text-[#35245F]">Region</p>
+                    <p className="mt-0.5 text-[#54526D]">{destination.stateOrRegion}</p>
+                  </div>
                 </div>
-              </div>
-              <div className="flex items-start gap-3 border-b border-[#35245F]/10 pb-3.5">
-                <IndianRupee className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
-                <div>
-                  <p className="font-semibold text-[#35245F]">Indicative Budget Estimate</p>
-                  <p className="mt-0.5 tabular-nums text-[#54526D]">
-                    {destination.indicativeBudgetInr}
-                  </p>
+                <div className="flex items-start gap-3 border-b border-[#35245F]/10 pb-3.5">
+                  <Calendar className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
+                  <div>
+                    <p className="font-semibold text-[#35245F]">Best Time to Visit</p>
+                    <p className="mt-0.5 text-[#54526D]">{destination.bestTime}</p>
+                  </div>
                 </div>
+                <p className="text-xs leading-relaxed text-[#54526D]">
+                  This is a destination overview guide. Connect with VK Travels directly on WhatsApp to discuss seasonal options and travel planning tailored to your preferences.
+                </p>
               </div>
-              <p className="text-xs leading-relaxed text-[#54526D]">
-                Note: Estimates are indicative guidance only, subject to travel season, hotel selection, and transport mode—not an official fixed VK Travels package tariff.
-              </p>
-            </div>
-            <a
-              href={getDestinationWhatsAppUrl(destination.name)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-5 inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-md btn-whatsapp px-4 py-2.5 text-xs font-semibold text-[#FFFFFF]"
-            >
-              <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
-              <span>Enquire Exact Quote on WhatsApp</span>
-            </a>
-          </aside>
+              <a
+                href={getDestinationWhatsAppUrl(destination.name)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-md btn-whatsapp px-4 py-2.5 text-xs font-semibold text-[#FFFFFF]"
+              >
+                <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
+                <span>Enquire About {destination.name} on WhatsApp</span>
+              </a>
+            </aside>
+          ) : (
+            <aside className="lg:col-span-5 rounded-xl border border-[#35245F]/15 bg-white p-6">
+              <h3 className="font-display text-2xl font-semibold text-[#35245F]">
+                Suggested Duration & Indicative Budget
+              </h3>
+              <div className="mt-4 space-y-4 text-sm">
+                <div className="flex items-start gap-3 border-b border-[#35245F]/10 pb-3.5">
+                  <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
+                  <div>
+                    <p className="font-semibold text-[#35245F]">Suggested Travel Duration</p>
+                    <p className="mt-0.5 text-[#54526D]">{destination.suggestedDuration}</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3 border-b border-[#35245F]/10 pb-3.5">
+                  <IndianRupee className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
+                  <div>
+                    <p className="font-semibold text-[#35245F]">Indicative Budget Estimate</p>
+                    <p className="mt-0.5 tabular-nums text-[#54526D]">
+                      {destination.indicativeBudgetInr}
+                    </p>
+                  </div>
+                </div>
+                <p className="text-xs leading-relaxed text-[#54526D]">
+                  Note: Estimates are indicative guidance only, subject to travel season, hotel selection, and transport mode—not an official fixed VK Travels package tariff.
+                </p>
+              </div>
+              <a
+                href={getDestinationWhatsAppUrl(destination.name)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-md btn-whatsapp px-4 py-2.5 text-xs font-semibold text-[#FFFFFF]"
+              >
+                <MessageCircle className="h-4 w-4 text-[#FFFFFF]" aria-hidden="true" />
+                <span>Enquire Exact Quote on WhatsApp</span>
+              </a>
+            </aside>
+          )}
         </section>
 
         {/* C. POPULAR ATTRACTIONS */}
@@ -190,7 +230,11 @@ export const DestinationDetailPage: React.FC = () => {
             Popular Attractions in {destination.name}
           </h2>
 
-          <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div
+            className={`mt-6 grid gap-5 sm:grid-cols-2 ${
+              destination.attractions.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'
+            }`}
+          >
             {destination.attractions.map((attr, idx) => (
               <div
                 key={attr.name}
@@ -220,7 +264,7 @@ export const DestinationDetailPage: React.FC = () => {
           </div>
         </section>
 
-        {/* D. THINGS TO DO & E. LOCAL FOOD RECOMMENDATIONS */}
+        {/* D. KEY EXPERIENCES & E. SUGGESTED TRAVEL HIGHLIGHTS / LOCAL FOOD */}
         <section className="grid gap-8 lg:grid-cols-12">
           <div className="lg:col-span-6 rounded-xl border border-[#35245F]/12 bg-white p-6">
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
@@ -228,7 +272,9 @@ export const DestinationDetailPage: React.FC = () => {
               <span>Activities & Experiences</span>
             </div>
             <h2 className="mt-1.5 font-display text-3xl font-semibold text-[#35245F]">
-              Things to Do
+              {destination.travelHighlights && destination.travelHighlights.length > 0
+                ? 'Key Experiences'
+                : 'Things to Do'}
             </h2>
             <div className="mt-5 space-y-4">
               {destination.thingsToDo.map((todo) => (
@@ -250,45 +296,76 @@ export const DestinationDetailPage: React.FC = () => {
             </div>
           </div>
 
-          <div className="lg:col-span-6 rounded-xl border border-[#35245F]/12 bg-white p-6">
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
-              <Utensils className="h-4 w-4" aria-hidden="true" />
-              <span>Culinary Notes</span>
+          {destination.travelHighlights && destination.travelHighlights.length > 0 ? (
+            <div className="lg:col-span-6 rounded-xl border border-[#35245F]/12 bg-white p-6">
+              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
+                <Sparkles className="h-4 w-4" aria-hidden="true" />
+                <span>Travel Overview</span>
+              </div>
+              <h2 className="mt-1.5 font-display text-3xl font-semibold text-[#35245F]">
+                Suggested Travel Highlights
+              </h2>
+              <div className="mt-5 space-y-4">
+                {destination.travelHighlights.map((highlight) => (
+                  <div
+                    key={highlight.title}
+                    className="border-b border-[#35245F]/10 pb-4 last:border-b-0 last:pb-0"
+                  >
+                    <h3 className="text-base font-semibold text-[#35245F]">
+                      {highlight.title}
+                    </h3>
+                    <p className="mt-1 text-xs leading-relaxed text-[#54526D]">
+                      {highlight.detail}
+                    </p>
+                  </div>
+                ))}
+              </div>
             </div>
-            <h2 className="mt-1.5 font-display text-3xl font-semibold text-[#35245F]">
-              Local Food Recommendations
-            </h2>
-            <div className="mt-5 space-y-4">
-              {destination.localFood.map((dish) => (
-                <div
-                  key={dish.name}
-                  className="border-b border-[#35245F]/10 pb-4 last:border-b-0 last:pb-0"
-                >
-                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#087EAA]">
-                    {dish.type}
-                  </p>
-                  <h3 className="mt-0.5 text-base font-semibold text-[#35245F]">
-                    {dish.name}
-                  </h3>
-                  <p className="mt-1 text-xs leading-relaxed text-[#54526D]">
-                    {dish.description}
-                  </p>
-                </div>
-              ))}
+          ) : (
+            <div className="lg:col-span-6 rounded-xl border border-[#35245F]/12 bg-white p-6">
+              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
+                <Utensils className="h-4 w-4" aria-hidden="true" />
+                <span>Culinary Notes</span>
+              </div>
+              <h2 className="mt-1.5 font-display text-3xl font-semibold text-[#35245F]">
+                Local Food Recommendations
+              </h2>
+              <div className="mt-5 space-y-4">
+                {destination.localFood.map((dish) => (
+                  <div
+                    key={dish.name}
+                    className="border-b border-[#35245F]/10 pb-4 last:border-b-0 last:pb-0"
+                  >
+                    <p className="text-[11px] font-semibold uppercase tracking-wider text-[#087EAA]">
+                      {dish.type}
+                    </p>
+                    <h3 className="mt-0.5 text-base font-semibold text-[#35245F]">
+                      {dish.name}
+                    </h3>
+                    <p className="mt-1 text-xs leading-relaxed text-[#54526D]">
+                      {dish.description}
+                    </p>
+                  </div>
+                ))}
+              </div>
             </div>
-          </div>
+          )}
         </section>
 
         {/* H. AVAILABLE TOUR PACKAGES */}
         <section aria-labelledby="dest-packages-heading">
           <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
-            Curated Itineraries
+            {destination.isOverviewOnly && matchingPackages.length === 0
+              ? 'Personalised Planning'
+              : 'Curated Itineraries'}
           </p>
           <h2
             id="dest-packages-heading"
             className="mt-1 font-display text-3xl font-semibold text-[#35245F]"
           >
-            Available Packages for {destination.name}
+            {destination.isOverviewOnly && matchingPackages.length === 0
+              ? `Enquire About ${destination.name}`
+              : `Available Packages for ${destination.name}`}
           </h2>
 
           {matchingPackages.length > 0 ? (
@@ -343,10 +420,14 @@ export const DestinationDetailPage: React.FC = () => {
             <div className="mt-6 flex flex-col items-start justify-between gap-4 rounded-xl border border-[#35245F]/15 bg-white p-6 md:flex-row md:items-center">
               <div>
                 <h3 className="font-display text-2xl font-semibold text-[#35245F]">
-                  Custom {destination.name} Itinerary on Request
+                  {destination.isOverviewOnly
+                    ? `Plan a ${destination.name} Holiday with VK Travels`
+                    : `Custom ${destination.name} Itinerary on Request`}
                 </h3>
                 <p className="mt-1 max-w-2xl text-sm text-[#54526D]">
-                  We design {destination.name} trips to order based on your departure city, travel dates, and preferred vehicle or hotel standard.
+                  {destination.isOverviewOnly
+                    ? `Share your preferred travel dates, group size, and interests with our team. We will discuss available options and travel guidance directly with you.`
+                    : `We design ${destination.name} trips to order based on your departure city, travel dates, and preferred vehicle or hotel standard.`}
                 </p>
               </div>
               <button
@@ -354,19 +435,21 @@ export const DestinationDetailPage: React.FC = () => {
                 onClick={() => scrollToSection('destination-custom-planner')}
                 className="inline-flex min-h-[44px] items-center gap-2 rounded-md btn-primary-gradient px-5 py-2.5 text-sm font-semibold text-white whitespace-nowrap shrink-0 "
               >
-                <span>Request Custom Itinerary</span>
+                <span>{destination.isOverviewOnly ? 'Send Enquiry' : 'Request Custom Itinerary'}</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
           )}
         </section>
 
-        {/* I. DAY-TO-DAY TRAVEL PLANNER — COLLAPSED BY DEFAULT */}
-        <DayByDayPlanner
-          destinationName={destination.name}
-          dayItinerary={destination.dayItinerary}
-          onJumpToPlanner={() => scrollToSection('destination-custom-planner')}
-        />
+        {/* I. DAY-TO-DAY TRAVEL PLANNER — COLLAPSED BY DEFAULT (omitted for overview-only pages) */}
+        {!destination.isOverviewOnly && (
+          <DayByDayPlanner
+            destinationName={destination.name}
+            dayItinerary={destination.dayItinerary}
+            onJumpToPlanner={() => scrollToSection('destination-custom-planner')}
+          />
+        )}
 
         {/* F. NEARBY DESTINATIONS */}
         {nearbyDestinations.length > 0 && (

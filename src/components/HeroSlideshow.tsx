@@ -83,21 +83,6 @@ const HERO_SLIDES: HeroSlide[] = [
     seed: 6,
   },
   {
-    id: 'bali',
-    kicker: 'International Holiday · Indonesia',
-    destination: 'Bali',
-    titlePrefix: 'Timeless Cliffs of ',
-    titleAccent: 'Bali.',
-    subtitle:
-      'Unwind across dramatic Uluwatu ocean cliffs, emerald Ubud rice terraces, and serene island coastlines curated for couples and families.',
-    packagesUrl: '/packages?scope=international&q=Bali',
-    destinationUrl: '/destinations/bali',
-    imageSrc: '/src/assets/images/dest_bali_coast_1797001241830.jpg',
-    alt: 'Dramatic coastal stone cliff overlooking clear turquoise ocean waves in Bali',
-    theme: 'island-cliff',
-    seed: 7,
-  },
-  {
     id: 'andaman-islands',
     kicker: 'Bay of Bengal · Island Escape',
     destination: 'Andaman Islands',

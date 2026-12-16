@@ -18,6 +18,10 @@ import {
   Ship,
   UtensilsCrossed,
   Wind,
+  Waves,
+  X,
+  ChevronLeft,
+  ChevronRight,
 } from 'lucide-react';
 import { HOLIDAY_PACKAGES, getPackageBySlug } from '../data/packages';
 import { ScenicVisual } from '../components/ScenicVisual';
@@ -37,6 +41,8 @@ export const PackageDetailPage: React.FC = () => {
   const [openExclusions, setOpenExclusions] = useState(false);
   const [openPayment, setOpenPayment] = useState(true);
   const [openCancellation, setOpenCancellation] = useState(false);
+  const [openAdditionalTerms, setOpenAdditionalTerms] = useState(false);
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   // Reset accordion state & sync page title/meta description per package route
   useEffect(() => {
@@ -46,6 +52,8 @@ export const PackageDetailPage: React.FC = () => {
     setOpenExclusions(false);
     setOpenPayment(true);
     setOpenCancellation(false);
+    setOpenAdditionalTerms(false);
+    setLightboxIndex(null);
 
     if (!pkg) return;
 
@@ -66,6 +74,20 @@ export const PackageDetailPage: React.FC = () => {
       if (metaDesc && prevDesc) metaDesc.setAttribute('content', prevDesc);
     };
   }, [pkg]);
+
+  // Keyboard navigation for sightseeing gallery lightbox
+  useEffect(() => {
+    if (lightboxIndex === null || !pkg?.gallery || pkg.gallery.length === 0) return;
+    const total = pkg.gallery.length;
+    const handleKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setLightboxIndex(null);
+      if (e.key === 'ArrowRight') setLightboxIndex((i) => (i === null ? null : (i + 1) % total));
+      if (e.key === 'ArrowLeft')
+        setLightboxIndex((i) => (i === null ? null : (i - 1 + total) % total));
+    };
+    window.addEventListener('keydown', handleKey);
+    return () => window.removeEventListener('keydown', handleKey);
+  }, [lightboxIndex, pkg]);
 
   if (!pkg) {
     return (
@@ -194,6 +216,15 @@ export const PackageDetailPage: React.FC = () => {
                 Journey Highlights
               </h2>
               <p className="mt-3 text-base leading-relaxed text-[#25243A]">{pkg.overview}</p>
+
+              {pkg.packageTiers && pkg.packageTiers.length > 0 && (
+                <div className="mt-4 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-semibold text-[#54526D]">
+                  <span className="uppercase tracking-wider text-[#087EAA]">
+                    Package Categories:
+                  </span>
+                  <span className="text-[#35245F]">{pkg.packageTiers.join(' · ')}</span>
+                </div>
+              )}
 
               <ul className="mt-6 grid gap-3 sm:grid-cols-2 border-t border-[#35245F]/10 pt-5">
                 {pkg.highlights.map((hl) => (
@@ -411,6 +442,144 @@ export const PackageDetailPage: React.FC = () => {
               </section>
             )}
 
+            {/* Sightseeing Image Gallery */}
+            {pkg.gallery && pkg.gallery.length > 0 && (
+              <section className="rounded-xl border border-[#35245F]/12 bg-white p-6 md:p-8">
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
+                  Destination Views
+                </p>
+                <h2 className="mt-1 font-display text-3xl font-semibold text-[#35245F]">
+                  Sightseeing Image Gallery
+                </h2>
+                <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                  {pkg.gallery.map((item, idx) => (
+                    <button
+                      key={item.title}
+                      type="button"
+                      onClick={() => setLightboxIndex(idx)}
+                      className="group flex flex-col overflow-hidden rounded-xl border border-[#35245F]/12 bg-[#F5F8FC] text-left transition-colors hover:border-[#087EAA]/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#087EAA]"
+                    >
+                      <div className="aspect-[4/3] w-full overflow-hidden">
+                        <ScenicVisual
+                          imageSrc={item.imageSrc}
+                          alt={item.title}
+                          theme={pkg.scenicTheme}
+                          seed={pkg.paletteSeed + idx}
+                          className="h-full w-full transition-transform duration-300 group-hover:scale-105"
+                        />
+                      </div>
+                      <div className="p-3.5">
+                        <p className="font-display text-lg font-semibold leading-snug text-[#35245F]">
+                          {item.title}
+                        </p>
+                        {item.caption && (
+                          <p className="mt-0.5 text-xs leading-relaxed text-[#54526D]">
+                            {item.caption}
+                          </p>
+                        )}
+                      </div>
+                    </button>
+                  ))}
+                </div>
+              </section>
+            )}
+
+            {/* Optional Water Activities (Separate from Base Package) */}
+            {pkg.optionalActivities && (
+              <section className="overflow-hidden rounded-xl border border-[#087EAA]/25 bg-white">
+                <div className="bg-gradient-to-r from-[#241843] via-[#35245F] to-[#066287] px-6 py-5">
+                  <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#E8D9A8]">
+                    <Waves className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>Optional Add-Ons · Not Included in Base Package</span>
+                  </p>
+                  <h2 className="hero-text-shadow mt-1 font-display text-2xl font-semibold text-white sm:text-3xl">
+                    {pkg.optionalActivities.title}
+                  </h2>
+                  {pkg.optionalActivities.subtitle && (
+                    <p className="mt-0.5 text-xs text-white/85">
+                      {pkg.optionalActivities.subtitle}
+                    </p>
+                  )}
+                </div>
+
+                <div className="p-6 md:p-8 space-y-5">
+                  {pkg.optionalActivities.imageSrc && (
+                    <div className="overflow-hidden rounded-xl aspect-[21/9] w-full">
+                      <ScenicVisual
+                        imageSrc={pkg.optionalActivities.imageSrc}
+                        alt={`Optional water activities in ${pkg.destinationName}`}
+                        theme="tropical-lagoon"
+                        seed={pkg.paletteSeed}
+                        className="h-full w-full"
+                      />
+                    </div>
+                  )}
+
+                  {pkg.optionalActivities.items.length > 0 && (
+                    <div className="divide-y divide-[#35245F]/10 border-t border-b border-[#35245F]/10">
+                      {pkg.optionalActivities.items.map((activity) => (
+                        <div
+                          key={activity.name}
+                          className="flex flex-col gap-1 py-3.5 sm:flex-row sm:items-center sm:justify-between sm:gap-4"
+                        >
+                          <span className="text-sm font-medium text-[#25243A]">
+                            {activity.name}
+                          </span>
+                          {activity.price && (
+                            <span className="shrink-0 font-mono text-sm font-semibold tabular-nums text-[#087EAA]">
+                              {activity.price}
+                            </span>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+
+                  <p className="flex items-start gap-2.5 rounded-lg border border-[#087EAA]/20 bg-[#EBF1F8]/70 px-4 py-3 text-xs leading-relaxed text-[#25243A]">
+                    <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
+                    <span>{pkg.optionalActivities.note}</span>
+                  </p>
+                </div>
+              </section>
+            )}
+
+            {/* Ferry Information */}
+            {pkg.ferryInfo && (
+              <section className="rounded-xl border border-[#35245F]/12 bg-white p-6 md:p-8">
+                <div className="grid gap-6 md:grid-cols-12 md:items-center">
+                  {pkg.ferryInfo.imageSrc && (
+                    <div className="md:col-span-5">
+                      <ScenicVisual
+                        imageSrc={pkg.ferryInfo.imageSrc}
+                        alt="Inter-island ferry transfer in the Andaman Islands"
+                        theme="tropical-lagoon"
+                        seed={pkg.paletteSeed + 3}
+                        className="aspect-[4/3] w-full rounded-xl"
+                      />
+                    </div>
+                  )}
+                  <div className={pkg.ferryInfo.imageSrc ? 'md:col-span-7 space-y-2.5' : 'md:col-span-12 space-y-2.5'}>
+                    <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
+                      <Ship className="h-4 w-4" aria-hidden="true" />
+                      <span>Inter-Island Transfers</span>
+                    </p>
+                    <h2 className="font-display text-2xl font-semibold text-[#35245F]">
+                      {pkg.ferryInfo.title}
+                    </h2>
+                    <p className="text-sm leading-relaxed text-[#25243A]">
+                      {pkg.ferryInfo.description}
+                    </p>
+                    <p className="text-sm leading-relaxed text-[#54526D]">
+                      {pkg.ferryInfo.optionsNote}
+                    </p>
+                    <p className="text-xs font-medium text-[#35245F] pt-1">
+                      {pkg.ferryInfo.confirmationNote}
+                    </p>
+                  </div>
+                </div>
+              </section>
+            )}
+
             {/* Seasonal & Confirmation Notices */}
             {(pkg.seasonalNote || (pkg.verificationNotes && pkg.verificationNotes.length > 0)) && (
               <section
@@ -546,8 +715,11 @@ export const PackageDetailPage: React.FC = () => {
               </div>
             </section>
 
-            {/* Expandable Payment & Cancellation Policies */}
+            {/* Expandable Terms & Conditions: Payment, Cancellation & Additional Terms */}
             <section className="space-y-3">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
+                Terms &amp; Conditions
+              </p>
               <div className="overflow-hidden rounded-xl border border-[#35245F]/12 bg-white">
                 <button
                   type="button"
@@ -615,6 +787,38 @@ export const PackageDetailPage: React.FC = () => {
                   </div>
                 )}
               </div>
+
+              {pkg.additionalTerms && pkg.additionalTerms.length > 0 && (
+                <div className="overflow-hidden rounded-xl border border-[#35245F]/12 bg-white">
+                  <button
+                    type="button"
+                    onClick={() => setOpenAdditionalTerms((prev) => !prev)}
+                    aria-expanded={openAdditionalTerms}
+                    className="flex w-full items-center justify-between px-6 py-4 text-left hover:bg-[#EBF1F8]/40 transition-colors"
+                  >
+                    <span className="font-display text-xl font-semibold text-[#35245F]">
+                      Additional Terms &amp; Booking Conditions
+                    </span>
+                    {openAdditionalTerms ? (
+                      <ChevronUp className="h-4 w-4 text-[#35245F]" aria-hidden="true" />
+                    ) : (
+                      <ChevronDown className="h-4 w-4 text-[#35245F]" aria-hidden="true" />
+                    )}
+                  </button>
+                  {openAdditionalTerms && (
+                    <div className="border-t border-[#35245F]/10 px-6 py-4 text-sm leading-relaxed text-[#25243A]">
+                      <ul className="space-y-2">
+                        {pkg.additionalTerms.map((term) => (
+                          <li key={term} className="flex items-start gap-2.5">
+                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#087EAA]" aria-hidden="true" />
+                            <span>{term}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                </div>
+              )}
             </section>
 
             {/* Prominent Bottom Booking / Contact Section */}
@@ -740,7 +944,7 @@ export const PackageDetailPage: React.FC = () => {
                   className="group overflow-hidden rounded-xl border border-[#35245F]/12 bg-white transition-colors hover:border-[#087EAA]/50"
                 >
                   <ScenicVisual
-                    imageSrc={rel.heroImage}
+                    imageSrc={rel.cardImage || rel.heroImage}
                     alt={rel.title}
                     theme={rel.scenicTheme}
                     seed={rel.paletteSeed}
@@ -760,6 +964,79 @@ export const PackageDetailPage: React.FC = () => {
           </section>
         )}
       </div>
+
+      {/* Sightseeing Gallery Lightbox */}
+      {lightboxIndex !== null && pkg.gallery && pkg.gallery[lightboxIndex] && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={pkg.gallery[lightboxIndex].title}
+          onClick={() => setLightboxIndex(null)}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#18102C]/90 p-4 sm:p-8"
+        >
+          <button
+            type="button"
+            onClick={() => setLightboxIndex(null)}
+            aria-label="Close image preview"
+            className="absolute right-4 top-4 inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-black/40 text-white hover:bg-white/20 transition-colors"
+          >
+            <X className="h-5 w-5" aria-hidden="true" />
+          </button>
+
+          {pkg.gallery.length > 1 && (
+            <>
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setLightboxIndex((i) =>
+                    i === null ? null : (i - 1 + pkg.gallery!.length) % pkg.gallery!.length
+                  );
+                }}
+                aria-label="Previous image"
+                className="absolute left-3 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-black/40 text-white hover:bg-white/20 transition-colors sm:left-6"
+              >
+                <ChevronLeft className="h-5 w-5" aria-hidden="true" />
+              </button>
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setLightboxIndex((i) =>
+                    i === null ? null : (i + 1) % pkg.gallery!.length
+                  );
+                }}
+                aria-label="Next image"
+                className="absolute right-3 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-black/40 text-white hover:bg-white/20 transition-colors sm:right-6"
+              >
+                <ChevronRight className="h-5 w-5" aria-hidden="true" />
+              </button>
+            </>
+          )}
+
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="max-w-4xl w-full overflow-hidden rounded-xl bg-[#241843]"
+          >
+            <img
+              src={pkg.gallery[lightboxIndex].imageSrc}
+              alt={pkg.gallery[lightboxIndex].title}
+              referrerPolicy="no-referrer"
+              className="max-h-[75vh] w-full object-contain bg-black/40"
+            />
+            <div className="px-5 py-4 text-white">
+              <p className="font-display text-2xl font-semibold">
+                {pkg.gallery[lightboxIndex].title}
+              </p>
+              {pkg.gallery[lightboxIndex].caption && (
+                <p className="mt-1 text-sm text-white/80">
+                  {pkg.gallery[lightboxIndex].caption}
+                </p>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

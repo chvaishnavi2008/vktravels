@@ -374,10 +374,10 @@ export const AboutPage: React.FC = () => {
       <section className="bg-white py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#087EAA]">
+            <p className="text-xl font-semibold uppercase tracking-[0.16em] text-[#087EAA] sm:text-2xl lg:text-[1.75rem]">
               Our Services
             </p>
-            <h2 className="mt-3 font-serif text-3xl font-semibold leading-tight text-[#35245F] sm:text-4xl lg:text-[2.75rem]">
+            <h2 className="mt-2.5 font-serif text-3xl font-semibold leading-tight text-[#35245F] sm:text-4xl lg:text-[2.75rem]">
               Complete Travel Solutions Under One Roof
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#54526D]">

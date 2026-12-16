@@ -1,10 +1,15 @@
 import React, { useMemo, useState, useEffect } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { Search, MessageCircle, Clock, RotateCcw } from 'lucide-react';
+import { ArrowRight, Search, MessageCircle, Clock, RotateCcw } from 'lucide-react';
 import { HOLIDAY_PACKAGES } from '../data/packages';
+import { INTERNATIONAL_DESTINATIONS } from '../data/destinations';
 import { ScenicVisual } from '../components/ScenicVisual';
 import { HolidayPackage, TravelCategory } from '../types/travel';
-import { getPackageWhatsAppUrl } from '../utils/whatsapp';
+import {
+  buildWhatsAppUrl,
+  getDestinationWhatsAppUrl,
+  getPackageWhatsAppUrl,
+} from '../utils/whatsapp';
 
 const CATEGORIES: ('All' | TravelCategory)[] = [
   'All',
@@ -61,10 +66,28 @@ export const PackagesPage: React.FC = () => {
   const keralaGatewayPackages = domesticPackages.filter(
     (p) => p.collectionGroup === 'kerala-family-gateway'
   );
+  const southIndiaGetaways = domesticPackages.filter(
+    (p) => p.collectionGroup === 'south-india-getaways'
+  );
   const otherDomesticPackages = domesticPackages.filter(
-    (p) => p.collectionGroup !== 'kerala-family-gateway'
+    (p) => !p.collectionGroup
   );
   const internationalPackages = filtered.filter((p) => p.scope === 'international');
+  const filteredInternationalDestinations = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return INTERNATIONAL_DESTINATIONS.filter((dest) => {
+      if (category !== 'All' && !dest.categories.includes(category)) return false;
+      if (q) {
+        return (
+          dest.name.toLowerCase().includes(q) ||
+          dest.country.toLowerCase().includes(q) ||
+          dest.stateOrRegion.toLowerCase().includes(q) ||
+          dest.tagline.toLowerCase().includes(q)
+        );
+      }
+      return true;
+    });
+  }, [category, query]);
 
   const resetFilters = () => {
     setScope('all');
@@ -81,7 +104,7 @@ export const PackagesPage: React.FC = () => {
     >
       <div className="aspect-[16/10] overflow-hidden">
         <ScenicVisual
-          imageSrc={pkg.heroImage}
+          imageSrc={pkg.cardImage || pkg.heroImage}
           alt={`${pkg.title} — ${pkg.durationLabel}`}
           theme={pkg.scenicTheme}
           seed={pkg.paletteSeed}
@@ -121,7 +144,11 @@ export const PackagesPage: React.FC = () => {
             View Package
           </Link>
           <a
-            href={getPackageWhatsAppUrl(pkg.title, pkg.durationLabel)}
+            href={
+              pkg.whatsappMessage
+                ? buildWhatsAppUrl(pkg.whatsappMessage)
+                : getPackageWhatsAppUrl(pkg.title, pkg.durationLabel)
+            }
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-md btn-whatsapp px-3 py-2 text-xs font-semibold text-[#FFFFFF] whitespace-nowrap shrink-0"
@@ -271,6 +298,26 @@ export const PackagesPage: React.FC = () => {
               </div>
             )}
 
+            {/* Dedicated South India Tour Packages Showcase (Ooty, Pondicherry, Madurai & Kodaikanal) */}
+            {southIndiaGetaways.length > 0 && (
+              <div className="mt-8 overflow-hidden rounded-2xl border border-[#35245F]/15 bg-white shadow-[0_14px_38px_rgba(53,36,95,0.08)]">
+                <div className="bg-gradient-to-r from-[#241843] via-[#35245F] to-[#066287] px-6 py-7 sm:px-8">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#E8D9A8]">
+                    Hill Stations &amp; Coastal Escapes
+                  </p>
+                  <h3 className="hero-text-shadow mt-1.5 font-display text-3xl font-semibold text-white sm:text-4xl">
+                    <span className="hero-gold-accent">Ooty, Pondicherry</span> &amp; Kodaikanal
+                  </h3>
+                  <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/88">
+                    Separate 2 Nights / 3 Days itineraries across the Nilgiri tea hills, Pondicherry’s French coast, and Madurai–Kodaikanal’s misty peaks.
+                  </p>
+                </div>
+                <div className="grid gap-6 p-6 md:grid-cols-2 lg:grid-cols-3 sm:p-7">
+                  {southIndiaGetaways.map(renderPackageCard)}
+                </div>
+              </div>
+            )}
+
             {otherDomesticPackages.length > 0 ? (
               <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
                 {otherDomesticPackages.map(renderPackageCard)}
@@ -294,8 +341,73 @@ export const PackagesPage: React.FC = () => {
                 id="intl-pkg-heading"
                 className="mt-1 font-display text-3xl font-semibold text-[#35245F]"
               >
-                International Holiday Packages ({internationalPackages.length})
+                International Destinations ({filteredInternationalDestinations.length})
               </h2>
+            </div>
+
+            {filteredInternationalDestinations.length > 0 ? (
+              <div className="mt-6 grid gap-5 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5">
+                {filteredInternationalDestinations.map((dest) => (
+                  <article
+                    key={dest.slug}
+                    className="group flex flex-col overflow-hidden rounded-xl border border-[#35245F]/15 bg-white transition-colors hover:border-[#087EAA]/50"
+                  >
+                    <Link
+                      to={`/destinations/${dest.slug}`}
+                      className="block aspect-[4/3] overflow-hidden"
+                    >
+                      <ScenicVisual
+                        imageSrc={dest.heroImage}
+                        alt={`${dest.name}, ${dest.country}`}
+                        theme={dest.scenicTheme}
+                        seed={dest.paletteSeed}
+                        className="h-full w-full group-hover:scale-[1.03] transition-transform duration-500"
+                      />
+                    </Link>
+                    <div className="flex flex-1 flex-col justify-between p-4">
+                      <div>
+                        <p className="text-[11px] font-medium text-[#54526D]">
+                          {dest.stateOrRegion}
+                        </p>
+                        <h3 className="mt-0.5 font-display text-2xl font-semibold text-[#35245F]">
+                          {dest.name}
+                        </h3>
+                        <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#54526D]">
+                          {dest.tagline}
+                        </p>
+                      </div>
+                      <div className="mt-4 flex items-center justify-between gap-2 border-t border-[#35245F]/10 pt-3">
+                        <Link
+                          to={`/destinations/${dest.slug}`}
+                          className="inline-flex items-center gap-1 text-xs font-semibold text-[#087EAA] hover:text-[#35245F] transition-colors"
+                        >
+                          <span>Explore Overview</span>
+                          <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                        </Link>
+                        <a
+                          href={getDestinationWhatsAppUrl(dest.name)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`Enquire about ${dest.name} on WhatsApp`}
+                          className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md btn-whatsapp text-[#FFFFFF]"
+                        >
+                          <MessageCircle className="h-3.5 w-3.5 text-[#FFFFFF]" aria-hidden="true" />
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            ) : (
+              <p className="mt-6 text-sm text-[#54526D]">
+                No international destinations match your selected filters.
+              </p>
+            )}
+
+            <div className="mt-12 border-b border-[#35245F]/12 pb-3">
+              <h3 className="font-display text-2xl font-semibold text-[#35245F]">
+                International Holiday Packages ({internationalPackages.length})
+              </h3>
             </div>
 
             {internationalPackages.length > 0 ? (

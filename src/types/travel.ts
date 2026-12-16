@@ -64,8 +64,9 @@ export interface Destination {
   tagline: string;
   overview: string;
   bestTime: string;
-  suggestedDuration: string;
-  indicativeBudgetInr: string;
+  suggestedDuration?: string;
+  indicativeBudgetInr?: string;
+  isOverviewOnly?: boolean;
   categories: TravelCategory[];
   heroImage?: string;
   scenicTheme: ScenicTheme;
@@ -74,6 +75,10 @@ export interface Destination {
   thingsToDo: {
     title: string;
     category: string;
+    detail: string;
+  }[];
+  travelHighlights?: {
+    title: string;
     detail: string;
   }[];
   localFood: LocalFoodItem[];
@@ -102,13 +107,15 @@ export interface HolidayPackage {
   verifiedPriceInr?: string;
   priceNote: string;
   heroImage?: string;
+  cardImage?: string;
   scenicTheme: ScenicTheme;
   paletteSeed: number;
   highlights: string[];
+  packageTiers?: string[];
   mealsAndStayNote: string;
   accommodationSummary?: string;
   accommodationDetails?: string[];
-  collectionGroup?: 'kerala-family-gateway';
+  collectionGroup?: 'kerala-family-gateway' | 'south-india-getaways';
   seasonalNote?: string;
   verificationNotes?: string[];
   houseboatExperience?: {
@@ -123,6 +130,28 @@ export interface HolidayPackage {
     acTimingLabel: string;
     acTiming: string;
   };
+  gallery?: {
+    imageSrc: string;
+    title: string;
+    caption?: string;
+  }[];
+  optionalActivities?: {
+    title: string;
+    subtitle?: string;
+    imageSrc?: string;
+    note: string;
+    items: {
+      name: string;
+      price?: string;
+    }[];
+  };
+  ferryInfo?: {
+    title: string;
+    description: string;
+    optionsNote: string;
+    confirmationNote: string;
+    imageSrc?: string;
+  };
   inclusions: string[];
   exclusions: string[];
   visaInfo?: string;
@@ -131,6 +160,7 @@ export interface HolidayPackage {
   paymentPolicyPoints?: string[];
   cancellationPolicy: string;
   cancellationPolicyPoints?: string[];
+  additionalTerms?: string[];
   seoTitle?: string;
   seoDescription?: string;
   whatsappMessage?: string;

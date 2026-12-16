@@ -247,7 +247,9 @@ export const HomePage: React.FC = () => {
                 </div>
                 <div className="p-4 sm:p-5">
                   <p className="text-xs font-semibold text-[#E8D9A8]">
-                    {dest.country} · {dest.suggestedDuration.split(',')[0]}
+                    {dest.suggestedDuration
+                      ? `${dest.country} · ${dest.suggestedDuration.split(',')[0]}`
+                      : dest.stateOrRegion}
                   </p>
                   <h3 className="mt-1 font-display text-2xl font-bold text-white">
                     {dest.name}
