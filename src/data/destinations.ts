@@ -27,6 +27,7 @@ import sgJewelChangiImg from '../assets/images/singapore_jewel_changi_1797572201
 import sgMerlionParkImg from '../assets/images/singapore_merlion_park_1797581072511.jpg';
 import sgNightSafariImg from '../assets/images/singapore_night_safari_1797581071728.jpg';
 import sgCableCarImg from '../assets/images/singapore_cable_car_1797581074011.jpg';
+import dubai4n5dBurjKhalifaImg from '../assets/images/dubai_4n5d_burj_khalifa.jpg';
 
 export interface StateDirectoryGroup {
   state: string;
@@ -667,6 +668,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     country: 'India',
     scope: 'domestic',
     featured: true,
+    heroImage: '/assets/aistudio/image_7a03187e.png',
     scenicTheme: 'tropical-lagoon',
     paletteSeed: 5,
     tagline: 'Emerald Bay of Bengal archipelago with coral reefs, white-sand coves, and maritime history.',
@@ -677,10 +679,10 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     indicativeBudgetInr: '₹22,000 – ₹45,000 per person excluding flights (indicative estimate, subject to confirmation)',
     categories: ['Beach Holidays', 'Honeymoon', 'Family Holidays', 'Cruise Holidays'],
     attractions: [
-      { name: 'Radhanagar Beach (Beach No. 7)', location: 'Havelock Island', description: 'Wide crescent of fine white sand framed by lush tropical forest and gentle twilight surf.', theme: 'tropical-lagoon' },
-      { name: 'Cellular Jail National Memorial', location: 'Port Blair', description: 'Poignant colonial heritage complex with evening Light & Sound storytelling.', theme: 'heritage-ruins' },
-      { name: 'Elephant Beach & Coral Reefs', location: 'Havelock Island', description: 'Calm turquoise shallows suited for guided snorkelling and sea walking.', theme: 'coastal-palm' },
-      { name: 'Natural Coral Bridge', location: 'Neil Island', description: 'Dramatic tidal rock arch flanked by reef pools and quiet coastal paths.', theme: 'island-cliff' },
+      { name: 'Radhanagar Beach (Beach No. 7)', location: 'Havelock Island', description: 'Wide crescent of fine white sand framed by lush tropical forest and gentle twilight surf.', theme: 'tropical-lagoon', image: '/assets/aistudio/image_a4f1f435.png' },
+      { name: 'Cellular Jail National Memorial', location: 'Port Blair', description: 'Poignant colonial heritage complex with evening Light & Sound storytelling.', theme: 'heritage-ruins', image: '/assets/aistudio/image_b036881a.png' },
+      { name: 'Elephant Beach & Coral Reefs', location: 'Havelock Island', description: 'Calm turquoise shallows suited for guided snorkelling and sea walking.', theme: 'coastal-palm', image: '/assets/aistudio/image_2472a4b9.png' },
+      { name: 'Natural Coral Bridge', location: 'Neil Island', description: 'Dramatic tidal rock arch flanked by reef pools and quiet coastal paths.', theme: 'island-cliff', image: '/assets/aistudio/image_6b01d7d7.png' },
     ],
     thingsToDo: [
       { title: 'High-Speed Inter-Island Ferry', category: 'Cruise Holidays', detail: 'Sail between Port Blair, Havelock, and Neil Island aboard comfortable catamarans.' },
@@ -1022,6 +1024,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     country: 'UAE',
     scope: 'international',
     featured: true,
+    heroImage: '/assets/aistudio/image_f49b3343.png',
     scenicTheme: 'desert-palace',
     paletteSeed: 9,
     tagline: 'Record-setting architectural skylines, golden Arabian desert dunes, and Dhow Marina evenings.',
@@ -1032,10 +1035,11 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     indicativeBudgetInr: '₹48,000 – ₹88,000 per person excluding flights (indicative estimate, subject to confirmation)',
     categories: ['Family Holidays', 'Honeymoon', 'Adventure', 'Cruise Holidays'],
     attractions: [
-      { name: 'Burj Khalifa At The Top & Dubai Mall', location: 'Downtown Dubai', description: 'Panoramic 124th/125th-floor skyline vistas paired with choreographed fountain shows.', theme: 'city-skyline' },
-      { name: 'Red Dunes Desert Safari', location: 'Lahbab Desert', description: 'Golden evening dune drives, camel rides, henna art, and open-air Bedouin camp dinners.', theme: 'desert-palace' },
-      { name: 'Museum of the Future & Dubai Frame', location: 'Sheikh Zayed Road', description: 'Architectural icons bridging historic Deira districts with futuristic skyscrapers.', theme: 'city-skyline' },
-      { name: 'Dubai Marina Dhow Cruise', location: 'Dubai Marina', description: 'Gentle two-hour wooden dhow dinner voyage beneath illuminated waterfront towers.', theme: 'coastal-palm' },
+      { name: 'Burj Khalifa At The Top & Dubai Mall', location: 'Downtown Dubai', description: 'Panoramic 124th/125th-floor skyline vistas paired with choreographed fountain shows.', theme: 'city-skyline', image: dubai4n5dBurjKhalifaImg },
+      { name: 'Red Dunes Desert Safari', location: 'Lahbab Desert', description: 'Golden evening dune drives, camel rides, henna art, and open-air Bedouin camp dinners.', theme: 'desert-palace', image: '/assets/aistudio/image_79de9836.png' },
+      { name: 'Museum of the Future & Dubai Frame', location: 'Sheikh Zayed Road', description: 'Architectural icons bridging historic Deira districts with futuristic skyscrapers.', theme: 'city-skyline', image: '/assets/aistudio/image_939e82a5.png' },
+      { name: 'Dubai Marina Dhow Cruise', location: 'Dubai Marina', description: 'Gentle two-hour wooden dhow dinner voyage beneath illuminated waterfront towers.', theme: 'coastal-palm', image: '/assets/aistudio/image_cdcc049b.png' },
+      { name: 'Dubai Creek, Gold & Spice Souk', location: 'Deira & Al Fahidi', description: 'Traditional wooden abra creek crossings past historic wind-tower quarters into vibrant spice and gold markets.', theme: 'heritage-ruins', image: '/assets/aistudio/image_e1254bc4.png' },
     ],
     thingsToDo: [
       { title: 'Evening Desert Safari & BBQ Dinner', category: 'Adventure', detail: '4x4 dune bashing followed by Tanoura and cultural performances under desert stars.' },

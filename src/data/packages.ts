@@ -91,6 +91,35 @@ import sgMarinaBaySandsPoolImg from '../assets/images/marina_bay_sands_179757220
 import sgJewelChangiImg from '../assets/images/singapore_jewel_changi_1797572201607.jpg';
 import sgBirdParadiseImg from '../assets/images/singapore_bird_paradise_1797581070860.jpg';
 import sgOrchidGardenImg from '../assets/images/singapore_orchid_garden_1797581073268.jpg';
+import dubai4n5dSkylineMarinaImg from '../assets/images/dubai_4n5d_skyline_marina.jpg';
+import dubai4n5dBurjKhalifaImg from '../assets/images/dubai_4n5d_burj_khalifa.jpg';
+import dubai5n6dPalmJumeirahImg from '../assets/images/dubai_5n6d_palm_jumeirah.jpg';
+import dubai5n6dAquariumTunnelImg from '../assets/images/dubai_5n6d_aquarium_tunnel.jpg';
+import dubai5n6dWildWadiImg from '../assets/images/dubai_5n6d_wild_wadi.jpg';
+import dubai5n6dFerrariWorldImg from '../assets/images/dubai_5n6d_ferrari_world.jpg';
+import vietnamHalongHeroImg from '../assets/images/vietnam_halong_hero_1797433250221.jpg';
+import vietnam3n4dLuonCaveJunkImg from '../assets/images/vietnam_3n4d_luon_cave_junk.jpg';
+import vietnam5n6dSungHungPagodaImg from '../assets/images/vietnam_5n6d_sung_hung_pagoda.jpg';
+
+const dubaiHeroPanoramaImg = '/assets/aistudio/image_f49b3343.png';
+const dubaiMarinaDhowImg = '/assets/aistudio/image_cdcc049b.png';
+const dubaiDesertSunsetImg = '/assets/aistudio/image_79de9836.png';
+const abuDhabiGrandMosqueImg = '/assets/aistudio/image_fdc07864.png';
+const dubaiMuseumFutureImg = '/assets/aistudio/image_939e82a5.png';
+const dubaiGoldSoukCreekImg = '/assets/aistudio/image_e1254bc4.png';
+const vietnamHcmcSkylineImg = '/assets/aistudio/image_a11c208e.png';
+const vietnamCuChiTunnelsImg = '/assets/aistudio/image_360582a3.png';
+const vietnamPhuQuocBeachImg = '/assets/aistudio/image_932a0d96.png';
+const vietnamHanoiHoanKiemImg = '/assets/aistudio/image_39b31424.png';
+const vietnamHalongCruiseSunsetImg = '/assets/aistudio/image_b4e3068f.png';
+const vietnamTamCocBoatsImg = '/assets/aistudio/image_9d307be4.png';
+const vietnamPhuQuocWaterfallImg = '/assets/aistudio/image_ac35615a.png';
+const andamanDestinationHeroImg = '/assets/aistudio/image_7a03187e.png';
+const andamanCorbynsPalmsImg = '/assets/aistudio/image_d479f783.png';
+const andamanCellularMemorialImg = '/assets/aistudio/image_b036881a.png';
+const andamanRadhanagarSunsetImg = '/assets/aistudio/image_a4f1f435.png';
+const andamanScubaCoralImg = '/assets/aistudio/image_2472a4b9.png';
+const andamanKalapatharDuskImg = '/assets/aistudio/image_a2b49107.png';
 
 const BALI_PDF_BASE_INCLUSIONS = [
   'Private AC Vehicle for pickup and drop at all destinations.',
@@ -249,6 +278,141 @@ const MALDIVES_PDF_VERIFICATION_NOTES = [
   'Payment policy timing notice: The supplied PDF lists 100% payment at 15 days or less before departure while also stating the booking is liable to be cancelled if 100% payment is not received less than 20 days before departure.',
   'Cancellation boundary overlap notice: The supplied tiers overlap on exact boundary days (30 days: 10% vs 50%; 15 days: 50% vs 75%; 10 days: 75% vs 100%) and mention both "VK Travels" and "VK Tours and Travels". Confirm exact cut-off dates on quotation.',
   'Pricing & hotel confirmation: Package prices, specific resort/hotel names, and flight schedules are not listed in the supplied PDF documents and are shared directly on enquiry.',
+];
+
+const DUBAI_PDF_INCLUSIONS = [
+  'Private AC Vehicle for pickup and drop at all destinations.',
+  'Havelock / Neil by Luxury/Private/Government Ferry /Similar.',
+  'Exclusive vehicle for complete tour as per the itinerary (Point to Point basis).',
+  'Entry permits, Entry tickets, Parking charges, Boat tickets/Ferry tickets wherever required.',
+  'Tour assistance at all arrival and departure points.',
+  'Accommodation on double sharing basis at respective hotels.',
+  'Daily complimentary breakfast at Hotel.',
+  'A complimentary pick up and drop for shopping.',
+  'Meet and greet service at Airport.',
+];
+
+const DUBAI_PDF_EXCLUSIONS = [
+  'Ross Island maintenance entry ticket of worth Rs. 30/- per person.',
+  'Note: The above are excluded, as they are to be paid directly on spot when you enter Ross Island.',
+  'All kind of personal expenses such as tips, laundry, telephone bills, beverages, etc.',
+  'It also does not include any meals unless and otherwise specifically mentioned.',
+  'Domestic or International Airfare.',
+  'Camera fee (still or movie).',
+  'Additional sightseeing charges or extra usage of vehicle.',
+  'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
+  'Everything not mentioned in the inclusions.',
+];
+
+const DUBAI_PDF_PAYMENT_POLICY_POINTS = [
+  'Advance Booking Fee — 30 days or more before date of departure: 60% of total cost.',
+  'Advance Booking Fee — 29 - 20 days before date of departure: 80% of total cost.',
+  'Advance Booking Fee — 15 days or less before date of departure: 100% of total cost.',
+  'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure (stated in supplied PDF — please confirm deadline with VK Travels).',
+];
+
+const DUBAI_PDF_CANCELLATION_POLICY_POINTS = [
+  '5% retention will be charged if booking is cancelled any time after confirming the package.',
+  '10% of retention will be applicable if any Reservation cancelled before 30 days.',
+  'Any Reservation cancelled between 15 days to 30 days of arrival: 50% retention will be charged.',
+  'Any Reservation cancelled between 10 days to 15 days of arrival: 75% retention will be charged.',
+  'Reservation cancelled within 10 days of arrival: 100% retention will be charged.',
+  'No refund for cancellation received on bookings from 15th Dec to 15th Jan.',
+  'VK Travels is not responsible for cancellation of the services by the clients due to climatic change or any reason (like Hotels, ferries, cruise, vehicles, shows etc.).',
+  'In addition to the above cancellation charges, you may be subjected to cancellation policy of the suppliers/vendors applicable to your particular arrangements.',
+  'All refunds will be processed within but not limited to 30 days of cancellation of service, provided by whatever means feasible to VK Tours and Travels.',
+  'Customers are requested to provide correct information; in case of wrong information provided (even if by mistake) and if any issues/dispute arise, VK Tours and Travels will not entertain those and the client bears the problems/fine/extra expenses.',
+];
+
+const DUBAI_PDF_GENERAL_INFO = [
+  'The itinerary is tentative; the days and timings may be changed depending upon availability.',
+  'If some of the museums stated in the first day remain unvisited due to lack of time, we will try to cover those on the last day; if any museum remains unvisited even after the last day due to lack of time or museum holiday, there will not be any reimbursement.',
+  'Breakfast is not included on day of arrival and the hotels will charge extra for the same.',
+  'Please intimate and check your breakfast and lunch time at the hotel; you may have to skip some complimentary breakfast or paid lunch at the hotel due to the sightseeing/tour timings.',
+  'The car provided is only for pick up and drop or as per itinerary; any extra usage will be chargeable extra.',
+  'Supplied document notes (verbatim template conditions from PDF): All museums are closed on Monday; North Bay and Ross Island are closed on Wednesday; Limestone cave / Baratang tour is closed on Monday; carry ID Proofs for Havelock, Neil Island, Ross Island, North Bay, Jollybuoy or Wandoor; early checkout at hotels in Andaman and Wandoor snorkeling at Jolly Buoy or Red Skin per Forest Department permit; activities at Andaman begin at specific allotted times; destination may have limited facilities.',
+];
+
+const DUBAI_PDF_COMMON_VERIFICATION_NOTES = [
+  'Template overlap in supplied PDFs: The Package Includes, Package Excludes, and General Information sections in both Dubai documents retain Andaman itinerary boilerplate (Havelock / Neil ferry, Ross Island Rs. 30/- maintenance entry ticket, Monday museum / Baratang / Wednesday North Bay & Ross Island closures, Wandoor / Jolly Buoy snorkeling, and Andaman hotel policies). Confirm Dubai-specific inclusions, UAE Tourist Visa, and Tourism Dirham details directly with VK Travels prior to booking.',
+  'Payment & cancellation policy notice: Supplied policy states 100% payment 15 days or less before departure while warning of cancellation if 100% payment is not received less than 20 days prior; cancellation tiers overlap on boundary days (30 days: 10% vs 50%; 15 days: 50% vs 75%; 10 days: 75% vs 100%) and cite both "VK Travels" and "VK Tours and Travels".',
+  'Pricing & airfare confirmation: Package cost, UAE visa fee, and international airfare are not specified in the supplied Dubai PDFs and are confirmed directly on enquiry.',
+];
+
+const VIETNAM_PDF_BASE_INCLUSIONS = [
+  'Private AC Vehicle for pickup and drop at all destinations.',
+  'Havelock / Neil by Luxury/Private/Government Ferry /Similar.',
+  'Exclusive vehicle for complete tour as per the itinerary (Point to Point basis).',
+  'Entry permits, Entry tickets, Parking charges, Boat tickets/Ferry tickets wherever required.',
+  'Tour assistance at all arrival and departure points.',
+  'Accommodation on double sharing basis at respective hotels.',
+  'Daily complimentary breakfast at Hotel.',
+  'A complimentary pick up and drop for shopping.',
+  'Meet and greet service at Airport.',
+];
+
+const VIETNAM_PDF_3N4D_EXCLUSIONS = [
+  'Ross Island maintenance entry ticket of worth Rs. 30/- per person.',
+  'Note: The above are excluded, as they are to be paid directly on spot when you enter Ross Island.',
+  'All kind of personal expenses such as tips, laundry, telephone bills, beverages, etc.',
+  'It also does not include any meals unless and otherwise specifically mentioned.',
+  'Domestic or International Airfare.',
+  'Guide, Glass bottom boat rides, Jolly ride.',
+  'Optional, suggested or unspecified activities.',
+  'Flower Bed Decoration.',
+  'Candle light Dinner.',
+  'Guide at Cellular Jail and Ross Island will cost extra.',
+  'Camera fee (still or movie).',
+  'Additional sightseeing charges or extra usage of vehicle.',
+  'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
+  'Everything not mentioned in the inclusions.',
+];
+
+const VIETNAM_PDF_4N5D_5N6D_EXCLUSIONS = [
+  'Ross Island maintenance entry ticket of worth Rs. 30/- per person.',
+  'Note: The above are excluded, as they are to be paid directly on spot when you enter Ross Island.',
+  'All kind of personal expenses such as tips, laundry, telephone bills, beverages, etc.',
+  'It also does not include any meals unless and otherwise specifically mentioned.',
+  'Domestic or International Airfare.',
+  'Camera fee (still or movie).',
+  'Additional sightseeing charges or extra usage of vehicle.',
+  'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
+  'Everything not mentioned in the inclusions.',
+];
+
+const VIETNAM_PDF_PAYMENT_POLICY_POINTS = [
+  'Advance Booking Fee — 30 days or more before date of departure: 60% of total cost.',
+  'Advance Booking Fee — 29 - 20 days before date of departure: 80% of total cost.',
+  'Advance Booking Fee — 15 days or less before date of departure: 100% of total cost.',
+  'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure (stated in supplied PDF — please confirm deadline with VK Travels).',
+];
+
+const VIETNAM_PDF_CANCELLATION_POLICY_POINTS = [
+  '5% retention will be charged if booking is cancelled any time after confirming the package.',
+  '10% of retention will be applicable if any Reservation cancelled before 30 days.',
+  'Any Reservation cancelled between 15 days to 30 days of arrival: 50% retention will be charged.',
+  'Any Reservation cancelled between 10 days to 15 days of arrival: 75% retention will be charged.',
+  'Reservation cancelled within 10 days of arrival: 100% retention will be charged.',
+  'No refund for cancellation received on bookings from 15th Dec to 15th Jan.',
+  'VK Travels is not responsible for cancellation of the services by the clients due to climatic change or any reason (like Hotels, ferries, cruise, vehicles, shows etc.).',
+  'In addition to the above cancellation charges, you may be subjected to cancellation policy of the suppliers/vendors applicable to your particular arrangements.',
+  'All refunds will be processed within but not limited to 30 days of cancellation of service, provided by whatever means feasible to VK Tours and Travels.',
+  'Customers are requested to provide correct information; in case of wrong information provided (even if by mistake) and if any issues/dispute arise, VK Tours and Travels will not entertain those and the client bears the problems/fine/extra expenses.',
+];
+
+const VIETNAM_PDF_GENERAL_INFO = [
+  'The itinerary is tentative; the days and timings may be changed depending upon the ferry and boat availability.',
+  'If some of the museums stated in the first day remain unvisited due to lack of time, we will try to cover those on the last day; if any museum remains unvisited even after the last day due to lack of time or museum holiday, there will not be any reimbursement.',
+  'Breakfast is not included on day of arrival and the hotels will charge extra for the same.',
+  'Please intimate and check your breakfast and lunch time at the hotel; you may have to skip some complimentary breakfast or paid lunch at the hotel due to the sightseeing/tour timings.',
+  'The car provided is only for pick up and drop or as per itinerary; any extra usage will be chargeable extra.',
+  'Supplied document notes (verbatim template conditions from PDF): All museums are closed on Monday; North Bay and Ross Island are closed on Wednesday; Limestone cave / Baratang tour is closed on Monday; carry ID Proofs for Havelock, Neil Island, Ross Island, North Bay, Jollybuoy or Wandoor; early checkout at hotels in Andaman and Wandoor snorkeling at Jolly Buoy or Red Skin per Forest Department permit; activities at Andaman begin at specific allotted times; destination may have limited facilities.',
+];
+
+const VIETNAM_PDF_COMMON_VERIFICATION_NOTES = [
+  'Template overlap in supplied PDFs: The Package Includes, Package Excludes, and General Information sections in all three Vietnam documents retain Andaman itinerary boilerplate (Havelock / Neil ferry, Ross Island Rs. 30/- maintenance entry ticket, Cellular Jail / Ross Island guides in 3N/4D, Monday museum / Baratang / Wednesday North Bay & Ross Island closures, Wandoor / Jolly Buoy snorkeling, and Andaman hotel policies). Confirm Vietnam-specific transfers, cruise inclusions, and monument entry details directly with VK Travels prior to booking.',
+  'Payment & cancellation policy notice: Supplied policy states 100% payment 15 days or less before departure while warning of cancellation if 100% payment is not received less than 20 days prior; cancellation tiers overlap on boundary days (30 days: 10% vs 50%; 15 days: 50% vs 75%; 10 days: 75% vs 100%) and cite both "VK Travels" and "VK Tours and Travels".',
+  'Pricing, hotel names & visa confirmation: Package tariff, Vietnam visa / e-Visa charges, specific hotel names, and international/domestic airfares are not listed in the supplied Vietnam PDFs and are confirmed directly on enquiry.',
 ];
 
 const STANDARD_PAYMENT_POLICY_POINTS = [
@@ -2365,6 +2529,249 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     ],
   },
   {
+    slug: 'andaman-honeymoon-3n-4d',
+    title: 'Andaman Honeymoon Trip – 3 Nights / 4 Days (1 Night Havelock Stay)',
+    destinationName: 'Andaman',
+    destinationSlug: 'andaman',
+    scope: 'domestic',
+    regionLabel: 'Andaman & Nicobar Islands',
+    durationLabel: '3 Nights / 4 Days',
+    nights: 3,
+    daysCount: 4,
+    categories: ['Honeymoon', 'Beach Holidays', 'Family Holidays'],
+    shortDescription:
+      '4-day Port Blair & Havelock getaway covering Corbyn’s Cove Beach, Cellular Jail Sound & Light Show, Radhanagar Beach, and Kalapathar Beach with MAP meals.',
+    overview:
+      'Explore Port Blair and Havelock Island across 3 Nights / 4 Days with 1 night stay at Havelock Island—covering Corbyn’s Cove Beach, Cellular Jail and its evening Sound & Light Show, Radhanagar Beach, and Kalapathar Beach with point-to-point AC transfers and MAP meal plan (Breakfast + Dinner).',
+    priceNote:
+      'Reference PDF quotation (Arrival date: 21st November 2018): ₹35,700 total for 2 adults + 1 child (5 yrs) on MAP plan. Contact VK Travels for live current tariff and flight quotes.',
+    heroImage: andamanDestinationHeroImg,
+    cardImage: andamanCorbynsPalmsImg,
+    scenicTheme: 'tropical-lagoon',
+    paletteSeed: 7,
+    accommodationSummary:
+      '2N Port Blair (Hotel SL International / Similar) · 1N Havelock (Havelock Holiday Beach Resort / Similar) · MAP',
+    accommodationDetails: [
+      'Port Blair (2 Nights): Hotel SL International / Similar — Deluxe room (2 Star Deluxe), 1 room, 0 extra mattress, MAP plan.',
+      'Havelock Island (1 Night): Havelock Holiday Beach Resort / Similar — Studio AC room (3 Star Deluxe), 1 room, 0 extra mattress, MAP plan.',
+      'Meal Plan stated in supplied quotation: MAP Plan (Breakfast + Dinner) for complete tour.',
+      'Supplied historical quote reference (Arrival 21st November 2018): ₹35,700/- total for 2 adults + 1 child of 5 yrs.',
+    ],
+    highlights: [
+      'Corbyn’s Cove Beach — coconut-palm fringed bay 8 km from Port Blair city centre',
+      'Cellular Jail National Memorial & evening Sound & Light Show (English & Hindi)',
+      'Phoenix Bay Harbour ferry crossing to Havelock Island (Luxury ferry ~1½ hrs / Govt. ferry ~2½ hrs)',
+      'Radhanagar Beach (noted as Asia’s 7th most beautiful beach) & Kalapathar Beach',
+      'Hotel SL International / Similar (Port Blair) & Havelock Holiday Beach Resort / Similar stays',
+      'MAP Plan (Breakfast + Dinner), private AC point-to-point transfers & GST included',
+    ],
+    gallery: [
+      {
+        imageSrc: andamanCorbynsPalmsImg,
+        title: 'Corbyn’s Cove Beach, Port Blair',
+        caption: 'Soft sandy crescent and calm turquoise bay 8 km from Port Blair city centre.',
+      },
+      {
+        imageSrc: andamanCellularMemorialImg,
+        title: 'Cellular Jail National Memorial',
+        caption: 'Historic 19th-century three-wing colonial monument hosting the evening Sound & Light Show.',
+      },
+      {
+        imageSrc: andamanRadhanagarSunsetImg,
+        title: 'Radhanagar Beach, Havelock Island',
+        caption: 'Crystal-clear waters and sweeping white sand on Havelock Island.',
+      },
+      {
+        imageSrc: andamanKalapatharDuskImg,
+        title: 'Kalapathar Beach, Havelock Island',
+        caption: 'Scenic combination of white coastal sand and dark shoreline rocks.',
+      },
+      {
+        imageSrc: andamanFerryImg,
+        title: 'Phoenix Bay – Havelock Ferry Crossing',
+        caption: 'Luxury ferry (~1½ hrs) or Government ferry (~2½ hrs) inter-island sailings.',
+      },
+      {
+        imageSrc: andamanScubaCoralImg,
+        title: 'Optional Scuba & Water Sports',
+        caption: 'Available add-on diving, sea walk, snorkelling, semi-submarine and jet ski rides.',
+      },
+    ],
+    optionalActivities: {
+      title: 'Charges of Extra Activities (Not Included)',
+      subtitle: 'Optional water sports and cruises shared in the supplied quotation — charged extra per person.',
+      imageSrc: andamanScubaCoralImg,
+      note: 'Subject to availability, Forest Department permits, weather conditions and applicable GST (+18% where stated).',
+      items: [
+        { name: 'Scuba diving at North Bay', price: '₹3,500/- + 18% per person' },
+        { name: 'Scuba diving at Havelock Island', price: '₹3,500/- + 18% per person' },
+        { name: 'Underwater Sea walk at Port Blair', price: '₹3,500/- + 18% per person' },
+        { name: 'Underwater Sea walk at Elephanta Beach (Havelock)', price: '₹3,750/- + 18% per person' },
+        { name: 'Snorkeling at Havelock, Neil Island and North Bay', price: '₹500/- per person' },
+        { name: 'Afloat (Floating Restaurant & Evening Cruise)', price: '₹1,000/- + 18% per person' },
+        { name: 'Under Water Semi Sub Marine Ride (Coral Safari)', price: '₹1,850/- per head' },
+        { name: 'Andaman Dolphin Boat Ride', price: '₹1,850/- per head' },
+        { name: 'Jet Ski Ride', price: '₹600/- per person' },
+      ],
+    },
+    ferryInfo: {
+      title: 'Ferry Details',
+      description:
+        'Inter-island ferry crossing from Phoenix Bay Harbour by luxury ferry (~1½ hours) or Government ferry (~2½ hours). The Ferry Details table in the supplied document lists Port Blair / Havelock / Neil.',
+      optionsNote:
+        'Ferry Type: Private Luxury AC Cruise / Government Ferry · Class options listed: Premium / Executive / General.',
+      confirmationNote:
+        'This 3N/4D itinerary visits Port Blair and Havelock Island only; exact ferry operator and seating class are confirmed upon booking.',
+      imageSrc: andamanFerryImg,
+    },
+    mealsAndStayNote:
+      'Supplied quotation specifies MAP Plan (Breakfast + Dinner) across 2 nights in Port Blair (Hotel SL International / Similar, Deluxe, 2 Star Deluxe) and 1 night in Havelock (Havelock Holiday Beach Resort / Similar, Studio AC, 3 Star Deluxe) for 2 adults + 1 child (5 yrs, historical 2018 quote ₹35,700/-). Confirm live meal inclusions and arrival-day breakfast with VK Travels.',
+    inclusions: [
+      'Private AC Vehicle for pickup and drop at all destinations.',
+      'Havelock / Neil by Luxury/Private/Government Ferry /Similar.',
+      'Exclusive vehicle for complete tour as per the itinerary (Point to Point basis).',
+      'Entry permits, Entry tickets, Parking charges, Boat tickets/Ferry tickets wherever required.',
+      'Tour assistance at all arrival and departure points.',
+      'Accommodation on double sharing basis at respective hotels.',
+      'Daily complimentary breakfast at Hotel.',
+      'A complimentary pick up and drop for shopping.',
+      'Meet and greet service at Airport.',
+      'GST included.',
+    ],
+    exclusions: [
+      'Ross Island maintenance entry ticket of worth Rs. 30/- per person (to be paid directly on spot when you enter Ross Island).',
+      'All kind of personal expenses such as tips, laundry, telephone bills, beverages, etc.',
+      'It also does not include any meals unless and otherwise specifically mentioned.',
+      'Domestic or International Airfare.',
+      'Guide, Glass bottom boat rides, Jolly ride.',
+      'Optional, suggested or unspecified activities.',
+      'Flower Bed Decoration.',
+      'Candle light Dinner.',
+      'Guide at Cellular Jail and Ross Island will cost extra.',
+      'Camera fee (still or movie).',
+      'Additional sightseeing charges or extra usage of vehicle.',
+      'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
+      'Everything not mentioned in the inclusions.',
+    ],
+    paymentPolicy:
+      'Advance Booking Fee: 30 days or more before departure: 60% of total cost; 29–20 days before departure: 80% of total cost; 15 days or less before departure: 100% of total cost. Booking stands liable to be cancelled if 100% payment is not received less than 20 days before departure.',
+    paymentPolicyPoints: [
+      '30 days or more before date of departure: 60% of total cost.',
+      '29 – 20 days before date of departure: 80% of total cost.',
+      '15 days or less before date of departure: 100% of total cost.',
+      'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure (note date overlap below).',
+    ],
+    cancellationPolicy:
+      '5% retention upon confirmation; tiered cancellation fees (10% before 30 days, 50% between 15–30 days, 75% between 10–15 days, 100% within 10 days); no refund on Dec 15–Jan 15 bookings; supplier policies apply; refunds processed within (not limited to) 30 days.',
+    cancellationPolicyPoints: [
+      '5% retention will be charged if booking is cancelled any time after confirming the package.',
+      '10% of retention will be applicable if any Reservation is cancelled before 30 days.',
+      'Any Reservation cancelled between 15 days to 30 days of arrival: 50% retention will be charged.',
+      'Any Reservation cancelled between 10 days to 15 days of arrival: 75% retention will be charged.',
+      'Reservation cancelled within 10 days of arrival: 100% retention will be charged.',
+      'No refund for cancellation received on bookings from 15th Dec to 15th Jan.',
+      'VK Travels is not responsible for cancellation of services by clients due to climatic change or any reason (Hotels, ferries, cruise, vehicles, shows, etc.).',
+      'Supplier/vendor cancellation policies may also apply to your arrangements.',
+      'All refunds will be processed within, but not limited to, 30 days of cancellation by whatever means feasible to VK Tours and Travels.',
+      'Clients must provide accurate passenger details; any issues or extra expenses arising from incorrect details must be borne by the client.',
+    ],
+    additionalTerms: [
+      'Government regulations require valid photo ID with address proof at hotel check-in and Havelock/Neil ferry boarding (Passport essential for foreigners, Driving License, Voter ID Card, Aadhaar Card, or Government of India ID with address proof).',
+      'PAN Card will NOT be accepted as Proof of Identity as it does not carry an address proof.',
+      'At the time of payment, photo identity proof of all travelling passengers is required.',
+      'Mobile connectivity note from supplied itinerary: only BSNL, Airtel and Vodafone mobile networks work in Andaman.',
+    ],
+    verificationNotes: [
+      'Historical quotation tariff: the supplied PDF states Total Package Cost ₹35,700/- for 2 adults + 1 child (5 yrs) with Arrival date 21st November 2018 — please confirm current seasonal rates with VK Travels before booking.',
+      'Meal plan wording discrepancy: the quotation summary specifies MAP Plan (Breakfast + Dinner) for the complete tour, while the generic inclusions/exclusions/general notes mention daily breakfast only and state breakfast is not included on arrival day.',
+      'Ferry table vs. route scope: the Ferry Details and inclusions tables reference Havelock / Neil, whereas this 3N/4D itinerary visits Port Blair and Havelock Island only.',
+      'Boilerplate island exclusions/notes: supplied general notes mention Ross Island, North Bay, Elephant Beach / Light House Beach snorkelling, Baratang Limestone Caves, and Wandoor (Jolly Buoy / Red Skin), which are not scheduled in this 4-day Port Blair & Havelock route unless added separately.',
+      'PDF image accuracy adjustment: the supplied PDF displayed a coastal cliff & longtail boat photo (Railay/Krabi, Thailand) next to Day 2 Radhanagar Beach and a Ross Island jetty image next to Day 3 Kalapathar Beach; both have been replaced with verified Havelock Island and Kalapathar Beach photographs.',
+      'Payment & cancellation policy overlaps: Advance Booking Fee lists 100% for 15 days or less while the Important note requires 100% payment less than 20 days before departure; cancellation tiers overlap on exact boundary days (30, 15, and 10 days).',
+    ],
+    importantInfo: [
+      'Itinerary is tentative; days and timings may change depending upon holidays, ferry and boat availability.',
+      'All museums are closed on Monday; North Bay and Ross Island are closed on Wednesday; Limestone cave (Baratang) is closed on Monday.',
+      'If first-day museums remain unvisited due to lack of time, the team tries to cover them on the last day without reimbursement if still unvisited due to holidays or time.',
+      'All guests visiting Havelock, Neil Island, Ross Island, North Bay, Jolly Buoy or Wandoor must carry valid photo ID proof with address (PAN Card not accepted).',
+      'All hotels in Andaman have an early check-out time (around 8:30 AM); late checkout is subject to availability.',
+      'At Havelock, if the ferry departs at noon, guests can relax on the beach or take alternate tours on extra payment.',
+      'Complimentary snorkelling at Elephant Beach or Light House Beach is subject to weather conditions; Wandoor trips visit Jolly Buoy or Red Skin per Forest Department permits.',
+      'Vehicle is provided strictly for pickup, drop and itinerary transfers on a point-to-point basis; extra usage is chargeable.',
+      'Limited island facilities may occasionally cause minor inconvenience; follow allotted activity timings closely.',
+    ],
+    seoTitle: 'Andaman Honeymoon Trip – 3 Nights / 4 Days (1N Havelock) | VK Travels',
+    seoDescription:
+      '3 Nights / 4 Days Andaman Honeymoon package featuring Port Blair, Corbyn’s Cove Beach, Cellular Jail Sound & Light Show, Havelock Island, Radhanagar Beach and Kalapathar Beach with MAP meals.',
+    whatsappMessage:
+      'Hello VK Travels, I am interested in the Andaman Honeymoon Trip – 3 Nights / 4 Days (1 Night Havelock Stay) package. Please share current rates and availability.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrival at Port Blair, Corbyn’s Cove Beach, Cellular Jail & Sound and Light Show',
+        placesCovered: 'Veer Savarkar Airport · Corbyn’s Cove Beach · Cellular Jail · Sound & Light Show',
+        activities: [
+          'Meet the VK Travels representative at Veer Savarkar Airport, Port Blair and transfer to the hotel for check-in and brief relaxation.',
+          'Visit Corbyn’s Cove Beach, a serene coconut-palm fringed sandy beach 8 km from the city centre, ideal for swimming, sunbathing, and water sports.',
+          'Explore Cellular Jail — the historic 19th-century seven-spoke radial monument (three wings remain today, built over 10 years, named “Cells beyond Cells”).',
+          'Attend the evening Sound & Light Show at the National Memorial Cellular Jail (presented in English and Hindi), bringing alive the Indian Freedom Struggle.',
+          'Night stay at Port Blair.',
+        ],
+        travelInfo: 'Private AC vehicle airport pickup & point-to-point local sightseeing',
+        meals: 'Dinner (per MAP quotation; breakfast not included on arrival day)',
+        overnight: 'Port Blair',
+        theme: 'heritage-ruins',
+        image: andamanCellularMemorialImg,
+      },
+      {
+        day: 2,
+        title: 'Onward Journey to Havelock & Radhanagar Beach',
+        placesCovered: 'Phoenix Bay Harbour · Havelock Island · Radhanagar Beach',
+        activities: [
+          'Morning escort to Phoenix Bay Harbour to board a luxury ferry (~1½ hours) or Government ferry (~2½ hours) to Havelock Island.',
+          'Receive meet-and-greet at Havelock Harbour and transfer to your resort for check-in.',
+          'Proceed to Radhanagar Beach — famed for white sand, crystal-clear waters, swimming, and noted as Asia’s 7th most beautiful beach.',
+          'Night stay at Havelock Island.',
+        ],
+        travelInfo: 'Phoenix Bay Harbour transfer & inter-island ferry (~1.5–2.5 hrs)',
+        meals: 'Breakfast & Dinner (MAP Plan per quotation)',
+        overnight: 'Havelock Island',
+        theme: 'tropical-lagoon',
+        image: andamanRadhanagarSunsetImg,
+      },
+      {
+        day: 3,
+        title: 'Kalapathar Beach & Return to Port Blair',
+        placesCovered: 'Havelock Island · Kalapathar Beach · Ferry Transfer · Port Blair',
+        activities: [
+          'Check out from the Havelock hotel and visit Kalapathar Beach, known for its scenic mix of soft sandy shore and rocky sea views.',
+          'In the evening, board the return boat journey to Port Blair — enjoying sea breezes, sunset sky colours, and occasional sightings of dolphins and flying fish alongside the vessel.',
+          'Night stay at Port Blair.',
+        ],
+        travelInfo: 'Point-to-point island transfer & evening return ferry to Port Blair',
+        meals: 'Breakfast & Dinner (MAP Plan per quotation)',
+        overnight: 'Port Blair',
+        theme: 'island-cliff',
+        image: andamanKalapatharDuskImg,
+      },
+      {
+        day: 4,
+        title: 'Departure from Port Blair',
+        placesCovered: 'Port Blair · Veer Savarkar Airport / Harbour',
+        activities: [
+          'Check out from the hotel (note: Andaman hotels follow an early ~8:30 AM check-out schedule).',
+          'Pick up from hotel and transfer to Port Blair Airport / Harbour for your onward journey home.',
+          'Travel note: only BSNL, Airtel and Vodafone mobile networks operate reliably across the Andaman Islands.',
+        ],
+        travelInfo: 'Private AC vehicle airport/harbour drop transfer',
+        meals: 'Breakfast (per MAP Plan)',
+        overnight: 'Departure',
+        theme: 'coastal-palm',
+        image: andamanCorbynsPalmsImg,
+      },
+    ],
+  },
+  {
     slug: 'andaman-island-explorer-4n-5d',
     title: 'Andaman Coral & Island Escape',
     destinationName: 'Andaman',
@@ -3908,6 +4315,8 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     overview:
       'Five days showcasing Dubai’s architectural icons, creek heritage, and twilight desert dunes—ideal for families and corporate groups.',
     priceNote: 'Price on enquiry — visa, flights & hotel star category customizable',
+    heroImage: dubaiHeroPanoramaImg,
+    cardImage: dubaiHeroPanoramaImg,
     scenicTheme: 'desert-palace',
     paletteSeed: 9,
     highlights: [
@@ -3923,11 +4332,374 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
     cancellationPolicy: 'Shared prior to confirmation.',
     days: [
-      { day: 1, title: 'Dubai Arrival & Marina Dhow Cruise', placesCovered: 'DXB Airport · Dubai Marina', activities: ['Check-in and evening Dhow dinner cruise'], travelInfo: 'Private airport transfer', meals: 'Cruise dinner if opted', overnight: 'Dubai', theme: 'city-skyline' },
-      { day: 2, title: 'Half-Day City Tour & Burj Khalifa', placesCovered: 'Jumeirah · Gold Souk · Burj Khalifa', activities: ['City photo stops and evening Burj Khalifa fountain views'], travelInfo: 'Coach / private transfers', meals: 'Breakfast', overnight: 'Dubai', theme: 'city-skyline' },
-      { day: 3, title: 'Red Dunes Desert Safari', placesCovered: 'Lahbab Desert Camp', activities: ['Afternoon 4x4 dune bashing, sunset photos & desert camp dinner'], travelInfo: '4x4 Land Cruiser pickup', meals: 'Breakfast + BBQ camp dinner', overnight: 'Dubai', theme: 'desert-palace' },
-      { day: 4, title: 'Abu Dhabi / Museum of the Future Day', placesCovered: 'Sheikh Zayed Grand Mosque / Downtown', activities: ['Optional Abu Dhabi Mosque & Yas Island tour or Dubai leisure'], travelInfo: 'Optional excursion', meals: 'Breakfast', overnight: 'Dubai', theme: 'heritage-ruins' },
-      { day: 5, title: 'Dubai Departure', placesCovered: 'DXB Airport', activities: ['Check-out and drop at Dubai International Airport'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'city-skyline' },
+      { day: 1, title: 'Dubai Arrival & Marina Dhow Cruise', placesCovered: 'DXB Airport · Dubai Marina', activities: ['Check-in and evening Dhow dinner cruise'], travelInfo: 'Private airport transfer', meals: 'Cruise dinner if opted', overnight: 'Dubai', theme: 'city-skyline', image: dubaiMarinaDhowImg },
+      { day: 2, title: 'Half-Day City Tour & Burj Khalifa', placesCovered: 'Jumeirah · Gold Souk · Burj Khalifa', activities: ['City photo stops and evening Burj Khalifa fountain views'], travelInfo: 'Coach / private transfers', meals: 'Breakfast', overnight: 'Dubai', theme: 'city-skyline', image: dubaiGoldSoukCreekImg },
+      { day: 3, title: 'Red Dunes Desert Safari', placesCovered: 'Lahbab Desert Camp', activities: ['Afternoon 4x4 dune bashing, sunset photos & desert camp dinner'], travelInfo: '4x4 Land Cruiser pickup', meals: 'Breakfast + BBQ camp dinner', overnight: 'Dubai', theme: 'desert-palace', image: dubaiDesertSunsetImg },
+      { day: 4, title: 'Abu Dhabi / Museum of the Future Day', placesCovered: 'Sheikh Zayed Grand Mosque / Downtown', activities: ['Optional Abu Dhabi Mosque & Yas Island tour or Dubai leisure'], travelInfo: 'Optional excursion', meals: 'Breakfast', overnight: 'Dubai', theme: 'heritage-ruins', image: abuDhabiGrandMosqueImg },
+      { day: 5, title: 'Dubai Departure', placesCovered: 'DXB Airport', activities: ['Check-out and drop at Dubai International Airport'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'city-skyline', image: dubaiGoldSoukCreekImg },
+    ],
+  },
+  {
+    slug: 'dubai-trip-4n-5d',
+    title: 'Dubai Trip 4Nights/5Days',
+    destinationName: 'Dubai',
+    destinationSlug: 'dubai',
+    scope: 'international',
+    showHighlightsOnCard: true,
+    regionLabel: 'UAE · Sharjah, Dubai & Abu Dhabi',
+    durationLabel: '4 Nights / 5 Days',
+    nights: 4,
+    daysCount: 5,
+    categories: ['Family Holidays', 'Adventure', 'Cruise Holidays', 'Cultural Experiences'],
+    shortDescription:
+      'Sharjah Airport pickup to Orchid Hotel Deira, Marina Dhow Cruise, Dubai city tour with Dubai Mall & Burj Khalifa 124th floor, Desert Safari BBQ dinner, and Abu Dhabi Sheikh Zayed Grand Mosque tour.',
+    overview:
+      'A complete 4 Nights / 5 Days family holiday starting from Sharjah Airport with 4 nights at Orchid Hotel Deira, combining an evening Marina Dhow Cruise, guided Dubai city tour (Dubai Museum, Jumeirah Mosque, Dubai Mall & Burj Khalifa At The Top 124th floor with fountain show), dune-bashing Desert Safari with BBQ dinner, and a full-day Abu Dhabi city tour featuring the Sheikh Zayed Grand Mosque.',
+    priceNote:
+      'Price on enquiry — package tariff, airfare, UAE visa charges, and Tourism Dirham fees are not listed in the supplied PDF and are confirmed by VK Travels.',
+    heroImage: dubai4n5dSkylineMarinaImg,
+    cardImage: dubai4n5dBurjKhalifaImg,
+    scenicTheme: 'city-skyline',
+    paletteSeed: 22,
+    accommodationSummary: 'Orchid Hotel Deira, Dubai (Double-sharing)',
+    accommodationDetails: [
+      '4 nights accommodation at Orchid Hotel Deira, Dubai (double sharing basis per Package Includes).',
+      'Daily complimentary breakfast at Hotel (arrival-day breakfast is not included and hotels charge extra if requested).',
+      'Day 03 Desert Safari includes BBQ dinner at the desert camp; confirm Marina Dhow Cruise dinner inclusion on quotation.',
+    ],
+    highlights: [
+      'Sharjah Airport meet & greet, Orchid Hotel Deira check-in, and moonlight Marina Dhow Cruise',
+      'Dubai City Tour (Dubai Museum & Jumeirah Mosque), Dubai Mall & Burj Khalifa At The Top (124th floor) with Fountain Show',
+      'Afternoon Desert Safari with dune bashing, camel rides, camp activities, cultural shows & BBQ dinner',
+      'Abu Dhabi City Tour highlighted by Sheikh Zayed Grand Mosque (100m+ height, world’s largest woven carpet & chandeliers)',
+    ],
+    gallery: [
+      {
+        imageSrc: dubaiMarinaDhowImg,
+        title: 'Dubai Marina Dhow Cruise',
+        caption: 'Day 01 · Arrival at Sharjah Airport, Orchid Hotel Deira check-in & Marina Dhow Cruise.',
+      },
+      {
+        imageSrc: dubai4n5dBurjKhalifaImg,
+        title: 'Burj Khalifa At The Top & Downtown Dubai',
+        caption: 'Day 02 · Dubai City Tour, Dubai Mall, 124th-floor observation deck & Fountain Show.',
+      },
+      {
+        imageSrc: dubaiDesertSunsetImg,
+        title: 'Red Dunes Desert Safari Sunset',
+        caption: 'Day 03 · Afternoon dune bashing Desert Safari, camp activities & BBQ dinner.',
+      },
+      {
+        imageSrc: abuDhabiGrandMosqueImg,
+        title: 'Abu Dhabi Sheikh Zayed Grand Mosque',
+        caption: 'Day 04 · Guided Abu Dhabi City Tour featuring Sheikh Zayed Grand Mosque.',
+      },
+      {
+        imageSrc: dubaiGoldSoukCreekImg,
+        title: 'Dubai Creek, Gold & Spice Souk Shopping',
+        caption: 'Day 05 · Daytime shopping prior to Sharjah Airport departure transfer.',
+      },
+    ],
+    mealsAndStayNote:
+      '4 nights stay on double sharing basis at Orchid Hotel Deira with daily complimentary breakfast (except arrival day per General Information) and BBQ dinner during Day 03 Desert Safari.',
+    inclusions: DUBAI_PDF_INCLUSIONS,
+    exclusions: DUBAI_PDF_EXCLUSIONS,
+    visaInfo:
+      'UAE tourist visa & international airfare are excluded per Package Excludes; passport and travel document assistance is provided on booking.',
+    importantInfo: DUBAI_PDF_GENERAL_INFO,
+    paymentPolicy:
+      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
+    paymentPolicyPoints: DUBAI_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
+    cancellationPolicyPoints: DUBAI_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: [
+      ...DUBAI_PDF_COMMON_VERIFICATION_NOTES,
+      'Day 01 & Day 03 activity/meal specifics: Day 01 Marina Dhow Cruise description does not explicitly mention dinner, whereas Exclusions state unspecified meals are excluded. Day 03 lists camel rides, stargazing, sandboarding, sand-skiing, and a hot air balloon ride—confirm which camp activities (and quad biking shown in PDF photo) are included vs extra charge.',
+      'Day 02 & Day 05 shopping text: The 4N/5D PDF groups the Gold Souk mention inside the Dubai Mall paragraph on both Day 02 and Day 05, and notes Dubai Museum visit on Day 02—confirm current operating status and souk stop sequence with VK Travels.',
+    ],
+    seoTitle: 'Dubai Trip 4Nights/5Days | VK Travels',
+    seoDescription:
+      '4 Nights / 5 Days Dubai package from Sharjah Airport staying at Orchid Hotel Deira with Marina Dhow Cruise, Burj Khalifa 124th floor, Desert Safari BBQ dinner, and Abu Dhabi Grand Mosque tour.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Dubai Trip 4Nights/5Days (Orchid Hotel Deira & Abu Dhabi) package. Please share availability and quotation details.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrival – Sharjah – Dubai',
+        placesCovered: 'Sharjah Airport · Orchid Hotel Deira · Marina Dhow Cruise',
+        activities: [
+          'Meet the tour representative on arrival at Sharjah Airport and transfer to Orchid Hotel Deira for check-in.',
+          'Relax and enjoy the hotel’s hospitality after settling in.',
+          'Later in the evening proceed to the Marina cruise for a memorable Dhow Cruise experience with relaxed ambience and spectacular moonlight views.',
+          'Proceed back to your hotel for an overnight stay.',
+        ],
+        travelInfo: 'Sharjah Airport pickup, hotel transfer & evening Marina Cruise transfer',
+        meals: 'Arrival-day breakfast not included; confirm Dhow Cruise dinner on booking',
+        overnight: 'Orchid Hotel Deira, Dubai',
+        theme: 'city-skyline',
+        image: dubaiMarinaDhowImg,
+      },
+      {
+        day: 2,
+        title: 'Dubai City Tour – Dubai Mall - Burj Khalifa',
+        placesCovered: 'Dubai Museum · Jumeirah Mosque · Dubai Mall (Gold Souk, Indoor Theme Park & Ice Rink) · Burj Khalifa (124th Floor) · Dubai Fountain',
+        activities: [
+          'After a hearty morning breakfast at the hotel, depart with our representative on the guided Dubai city tour with route commentary covering Dubai’s historical and glamorous landmarks.',
+          'Visit Dubai Museum to see ancient arts and artifacts of traditional Arabs, admire Jumeirah Mosque’s Islamic and contemporary architectural blend, and pause at scenic stops along the city route.',
+          'Stop at Dubai Mall for family shopping and attractions—designer retail stores, restaurants, entertainment activities, indoor theme park, Middle East’s largest ice rink, and world’s largest Gold Souk shopping noted in itinerary.',
+          'Continue to Burj Khalifa for the “At the Top” tour ascending to the 124th-floor observation deck for 360-degree aerial views of the city, desert, and ocean, followed by the illuminated musical fountain show before returning to your hotel.',
+        ],
+        travelInfo: 'Guided Dubai city tour, Dubai Mall & Burj Khalifa transfers',
+        meals: 'Breakfast',
+        overnight: 'Orchid Hotel Deira, Dubai',
+        theme: 'city-skyline',
+        image: dubai4n5dBurjKhalifaImg,
+      },
+      {
+        day: 3,
+        title: 'Desert Safari',
+        placesCovered: 'Orchid Hotel Deira · Arabian Desert Dunes & Camp',
+        activities: [
+          'Start your morning with breakfast at the hotel and relax or explore hotel amenities.',
+          'Afternoon pickup by your guide for the Desert Safari with an experienced safari driver taking you across the dunes for thrilling dune bashing.',
+          'Experience desert camp adventures noted in the itinerary including camel rides, stargazing, sandboarding, sand-skiing, and a hot air balloon ride (confirm included vs optional add-ons on quotation).',
+          'Enjoy a fulfilling BBQ dinner accompanied by traditional cultural shows before proceeding to your hotel for an overnight stay.',
+        ],
+        travelInfo: 'Afternoon Desert Safari pickup & return transfer',
+        meals: 'Breakfast & BBQ Dinner',
+        overnight: 'Orchid Hotel Deira, Dubai',
+        theme: 'desert-palace',
+        image: dubaiDesertSunsetImg,
+      },
+      {
+        day: 4,
+        title: 'Abu Dhabi City Tour – Grand Mosque',
+        placesCovered: 'Abu Dhabi Landmarks · Sheikh Zayed Grand Mosque',
+        activities: [
+          'After early morning breakfast at the hotel, depart for a scenic drive to Abu Dhabi.',
+          'Enjoy a guided Abu Dhabi city tour with detailed commentary on the capital’s ancient history, modern culture, and famous landmarks.',
+          'Visit Abu Dhabi’s Sheikh Zayed Grand Mosque—standing over 100 metres tall and welcoming visitors of every background, featuring Islamic architecture, the world’s largest woven carpet, and monumental chandeliers.',
+          'Return to Dubai for an overnight stay at the hotel.',
+        ],
+        travelInfo: 'Dubai – Abu Dhabi – Dubai guided day tour transfer',
+        meals: 'Breakfast',
+        overnight: 'Orchid Hotel Deira, Dubai',
+        theme: 'heritage-ruins',
+        image: abuDhabiGrandMosqueImg,
+      },
+      {
+        day: 5,
+        title: 'Departure',
+        placesCovered: 'Orchid Hotel Deira · Dubai Mall / Shopping · Sharjah Airport',
+        activities: [
+          'Enjoy morning breakfast at the hotel and complete check-out formalities.',
+          'Use daytime leisure until evening for shopping (Dubai Mall designer stores, restaurants, indoor theme park, largest ice rink & Gold Souk options noted in itinerary).',
+          'Transfer with your tour guide to Sharjah Airport for your scheduled return flight back to India as your 5-day Dubai family tour concludes.',
+        ],
+        travelInfo: 'Daytime shopping leisure & Sharjah Airport departure transfer',
+        meals: 'Breakfast',
+        overnight: 'Departure',
+        theme: 'desert-palace',
+        image: dubaiGoldSoukCreekImg,
+      },
+    ],
+  },
+  {
+    slug: 'dubai-trip-5n-6d',
+    title: 'Dubai Trip 5Nights/6Days',
+    destinationName: 'Dubai',
+    destinationSlug: 'dubai',
+    scope: 'international',
+    showHighlightsOnCard: true,
+    regionLabel: 'UAE · Dubai & Palm Jumeirah',
+    durationLabel: '5 Nights / 6 Days',
+    nights: 5,
+    daysCount: 6,
+    categories: ['Family Holidays', 'Adventure', 'Cruise Holidays', 'Beach Holidays'],
+    shortDescription:
+      'Dubai Airport arrival with Dhow Cruise buffet dinner, Jumeirah city tour & Desert Safari BBQ dinner, Dubai Aquarium & Burj Khalifa 124th floor, Wild Wadi or Atlantis Aquaventure & Lost Chambers, plus a leisure day for optional Ferrari World, Dubai Frame & Museum of the Future.',
+    overview:
+      'Spanning 5 Nights / 6 Days in Dubai, this itinerary begins with an evening wooden Dhow Cruise buffet dinner, followed by a half-day Jumeirah city tour paired with an evening Desert Safari BBQ dinner & belly dancing show, Dubai Aquarium & Underwater Zoo plus Burj Khalifa At The Top (124th floor) & Fountain Show, a full day at Wild Wadi Water Park OR Atlantis Aquaventure & Lost Chambers Aquarium, and a leisure day offering optional Abu Dhabi & Ferrari World, Dubai Frame, or Museum of the Future tours.',
+    priceNote:
+      'Price on enquiry — package cost, hotel name, international airfare, UAE visa, and optional tours are not listed in the supplied PDF and are confirmed by VK Travels.',
+    heroImage: dubai5n6dPalmJumeirahImg,
+    cardImage: dubai5n6dAquariumTunnelImg,
+    scenicTheme: 'coastal-palm',
+    paletteSeed: 23,
+    accommodationSummary: 'Pre-booked Dubai Hotel (Double-sharing)',
+    accommodationDetails: [
+      '5 nights accommodation on double sharing basis at pre-booked Dubai hotel (property name confirmed upon booking).',
+      'Daily complimentary breakfast at Hotel (arrival-day breakfast is excluded and charged extra by hotels).',
+      'Includes Day 01 Dhow Cruise continental buffet dinner and Day 02 Desert Safari BBQ dinner.',
+    ],
+    highlights: [
+      'Arrival at Dubai Airport & evening wooden Dhow Cruise with Arabic music & continental buffet dinner',
+      'Half-day City Tour (Jumeirah Mosque, Jumeirah Public Beach, Burj Al Arab photo stop & Sheikh Mohammed’s Palace) + Desert Safari BBQ dinner & belly dance',
+      'Dubai Aquarium & Underwater Zoo shark/ray tunnel + Burj Khalifa At The Top (124th floor) & evening Fountain Show',
+      'Full day at Wild Wadi Water Park (25 rides) OR Atlantis Aquaventure (17 hectares) & The Lost Chambers Aquarium (65,000+ marine animals)',
+    ],
+    gallery: [
+      {
+        imageSrc: dubaiMarinaDhowImg,
+        title: 'Dubai Marina Dhow Buffet Cruise',
+        caption: 'Day 01 · Arrival at Dubai Airport & evening wooden Dhow Cruise buffet dinner.',
+      },
+      {
+        imageSrc: dubaiDesertSunsetImg,
+        title: 'Red Dunes Desert Safari Sunset',
+        caption: 'Day 02 · Half-day city tour (Jumeirah Mosque, Burj Al Arab) & Desert Safari BBQ dinner.',
+      },
+      {
+        imageSrc: dubai5n6dAquariumTunnelImg,
+        title: 'Dubai Aquarium & Underwater Zoo Tunnel',
+        caption: 'Day 03 · Dubai Aquarium shark & ray tank, Burj Khalifa 124th floor & Fountain Show.',
+      },
+      {
+        imageSrc: dubai5n6dWildWadiImg,
+        title: 'Wild Wadi Water Park & Burj Al Arab',
+        caption: 'Day 04 · Wild Wadi Water Park or Atlantis Aquaventure & Lost Chambers Aquarium.',
+      },
+      {
+        imageSrc: dubaiMuseumFutureImg,
+        title: 'Museum of the Future (Optional Tour)',
+        caption: 'Day 05 · Day at leisure with optional Museum of the Future or Dubai Frame visit.',
+      },
+      {
+        imageSrc: dubai5n6dFerrariWorldImg,
+        title: 'Ferrari World Abu Dhabi (Optional Tour)',
+        caption: 'Day 05 Optional Excursion & Day 06 · Abu Dhabi + Ferrari World option / departure.',
+      },
+    ],
+    optionalActivities: {
+      title: 'Optional Add-On Experiences (At Additional Price)',
+      subtitle: 'Available on Day 02 Desert Camp & Day 05 Leisure Day as specified in PDF',
+      imageSrc: dubai5n6dFerrariWorldImg,
+      note: 'Sand boarding at the Desert Safari camp (Day 02) and the three Day 05 leisure-day sightseeing options below are explicitly marked at additional cost/price in the supplied itinerary.',
+      items: [
+        { name: 'Sand boarding at Desert Safari campsite (Day 02)', price: 'Additional cost' },
+        { name: 'Abu Dhabi City Tour with Ferrari World (Day 05)', price: 'Additional price' },
+        { name: 'Dubai Frame Entry & Transfers (Day 05)', price: 'Additional price' },
+        { name: 'Museum of the Future Entry & Transfers (Day 05)', price: 'Additional price' },
+      ],
+    },
+    mealsAndStayNote:
+      '5 nights stay on double sharing basis at pre-booked Dubai hotel with daily complimentary breakfast (excluding day of arrival), Day 01 Dhow Cruise continental buffet dinner, and Day 02 Desert Safari BBQ dinner.',
+    inclusions: DUBAI_PDF_INCLUSIONS,
+    exclusions: DUBAI_PDF_EXCLUSIONS,
+    visaInfo:
+      'UAE tourist visa & airfare are excluded per Package Excludes; exact document requirements are shared upon booking enquiry.',
+    importantInfo: DUBAI_PDF_GENERAL_INFO,
+    paymentPolicy:
+      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
+    paymentPolicyPoints: DUBAI_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
+    cancellationPolicyPoints: DUBAI_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: [
+      ...DUBAI_PDF_COMMON_VERIFICATION_NOTES,
+      'Day 04 water park choice: Supplied itinerary lists "Wild Wadi Water Park" OR "Atlantis Aquaventure and The Lost Chambers Aquarium"—confirm which water park admission is included in your quoted package tier.',
+      'Optional additional-cost items: Day 02 sand boarding is noted "(at additional cost)", and Day 05 Abu Dhabi City Tour with Ferrari World, Dubai Frame, and Museum of the Future are optional at additional price.',
+      'Hotel name unspecified: Specific Dubai hotel name and category are not stated in the 5N/6D PDF and are shared prior to booking.',
+    ],
+    seoTitle: 'Dubai Trip 5Nights/6Days | VK Travels',
+    seoDescription:
+      '5 Nights / 6 Days Dubai holiday with Dhow Cruise dinner, City Tour, Desert Safari, Dubai Aquarium & Burj Khalifa 124th floor, Wild Wadi or Atlantis Aquaventure, and optional Ferrari World / Museum of the Future.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Dubai Trip 5Nights/6Days package. Please share hotel options, water park choice, and quotation details.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrival in Dubai',
+        placesCovered: 'Dubai Airport · Dubai Hotel · Wooden Dhow Cruise',
+        activities: [
+          'Arrive at Dubai Airport and transfer to your hotel for check-in.',
+          'Later in the evening proceed for the Dhow Cruise with buffet dinner.',
+          'Cruise on a traditional wooden vessel surrounded by Arabic music and a continental buffet dinner in the heart of Dubai.',
+          'On completion of dinner, transfer back to your hotel for an overnight stay in Dubai.',
+        ],
+        travelInfo: 'Dubai Airport pickup, hotel transfer & Dhow Cruise transfers',
+        meals: 'Continental Buffet Dinner (breakfast not included on day of arrival)',
+        overnight: 'Dubai Hotel',
+        theme: 'city-skyline',
+        image: dubaiMarinaDhowImg,
+      },
+      {
+        day: 2,
+        title: 'Half day City tour and Desert Safari',
+        placesCovered: 'Jumeirah Mosque · Jumeirah Public Beach · Jumeirah Beach Hotel · Burj Al Arab · Sheikh Mohammed’s Palace · Desert Safari Camp',
+        activities: [
+          'Experience Dubai’s historic sites and vibrant cosmopolitan life on a comprehensive half-day city sightseeing tour.',
+          'Visit the famous Jumeirah Mosque, stop at Jumeirah Public Beach, pass by Jumeirah Beach Hotel, pause for photos at Burj Al Arab, and pass by Sheikh Mohammed’s Palace.',
+          'Later in the evening proceed for the Desert Safari—drive across the desert dunes and stop to watch the sunset before reaching the campsite.',
+          'Opportunity for camel ride and sand boarding (at additional cost), followed by a delicious BBQ dinner and belly dancing performance; return to hotel for overnight stay in Dubai.',
+        ],
+        travelInfo: 'Half-day city tour vehicle & evening Desert Safari pickup',
+        meals: 'Breakfast & BBQ Dinner',
+        overnight: 'Dubai Hotel',
+        theme: 'desert-palace',
+        image: dubaiDesertSunsetImg,
+      },
+      {
+        day: 3,
+        title: 'Burj Khalifa - Aquarium and Underwater Zoo',
+        placesCovered: 'Dubai Mall · Dubai Aquarium & Underwater Zoo · Burj Khalifa (124th Floor) · Dubai Fountain Show',
+        activities: [
+          'Visit Aquarium and Underwater Zoo inside Dubai Mall to view rare wildlife species at Dubai Zoo, walk the underwater tunnel under a huge shark & ray-filled tank, and visit the creepy crawly zone with snakes.',
+          'Later visit Burj Khalifa—ascending “At the Top” to the 124th floor for panoramic views across Dubai.',
+          'Enjoy a free afternoon to explore Dubai independently or shop at Dubai Mall.',
+          'In the evening watch the colourful fountain show before overnight stay in Dubai.',
+        ],
+        travelInfo: 'Point-to-point Dubai Mall & Downtown transfers',
+        meals: 'Breakfast',
+        overnight: 'Dubai Hotel',
+        theme: 'city-skyline',
+        image: dubai5n6dAquariumTunnelImg,
+      },
+      {
+        day: 4,
+        title: 'Wild Wadi Water Park/ Aqua Venture & lost chamber',
+        placesCovered: 'Wild Wadi Water Park (next to Burj Al Arab) OR Atlantis Aquaventure & The Lost Chambers Aquarium',
+        activities: [
+          'After breakfast, enjoy a full day at Wild Wadi Water Park—located next to Burj Al Arab and featuring 25 award-winning rides and roller coasters for adventure lovers—returning to hotel in the evening.',
+          'OR enjoy your day at Atlantis Aquaventure & The Lost Chambers Aquarium—spanning 17 hectares of record-breaking water slides, Dolphin Bay with dolphins and sea lions, plus UAE’s largest aquarium home to over 65,000 marine animals.',
+          'Return to your hotel in the evening for an overnight stay in Dubai.',
+        ],
+        travelInfo: 'Point-to-point water park transfers',
+        meals: 'Breakfast',
+        overnight: 'Dubai Hotel',
+        theme: 'coastal-palm',
+        image: dubai5n6dWildWadiImg,
+      },
+      {
+        day: 5,
+        title: 'Day at leisure',
+        placesCovered: 'Dubai Shopping & Leisure · Optional Abu Dhabi & Ferrari World / Dubai Frame / Museum of the Future',
+        activities: [
+          'After breakfast, enjoy the entire day at leisure for shopping or exploring Dubai at your own pace.',
+          'Optional tours available at additional price: 1) Abu Dhabi City Tour with Ferrari World, 2) Dubai Frame, 3) Museum of the Future.',
+          'Overnight stay in Dubai.',
+        ],
+        travelInfo: 'Leisure day (optional tour transfers available at extra charge)',
+        meals: 'Breakfast',
+        overnight: 'Dubai Hotel',
+        theme: 'city-skyline',
+        image: dubaiMuseumFutureImg,
+      },
+      {
+        day: 6,
+        title: 'Departure',
+        placesCovered: 'Dubai Hotel · Dubai Airport',
+        activities: [
+          'After breakfast, complete hotel check-out formalities.',
+          'Transfer to the airport for your onward flight or return journey back home with sweet memories from VK Travels.',
+        ],
+        travelInfo: 'Airport departure transfer',
+        meals: 'Breakfast',
+        overnight: 'Departure',
+        theme: 'city-skyline',
+        image: dubai5n6dFerrariWorldImg,
+      },
     ],
   },
   {
@@ -5111,6 +5883,479 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       { day: 4, title: 'Descend to Bentota Coast', placesCovered: 'Kitulgala · Bentota Beach', activities: ['Scenic descent to Madu River & sandy coast'], travelInfo: 'Approx. 210 km', meals: 'Breakfast', overnight: 'Bentota', theme: 'coastal-palm' },
       { day: 5, title: 'Colombo City Orientation', placesCovered: 'Galle Face Green · Colombo', activities: ['Afternoon coastal drive to Colombo markets & landmarks'], travelInfo: 'Approx. 85 km', meals: 'Breakfast', overnight: 'Colombo', theme: 'city-skyline' },
       { day: 6, title: 'Colombo Departure', placesCovered: 'Bandaranaike Airport', activities: ['Transfer for return flight'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'coastal-palm' },
+    ],
+  },
+  {
+    slug: 'vietnam-trip-3n-4d',
+    title: 'Vietnam Trip 3Nights/4days',
+    destinationName: 'Vietnam',
+    destinationSlug: 'vietnam',
+    scope: 'international',
+    showHighlightsOnCard: true,
+    regionLabel: 'Vietnam · Hanoi & Halong Bay',
+    durationLabel: '3 Nights / 4 Days',
+    nights: 3,
+    daysCount: 4,
+    categories: ['Cultural Experiences', 'Cruise Holidays', 'Family Holidays'],
+    shortDescription:
+      'Hanoi Old Quarter & Hoa Lo Prison city tour, Hoan Kiem Lake & Dong Xuan Market, overnight aboard Syrena Cruises in Halong Bay with Surprise Cave, Titop Island, and Luon Cave bamboo boat.',
+    overview:
+      'A classic 3 Nights / 4 Days northern Vietnam itinerary blending Hanoi’s historic quarter (Hoa Lo Prison Museum, Hoan Kiem Lake with Turtle Tower & Ngoc Son Temple, and Dong Xuan Market) with an overnight voyage aboard Syrena Cruises through Halong Bay—exploring Bo Nau Cave, Surprise Cave, Titop Island, Tai Chi on the sundeck, Vietnamese cooking demonstrations, and a traditional bamboo-boat row into Luon Cave.',
+    priceNote:
+      'Price on enquiry — package tariff, international airfare, and Vietnam visa fees are not specified in the supplied PDF and are confirmed by VK Travels.',
+    heroImage: vietnamHalongHeroImg,
+    cardImage: vietnamHalongCruiseSunsetImg,
+    scenicTheme: 'tropical-lagoon',
+    paletteSeed: 24,
+    accommodationSummary: 'Hanoi Hotel (2N) + Syrena Cruises Cabin, Halong Bay (1N)',
+    accommodationDetails: [
+      '2 nights hotel stay in Hanoi on double sharing basis (Days 01 & 03; specific hotel name not specified in PDF and confirmed prior to booking).',
+      '1 night overnight cabin stay aboard Syrena Cruises in Halong Bay (Day 02).',
+      'Daily complimentary breakfast at Hotel (arrival-day breakfast is excluded per General Information), plus Day 02 cruise lunch & set-menu dinner and Day 03 light breakfast & brunch buffet.',
+    ],
+    highlights: [
+      'Hanoi afternoon city tour: Hoa Lo Prison ("Hanoi Hilton"), Hoan Kiem Lake (Turtle Tower & Ngoc Son Temple) & Dong Xuan Market',
+      'Overnight cruise aboard Syrena Cruises in Halong Bay past Ba Hang fishing village, Dinh Huong Island, Cho Da & Ga Choi islets',
+      'Excursions to Bo Nau Cave, Surprise Cave, and Titop Island (swimming, beach & summit panoramic viewpoint)',
+      'Sundeck Tai Chi, Vietnamese cooking demonstration, squid fishing, and Luon Cave woven bamboo boat ride',
+    ],
+    gallery: [
+      {
+        imageSrc: vietnamHanoiHoanKiemImg,
+        title: 'Hoan Kiem Lake & Turtle Tower, Hanoi',
+        caption: 'Day 01 · Afternoon Hanoi City Tour visiting Hoa Lo Prison, Hoan Kiem Lake & Dong Xuan Market.',
+      },
+      {
+        imageSrc: vietnamHalongCruiseSunsetImg,
+        title: 'Halong Bay Sunset & Limestone Karsts',
+        caption: 'Day 02 · Overnight Syrena Cruises sailing past Surprise Cave & Titop Island.',
+      },
+      {
+        imageSrc: vietnam3n4dLuonCaveJunkImg,
+        title: 'Luon Cave & Traditional Halong Bay Junk',
+        caption: 'Day 03 · Morning Tai Chi and woven bamboo boat excursion through Luon Cave.',
+      },
+    ],
+    mealsAndStayNote:
+      '2 nights stay in Hanoi (hotel name confirmed on booking) plus 1 night aboard Syrena Cruises in Halong Bay; includes hotel breakfasts (Days 02 & 04), cruise lunch & set dinner (Day 02), and cruise light breakfast & brunch buffet (Day 03).',
+    inclusions: VIETNAM_PDF_BASE_INCLUSIONS,
+    exclusions: VIETNAM_PDF_3N4D_EXCLUSIONS,
+    visaInfo:
+      'Vietnam tourist visa / e-Visa and international airfare are not included in the supplied PDF exclusions; passport requirements and visa guidance are shared on enquiry.',
+    importantInfo: VIETNAM_PDF_GENERAL_INFO,
+    paymentPolicy:
+      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
+    paymentPolicyPoints: VIETNAM_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
+    cancellationPolicyPoints: VIETNAM_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: [
+      ...VIETNAM_PDF_COMMON_VERIFICATION_NOTES,
+      'Day 02 transfer wording discrepancy: Day 02 heading reads "Hanoi - Halong Bay by Shuttle Bus" whereas the itinerary text states "The journey to this picturesque island takes approximately 4 hours by private car"—confirm shared shuttle vs private car transfer on booking.',
+      'Image verification in PDF: The 3N/4D PDF displayed mountain rice terraces next to Day 01 (Hanoi City Tour) and Da Nang’s Golden Bridge next to Day 02 (Halong Bay). To keep every location accurate, Day 01 uses the Hoan Kiem Lake (Hanoi) photograph from the sibling Vietnam PDF and Day 02 uses the extracted Halong Bay sunset photograph.',
+      'Optional extras noted in itinerary: Day 01 Old Quarter cyclo (pedicab) ride is at own expense; Day 02 Syrena Cruises Happy Hour excludes wine and onboard massage services require contacting the cruise manager for pricing.',
+    ],
+    seoTitle: 'Vietnam Trip 3Nights/4days | VK Travels',
+    seoDescription:
+      '3 Nights / 4 Days Vietnam tour featuring Hanoi City Tour (Hoa Lo Prison, Hoan Kiem Lake, Dong Xuan Market) and overnight Syrena Cruises in Halong Bay with Surprise Cave, Titop Island & Luon Cave.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Vietnam Trip 3Nights/4days (Hanoi & Syrena Cruises Halong Bay) package. Please share availability and quotation details.',
+    days: [
+      {
+        day: 1,
+        title: 'Hanoi Arrival - Hanoi City Tour',
+        placesCovered: 'Hanoi Airport · Old Quarter / Hanoi Opera House · Hoa Lo Prison · Hoan Kiem Lake (Turtle Tower & Ngoc Son Temple) · Dong Xuan Market',
+        activities: [
+          'Upon arrival in Hanoi, receive a warm welcome from our guide and driver and transfer to your hotel for check-in.',
+          'Afternoon city tour pickup from your hotel in Hanoi Old Quarter or Hanoi Opera House.',
+          'Visit Hoa Lo Prison ("Hanoi Hilton"), originally constructed during the French Empire era in Indochina and transformed into a museum following partial demolition in 1990.',
+          'Explore Hoan Kiem Lake (Sword Lake) in central Hanoi, featuring Turtle Tower, Ngoc Son Temple, and surrounding traditional Vietnamese and French colonial architecture, followed by bustling Dong Xuan Market.',
+          'Tour concludes at 17:00 with drop-off at your hotel in the Old Quarter (or choose to rent a cyclo/pedicab to explore the Old Quarter and Sword Lake at your own expense); overnight in Hanoi.',
+        ],
+        travelInfo: 'Hanoi Airport arrival transfer & afternoon city tour vehicle',
+        meals: 'Not specified (arrival-day breakfast excluded per General Information)',
+        overnight: 'Hanoi',
+        theme: 'heritage-ruins',
+        image: vietnamHanoiHoanKiemImg,
+      },
+      {
+        day: 2,
+        title: 'Hanoi - Halong Bay by Shuttle Bus',
+        placesCovered: 'Hanoi · International Tuan Chau Harbor · Halong Bay (Syrena Cruises) · Ba Hang · Dinh Huong · Cho Da · Ga Choi · Bo Nau Cave · Surprise Cave · Titop Island',
+        activities: [
+          'Begin your day with breakfast at the hotel before pickup by the Syrena Cruises driver for the ~4-hour journey to Halong Bay (confirm shuttle bus vs private car per Confirmation Notes).',
+          'Arrive at International Tuan Chau Harbor for receptionist welcome and tender boarding onto Syrena Cruises—greeted by the captain with a welcome drink, safety briefing, and cabin check-in.',
+          'Savor lunch featuring special dishes while cruising past Ba Hang fishing village, Dinh Huong island, Cho Da islet, and Ga Choi islet; stop at Bo Nau cave in the World Natural Heritage core area and transfer via tender to Surprise Cave.',
+          'Continue by tender to Titop Island (named after Soviet astronaut Gherman Stepanovich Titop following his 1962 visit) for swimming, beach relaxation, or climbing the steps to the summit for sweeping views of Halong Bay.',
+          'Return onboard to enjoy the sunset on the sun deck toward the overnight anchorage, HAPPY HOUR (Buy 1 drink and get 1 free, excluding wine), a Vietnamese cooking demonstration, set-menu dinner, and evening film entertainment (dining room), squid fishing, or optional massage services (pricing via cruise manager); overnight on the cruise.',
+        ],
+        travelInfo: 'Approx. 4-hour Hanoi to Tuan Chau Harbor transfer & tender boat transfers',
+        meals: 'Breakfast, Lunch & Set Menu Dinner',
+        overnight: 'Syrena Cruises, Halong Bay',
+        theme: 'tropical-lagoon',
+        image: vietnamHalongCruiseSunsetImg,
+      },
+      {
+        day: 3,
+        title: 'Halong Bay - Hanoi',
+        placesCovered: 'Halong Bay · Luon Cave · International Tuan Chau Harbor · Hanoi',
+        activities: [
+          'Optional morning wake-up call followed by a 30-minute Tai Chi session on the sundeck while cruising toward Luon Cave.',
+          'Enjoy a light breakfast in the dining room (coffee, tea, fresh milk, water, pastries, bread, eggs, fresh fruit, and cereals).',
+          'Embark on a guided tour of Luon Cave aboard a traditionally woven bamboo boat rowed by a local boatman to admire Halong Bay’s lush limestone vegetation.',
+          'Return to Syrena Cruises to relax and check out of your cabin (place luggage outside your cabin door for porters to collect and prepare on the pier), enjoy a brunch buffet menu in the dining room, and settle any outstanding bills.',
+          'Transfer via tender back to International Tuan Chau Harbor for disembarkation and travel back to Hanoi for an overnight stay.',
+        ],
+        travelInfo: 'Tender disembarkation at Tuan Chau Harbor & return transfer to Hanoi',
+        meals: 'Light Breakfast & Brunch Buffet',
+        overnight: 'Hanoi',
+        theme: 'tropical-lagoon',
+        image: vietnam3n4dLuonCaveJunkImg,
+      },
+      {
+        day: 4,
+        title: 'Hanoi Departure',
+        placesCovered: 'Hanoi Hotel · Hanoi Airport',
+        activities: [
+          'Enjoy breakfast at the hotel.',
+          'Transfer to the airport for your onward flight as VK Travels services conclude with warm memories.',
+        ],
+        travelInfo: 'Airport departure transfer',
+        meals: 'Breakfast',
+        overnight: 'Departure',
+        theme: 'city-skyline',
+        image: vietnamHanoiHoanKiemImg,
+      },
+    ],
+  },
+  {
+    slug: 'vietnam-trip-4n-5d',
+    title: 'Vietnam Trip 4Nights/5days',
+    destinationName: 'Vietnam',
+    destinationSlug: 'vietnam',
+    scope: 'international',
+    showHighlightsOnCard: true,
+    regionLabel: 'Vietnam · Hanoi, Halong Bay & Ninh Binh (Tam Coc)',
+    durationLabel: '4 Nights / 5 Days',
+    nights: 4,
+    daysCount: 5,
+    categories: ['Cultural Experiences', 'Cruise Holidays', 'Family Holidays', 'Adventure'],
+    shortDescription:
+      'Hanoi Old Quarter evening food tour & Hoan Kiem Lake, overnight Halong Bay cruise with Surprise Caves & kayaking, Tai Chi & floating villages, plus Ninh Binh, Hoa Lu & Tam Coc boat excursion.',
+    overview:
+      'Five days exploring northern Vietnam’s highlights: arrival in Hanoi with an Old Quarters evening food tour and Hoan Kiem Lake market walk, an overnight Halong Bay cruise featuring Surprise Caves, fishing-village kayaking, sunset tea, squid fishing or karaoke, morning Tai Chi and floating village tour, plus a full-day excursion from Hanoi to Ninh Binh, Hoa Lu, bicycle ride through lush rice paddies to Tam Coc, and a boat ride through the Three Caves.',
+    priceNote:
+      'Price on enquiry — package cost, hotel names, international airfare, and Vietnam visa fees are not specified in the supplied PDF and are confirmed by VK Travels.',
+    heroImage: vietnamHalongHeroImg,
+    cardImage: vietnamHalongCruiseSunsetImg,
+    scenicTheme: 'tropical-lagoon',
+    paletteSeed: 25,
+    accommodationSummary: 'Hanoi Hotel (3N) + Halong Bay Cruise Cabin (1N)',
+    accommodationDetails: [
+      '3 nights hotel stay in Hanoi on double sharing basis (Days 01, 03 & 04; specific hotel name not listed in PDF and confirmed prior to booking).',
+      '1 night overnight stay in cruise cabins in Halong Bay (Day 02).',
+      'Meals stated per itinerary: Day 01 Old Quarter evening food tour; Day 02 hotel breakfast, lunch & romantic cruise dinner; Day 03 cruise buffet breakfast, lunch & Hanoi dinner; Day 04 hotel breakfast, Ninh Binh local restaurant lunch & Hanoi dinner; Day 05 hotel breakfast.',
+    ],
+    highlights: [
+      'Evening food tour in Hanoi Old Quarters, Hoan Kiem Lake & local markets',
+      'Overnight Halong Bay cruise with Surprise Caves, kayaking near fishing villages, sunset tea, squid fishing & karaoke',
+      'Morning deck Tai Chi & local floating villages tour before returning to Hanoi',
+      'Full-day Ninh Binh & Hoa Lu historical excursion with bicycle ride to Tam Coc and Three Caves boat trip',
+    ],
+    gallery: [
+      {
+        imageSrc: vietnamHanoiHoanKiemImg,
+        title: 'Hoan Kiem Lake & The Huc Bridge, Hanoi',
+        caption: 'Day 01, Day 03 & Day 05 · Old Quarters food tour, Hoan Kiem Lake stroll & Hanoi stays.',
+      },
+      {
+        imageSrc: vietnamHalongCruiseSunsetImg,
+        title: 'Halong Bay Cruise & Limestone Islets',
+        caption: 'Day 02 · Cruising Halong Bay, Surprise Caves & fishing-village kayaking.',
+      },
+      {
+        imageSrc: vietnamTamCocBoatsImg,
+        title: 'Tam Coc Limestone River & Sampan Boats',
+        caption: 'Day 04 · Ninh Binh, Hoa Lu bicycle ride through rice fields & Three Caves boat ride.',
+      },
+    ],
+    mealsAndStayNote:
+      '3 nights in Hanoi and 1 night in Halong Bay cruise cabins on double sharing basis; includes specified hotel breakfasts, Old Quarter evening food tour, cruise meals, Day 03 & 04 Hanoi dinners, and Day 04 local lunch.',
+    inclusions: VIETNAM_PDF_BASE_INCLUSIONS,
+    exclusions: VIETNAM_PDF_4N5D_5N6D_EXCLUSIONS,
+    visaInfo:
+      'Vietnam tourist visa / e-Visa and international airfare are excluded per Package Excludes; passport requirements and documentation support are shared on enquiry.',
+    importantInfo: VIETNAM_PDF_GENERAL_INFO,
+    paymentPolicy:
+      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
+    paymentPolicyPoints: VIETNAM_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
+    cancellationPolicyPoints: VIETNAM_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: [
+      ...VIETNAM_PDF_COMMON_VERIFICATION_NOTES,
+      'Editorial wording notice: Supplied PDF itinerary text occasionally reads "Vietnam itinerary 5 days" / "Vietnam 5 itinerary 5 days" under the "Vietnam Trip 4Nights/5days (4 Nights / 5 Days)" heading—total tour span is 4 Nights / 5 Days.',
+      'Halong Bay cruise vessel name & hotel names: Specific Hanoi hotel and Halong Bay cruise ship name are not listed in the 4N/5D PDF and are shared prior to confirmation.',
+    ],
+    seoTitle: 'Vietnam Trip 4Nights/5days | VK Travels',
+    seoDescription:
+      '4 Nights / 5 Days Vietnam holiday covering Hanoi Old Quarter food tour, overnight Halong Bay cruise with Surprise Caves & kayaking, and Ninh Binh – Hoa Lu – Tam Coc Three Caves.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Vietnam Trip 4Nights/5days (Hanoi, Halong Bay Cruise & Ninh Binh Tam Coc) package. Please share availability and quotation details.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrival in Hanoi',
+        placesCovered: 'Hanoi International Airport · Hanoi Old Quarters · Hoan Kiem Lake · Local Markets',
+        activities: [
+          'Arrive at Hanoi International Airport, meet your tour representative, and transfer to your hotel.',
+          'Spend the morning at leisure relaxing or exploring hotel facilities.',
+          'In the evening, join a food tour in the Old Quarters to savor traditional Vietnamese delights.',
+          'Visit Hoan Kiem Lake and walk through the local markets before returning to your hotel for an overnight stay.',
+        ],
+        travelInfo: 'Hanoi Airport pickup & evening tour transfers',
+        meals: 'Evening Old Quarter food tour (arrival-day breakfast excluded per General Information)',
+        overnight: 'Hanoi',
+        theme: 'heritage-ruins',
+        image: vietnamHanoiHoanKiemImg,
+      },
+      {
+        day: 2,
+        title: 'Halong Bay Cruise',
+        placesCovered: 'Hanoi · Halong Bay · Surprise Caves · Fishing Villages',
+        activities: [
+          'Following breakfast at the hotel, transfer to Halong Bay and embark on your cruise along the bay.',
+          'Spend the morning relaxing leisurely on board.',
+          'Post lunch, visit Surprise Caves and enjoy kayaking near the fishing villages.',
+          'Return to the cruise by evening for a sunset with tea on board, followed by a romantic cruise dinner, fun activities such as squid fishing or karaoke, deck stargazing, and overnight stay in cruise cabins.',
+        ],
+        travelInfo: 'Hanoi to Halong Bay transfer & cruise boarding',
+        meals: 'Breakfast, Lunch & Romantic Cruise Dinner',
+        overnight: 'Halong Bay Cruise Cabin',
+        theme: 'tropical-lagoon',
+        image: vietnamHalongCruiseSunsetImg,
+      },
+      {
+        day: 3,
+        title: 'Halong Bay to Hanoi City',
+        placesCovered: 'Halong Bay · Local Floating Villages · Hanoi City',
+        activities: [
+          'Enjoy a buffet breakfast on deck followed by an optional Tai-Chi session on board.',
+          'Take a guided tour of the local floating villages before returning to the cruise for a lunch spread waiting on board.',
+          'Following lunch, deboard the ship and proceed back to Hanoi City for dinner and overnight stay.',
+        ],
+        travelInfo: 'Cruise disembarkation & transfer back to Hanoi City',
+        meals: 'Buffet Breakfast, Cruise Lunch & Dinner in Hanoi',
+        overnight: 'Hanoi',
+        theme: 'city-skyline',
+        image: vietnamHanoiHoanKiemImg,
+      },
+      {
+        day: 4,
+        title: 'Hanoi to Tam Coc Transfers',
+        placesCovered: 'Hanoi · Ninh Binh City · Hoa Lu · Tam Coc · Three Caves',
+        activities: [
+          'Following breakfast, travel to adjacent Ninh Binh City to explore its major historical attractions.',
+          'Continue from Ninh Binh to Hoa Lu for further heritage exploration.',
+          'Enjoy a bicycle ride from Hoa Lu to Tam Coc passing through luxuriant rice fields, followed by lunch at a local restaurant.',
+          'Post lunch, take a boat ride through the Three Caves before returning by evening bus to Hanoi City for dinner and overnight stay.',
+        ],
+        travelInfo: 'Hanoi – Ninh Binh – Hoa Lu – Tam Coc bus transfer & local boat ride',
+        meals: 'Breakfast, Local Restaurant Lunch & Dinner in Hanoi',
+        overnight: 'Hanoi',
+        theme: 'eastern-ghats',
+        image: vietnamTamCocBoatsImg,
+      },
+      {
+        day: 5,
+        title: 'Departure',
+        placesCovered: 'Hanoi Hotel · Hanoi International Airport',
+        activities: [
+          'Following breakfast at the hotel on the final morning, transfer to the airport.',
+          'Board your return flight home as VK Travels services conclude.',
+        ],
+        travelInfo: 'Airport departure transfer',
+        meals: 'Breakfast',
+        overnight: 'Departure',
+        theme: 'city-skyline',
+        image: vietnamHanoiHoanKiemImg,
+      },
+    ],
+  },
+  {
+    slug: 'vietnam-trip-5n-6d',
+    title: 'Vietnam Trip 5Nights/6days',
+    destinationName: 'Vietnam',
+    destinationSlug: 'vietnam',
+    scope: 'international',
+    showHighlightsOnCard: true,
+    regionLabel: 'Vietnam · Ho Chi Minh City (Cu Chi) & Phu Quoc Island',
+    durationLabel: '5 Nights / 6 Days',
+    nights: 5,
+    daysCount: 6,
+    categories: ['Beach Holidays', 'Cultural Experiences', 'Family Holidays', 'Adventure'],
+    shortDescription:
+      'Ho Chi Minh City heritage tour (Reunification Palace, Notre Dame Cathedral, War Remnants Museum) & Cu Chi Tunnels paired with three island-resort nights on Phu Quoc (waterfalls, pagodas & white-sand beaches).',
+    overview:
+      'Six days across southern Vietnam combining Ho Chi Minh City’s historic landmarks (Independence Palace, Notre Dame Cathedral, Central Post Office, War Remnants Museum) and the legendary Cu Chi Tunnels with three relaxing resort nights on Phu Quoc Island in the Gulf of Thailand—giving you unhurried white-sand beach time alongside optional discoveries from Suoi Da Ban and Suoi Tranh waterfalls to Sung Hung Pagoda, Phu Quoc National Park, and Duong Dong Market.',
+    priceNote:
+      'Price on enquiry — package cost, domestic HCMC–Phu Quoc flight inclusion, hotel/resort names, and Vietnam visa fees are confirmed by VK Travels.',
+    heroImage: vietnamPhuQuocBeachImg,
+    cardImage: vietnamPhuQuocBeachImg,
+    scenicTheme: 'coastal-palm',
+    paletteSeed: 26,
+    accommodationSummary: 'Ho Chi Minh City Hotel (2N) + Phu Quoc Island Resort (3N)',
+    accommodationDetails: [
+      '2 nights hotel stay in Ho Chi Minh City on double sharing basis (Days 01–02; specific hotel name not specified in PDF and confirmed prior to booking).',
+      '3 nights resort stay on Phu Quoc Island (Days 03–05; resort name confirmed prior to booking).',
+      'Daily complimentary breakfast at Hotel/Resort (arrival-day breakfast excluded per General Information) plus Day 02 lunch at a local restaurant in HCMC/Cu Chi.',
+    ],
+    highlights: [
+      'Ho Chi Minh City guided historical tour: Independence (Reunification) Palace, Notre Dame Cathedral, Central Post Office & War Remnants Museum',
+      'Cu Chi Tunnels wartime underground network exploration with introductory video, booby traps, special tea & cassava',
+      'Phu Quoc Island 3-night resort escape with pristine white-sand beaches and serene island leisure',
+      'Suggested Phu Quoc exploration: Suoi Da Ban & Suoi Tranh waterfalls, Dinh Cau Rock, Sung Hung Pagoda, National Park & Duong Dong Market',
+    ],
+    gallery: [
+      {
+        imageSrc: vietnamHcmcSkylineImg,
+        title: 'Ho Chi Minh City Landmarks & Colonial Quarter',
+        caption: 'Day 01 · Arrival in Ho Chi Minh City, Notre-Dame Cathedral & Central Post Office.',
+      },
+      {
+        imageSrc: vietnamCuChiTunnelsImg,
+        title: 'Cu Chi Tunnels Historical Excursion',
+        caption: 'Day 02 · Guided HCMC monuments & Cu Chi Tunnels wartime network.',
+      },
+      {
+        imageSrc: vietnamPhuQuocBeachImg,
+        title: 'Phu Quoc Island White-Sand Coastline',
+        caption: 'Day 03 & Day 06 · Tropical beach resort escape in the Gulf of Thailand.',
+      },
+      {
+        imageSrc: vietnamPhuQuocWaterfallImg,
+        title: 'Suoi Tranh & Suoi Da Ban Rainforest Waterfalls',
+        caption: 'Day 04 · Phu Quoc tropical forest cascades, pepper plantations & island sights.',
+      },
+      {
+        imageSrc: vietnam5n6dSungHungPagodaImg,
+        title: 'Sung Hung Co Tu Pagoda, Phu Quoc',
+        caption: 'Day 05 · Phu Quoc heritage pagodas, National Park & early-morning Duong Dong Market.',
+      },
+    ],
+    mealsAndStayNote:
+      '2 nights in Ho Chi Minh City plus 3 nights at a Phu Quoc Island resort on double sharing basis; includes daily breakfast (excluding arrival day) and Day 02 local restaurant lunch.',
+    inclusions: VIETNAM_PDF_BASE_INCLUSIONS,
+    exclusions: VIETNAM_PDF_4N5D_5N6D_EXCLUSIONS,
+    visaInfo:
+      'Vietnam tourist visa / e-Visa and airfares are listed under exclusions; Phu Quoc visa exemption rules and required travel documents are confirmed on booking.',
+    importantInfo: VIETNAM_PDF_GENERAL_INFO,
+    paymentPolicy:
+      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
+    paymentPolicyPoints: VIETNAM_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
+    cancellationPolicyPoints: VIETNAM_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: [
+      ...VIETNAM_PDF_COMMON_VERIFICATION_NOTES,
+      'Domestic flights clarification (HCMC ↔ Phu Quoc): Days 03 and 06 include domestic flights between Ho Chi Minh City and Phu Quoc, while Package Excludes lists "Domestic or International Airfare"—confirm whether domestic sector tickets are included in the quoted tariff.',
+      'Phu Quoc Days 04 & 05 leisure structure: The PDF describes Days 04 and 05 as leisure days to explore attractions "on your own" (waterfalls, plantations, prisons, pearl farming, pagodas, National Park, water sports, Duong Dong Market)—confirm which transfers, tickets, or optional excursions are included vs paid directly.',
+    ],
+    seoTitle: 'Vietnam Trip 5Nights/6days | VK Travels',
+    seoDescription:
+      '5 Nights / 6 Days Southern Vietnam itinerary covering Ho Chi Minh City, Cu Chi Tunnels, and a 3-night Phu Quoc Island resort stay.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Vietnam Trip 5Nights/6days (Ho Chi Minh City, Cu Chi Tunnels & Phu Quoc) package. Please share domestic flight and quotation details.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrival and pleasurable leisure time',
+        placesCovered: 'Ho Chi Minh City (HCMC)',
+        activities: [
+          'Arrive in Ho Chi Minh City (HCMC), receive a warm welcome from our agent’s representative, and transfer to your hotel for check-in.',
+          'Spend the rest of the day at leisure—relax at your hotel or explore HCMC independently, with options to sample local favorites like pho (rice-noodle soup), Bo la lot (spicy ground beef rolls wrapped in betel leaves), and seafood.',
+          'Return to your hotel for an overnight stay in Ho Chi Minh City.',
+        ],
+        travelInfo: 'HCMC Airport arrival pickup & hotel transfer',
+        meals: 'Not specified (arrival-day breakfast excluded per General Information)',
+        overnight: 'Ho Chi Minh City',
+        theme: 'city-skyline',
+        image: vietnamHcmcSkylineImg,
+      },
+      {
+        day: 2,
+        title: 'Enjoy a day at historical marvels',
+        placesCovered: 'Independence Palace (Reunification Palace) · Notre Dame Cathedral · Central Post Office · War Remnants Museum · Cu Chi Tunnels',
+        activities: [
+          'After a hearty breakfast, explore Ho Chi Minh City’s history with a guide—visiting Independence Palace (Reunification Palace), Notre Dame Cathedral, Central Post Office, and the War Remnants Museum.',
+          'Take a lunch break at a local restaurant before heading to the legendary Cu Chi Tunnels.',
+          'Watch a short introduction and explanatory video on tunnel construction and wartime survival, then explore the underground network of bedrooms, kitchens, martial facilities, and hidden booby traps.',
+          'Refresh with special tea and cassava (guerrilla food during the war), with optional hands-on shooting or relaxation, before returning to your hotel for overnight stay.',
+        ],
+        travelInfo: 'Guided HCMC sightseeing & Cu Chi Tunnels return transfers',
+        meals: 'Breakfast & Lunch at local restaurant',
+        overnight: 'Ho Chi Minh City',
+        theme: 'heritage-ruins',
+        image: vietnamCuChiTunnelsImg,
+      },
+      {
+        day: 3,
+        title: 'Arrival and free time- Phu Quoc',
+        placesCovered: 'Ho Chi Minh City Airport · Phu Quoc Island Resort · White Sand Beaches',
+        activities: [
+          'Arise to breakfast, check out from your HCMC hotel, and transfer to the airport for your flight to Phu Quoc (confirm domestic flight inclusion per Confirmation Notes).',
+          'Check in to your Phu Quoc Island resort in the Gulf of Thailand and spend the rest of the day unwinding along pristine white-sand beaches and serene island scenery before overnight stay.',
+        ],
+        travelInfo: 'HCMC airport drop, domestic flight to Phu Quoc & resort transfer',
+        meals: 'Breakfast',
+        overnight: 'Phu Quoc Island Resort',
+        theme: 'coastal-palm',
+        image: vietnamPhuQuocBeachImg,
+      },
+      {
+        day: 4,
+        title: 'Enjoy leisure day Phu Quoc',
+        placesCovered: 'Suoi Da Ban & Suoi Tranh Waterfalls · Pepper & Cashew Plantations · Mount Chua · Dinh Cau Rock · Coconut Tree Prison · War Memorial · Fish Sauce Factories · Pearl Farming',
+        activities: [
+          'After breakfast, enjoy a full leisure day to explore Phu Quoc’s natural and cultural sights on your own or add local excursions.',
+          'Highlights mentioned in the itinerary include Suoi Da Ban and Suoi Tranh waterfalls, pepper and cashew nut plantations, and Mount Chua.',
+          'Other suggested island visits include Dinh Cau Rock (Cua Temple), Coconut Tree Prison (Nha Lao Cay Dua Prison), War Memorial, fish sauce factories, pearl farming, plus optional motorbike trips, boat trips, or fishing before overnight stay at your resort.',
+        ],
+        travelInfo: 'Leisure day (confirm optional island transport directly with VK Travels)',
+        meals: 'Breakfast',
+        overnight: 'Phu Quoc Island Resort',
+        theme: 'waterfall-mist',
+        image: vietnamPhuQuocWaterfallImg,
+      },
+      {
+        day: 5,
+        title: 'Another free day to delight in Phu Quoc',
+        placesCovered: 'Sung Hung Pagoda · Hung Long Tu Pagoda · Legend of the Magic Well · Phu Quoc National Park · Duong Dong Market',
+        activities: [
+          'After breakfast, enjoy another free day on Phu Quoc Island.',
+          'Suggested cultural stops include Sung Hung Pagoda, Hung Long Tu Pagoda, Legend of the Magic Well, and Phu Quoc National Park.',
+          'Optional water sports (squid fishing, jet-skiing, wind sailing, snorkeling, and scuba diving) and shopping at early-morning Duong Dong Market before returning to your resort for your final island night.',
+        ],
+        travelInfo: 'Leisure day (optional activities & local transfers at own discretion unless confirmed)',
+        meals: 'Breakfast',
+        overnight: 'Phu Quoc Island Resort',
+        theme: 'temple-gopuram',
+        image: vietnam5n6dSungHungPagodaImg,
+      },
+      {
+        day: 6,
+        title: 'Departure',
+        placesCovered: 'Phu Quoc Resort · Phu Quoc Airport · Ho Chi Minh City Airport',
+        activities: [
+          'Have breakfast and check out from the Phu Quoc resort.',
+          'Transfer to the airport for your flight to Ho Chi Minh City and onward connecting flight home as VK Travels services conclude.',
+        ],
+        travelInfo: 'Phu Quoc airport drop, flight to HCMC & international departure connection',
+        meals: 'Breakfast',
+        overnight: 'Departure',
+        theme: 'coastal-palm',
+        image: vietnamPhuQuocBeachImg,
+      },
     ],
   },
 ];

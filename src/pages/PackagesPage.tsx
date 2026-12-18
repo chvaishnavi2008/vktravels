@@ -73,6 +73,9 @@ export const PackagesPage: React.FC = () => {
     (p) => !p.collectionGroup
   );
   const internationalPackages = filtered.filter((p) => p.scope === 'international');
+  const dubaiPackages = internationalPackages.filter(
+    (p) => p.destinationSlug === 'dubai'
+  );
   const baliPackages = internationalPackages.filter(
     (p) => p.destinationSlug === 'bali'
   );
@@ -82,11 +85,16 @@ export const PackagesPage: React.FC = () => {
   const maldivesPackages = internationalPackages.filter(
     (p) => p.destinationSlug === 'maldives'
   );
+  const vietnamPackages = internationalPackages.filter(
+    (p) => p.destinationSlug === 'vietnam'
+  );
   const otherInternationalPackages = internationalPackages.filter(
     (p) =>
+      p.destinationSlug !== 'dubai' &&
       p.destinationSlug !== 'maldives' &&
       p.destinationSlug !== 'malaysia' &&
-      p.destinationSlug !== 'bali'
+      p.destinationSlug !== 'bali' &&
+      p.destinationSlug !== 'vietnam'
   );
   const filteredInternationalDestinations = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -444,6 +452,29 @@ export const PackagesPage: React.FC = () => {
               </h3>
             </div>
 
+            {/* Dubai Section under International Packages */}
+            {dubaiPackages.length > 0 && (
+              <div
+                id="dubai-international-packages"
+                className="mt-8 overflow-hidden rounded-2xl border border-[#35245F]/15 bg-white shadow-[0_14px_38px_rgba(53,36,95,0.08)]"
+              >
+                <div className="bg-gradient-to-r from-[#241843] via-[#35245F] to-[#066287] px-6 py-7 sm:px-8">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#E8D9A8]">
+                    United Arab Emirates · Dubai Collection
+                  </p>
+                  <h4 className="hero-text-shadow mt-1.5 font-display text-3xl font-semibold text-white sm:text-4xl">
+                    <span className="hero-gold-accent">Dubai</span> Holiday Packages ({dubaiPackages.length})
+                  </h4>
+                  <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/88">
+                    Explore our 4N/5D and 5N/6D Dubai itineraries featuring Marina Dhow Cruises, Burj Khalifa 124th floor, Desert Safari BBQ dinners, Abu Dhabi Sheikh Zayed Grand Mosque, Dubai Aquarium, and Wild Wadi or Atlantis Aquaventure.
+                  </p>
+                </div>
+                <div className="grid gap-6 p-6 md:grid-cols-2 lg:grid-cols-3 sm:p-7">
+                  {dubaiPackages.map(renderPackageCard)}
+                </div>
+              </div>
+            )}
+
             {/* Bali Section under International Packages */}
             {baliPackages.length > 0 && (
               <div
@@ -509,6 +540,29 @@ export const PackagesPage: React.FC = () => {
                 </div>
                 <div className="grid gap-6 p-6 md:grid-cols-2 lg:grid-cols-3 sm:p-7">
                   {maldivesPackages.map(renderPackageCard)}
+                </div>
+              </div>
+            )}
+
+            {/* Vietnam Section under International Packages */}
+            {vietnamPackages.length > 0 && (
+              <div
+                id="vietnam-international-packages"
+                className="mt-8 overflow-hidden rounded-2xl border border-[#35245F]/15 bg-white shadow-[0_14px_38px_rgba(53,36,95,0.08)]"
+              >
+                <div className="bg-gradient-to-r from-[#241843] via-[#35245F] to-[#066287] px-6 py-7 sm:px-8">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#E8D9A8]">
+                    South-East Asia · Vietnam Collection
+                  </p>
+                  <h4 className="hero-text-shadow mt-1.5 font-display text-3xl font-semibold text-white sm:text-4xl">
+                    <span className="hero-gold-accent">Vietnam</span> Holiday Packages ({vietnamPackages.length})
+                  </h4>
+                  <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/88">
+                    Discover Hanoi’s historic Old Quarter, overnight Halong Bay cruises, Ninh Binh &amp; Tam Coc limestone valleys, Ho Chi Minh City, Cu Chi Tunnels, and Phu Quoc Island across 3N/4D, 4N/5D, and 5N/6D itineraries.
+                  </p>
+                </div>
+                <div className="grid gap-6 p-6 md:grid-cols-2 lg:grid-cols-3 sm:p-7">
+                  {vietnamPackages.map(renderPackageCard)}
                 </div>
               </div>
             )}
