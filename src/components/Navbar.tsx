@@ -39,29 +39,16 @@ export const Navbar: React.FC = () => {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [mobileOpen]);
 
-  const hasHeroBanner =
-    location.pathname === '/' ||
-    location.pathname === '/about' ||
-    /^\/destinations\/[^/]+$/.test(location.pathname) ||
-    /^\/packages\/[^/]+$/.test(location.pathname);
-  const isTransparent = hasHeroBanner && !scrolled && !mobileOpen;
-
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-out ${
-        isTransparent
-          ? 'transparent-header'
-          : scrolled
-            ? 'white-header-scrolled'
-            : 'white-header'
+      className={`fixed top-0 left-0 right-0 z-50 bg-white transition-all duration-300 ease-out ${
+        scrolled ? 'white-header-scrolled' : 'white-header'
       }`}
     >
-      {/* Subtle brand accent hairline at top (hidden while floating transparently over hero) */}
+      {/* Subtle brand accent hairline at top */}
       <div
         aria-hidden="true"
-        className={`h-[3px] w-full bg-gradient-to-r from-[#35245F] via-[#087EAA] to-[#087EAA] transition-opacity duration-300 ${
-          isTransparent ? 'opacity-0' : 'opacity-100'
-        }`}
+        className="h-[3px] w-full bg-gradient-to-r from-[#35245F] via-[#087EAA] to-[#087EAA]"
       />
 
       <div className="mx-auto max-w-[1380px] px-3 sm:px-5 lg:px-4 xl:px-5 min-[1360px]:px-6">
@@ -72,23 +59,29 @@ export const Navbar: React.FC = () => {
               : 'h-[74px] sm:h-[82px] lg:h-[86px]'
           }`}
         >
-          {/* Official VK Travels Logo — Enlarged Dimensions, Exact Aspect Ratio & Original Colours */}
+          {/* Official VK Travels Logo — Enlarged Globe Symbol (~28%) + Original Text & Tagline */}
           <Link
             to="/"
             aria-label="VK Travels — Home"
-            className={`flex items-center shrink-0 transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#087EAA] ${
-              isTransparent
-                ? 'rounded-lg bg-white/94 px-1.5 py-1 xl:px-2 shadow-[0_6px_22px_rgba(24,16,44,0.28)]'
-                : ''
-            }`}
+            className="flex items-center gap-1.5 sm:gap-2 shrink-0 border-0 bg-transparent p-0 shadow-none transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#087EAA]"
           >
             <img
-              src="/assets/aistudio/image_008ed9e2.png"
-              alt="VK Travels — For your joy"
-              className={`w-auto object-contain object-left transition-all duration-300 ${
+              src="/assets/aistudio/vk-logo-globe.png"
+              alt=""
+              aria-hidden="true"
+              className={`block w-auto shrink-0 border-0 bg-transparent shadow-none outline-none object-contain transition-all duration-300 ${
                 scrolled
-                  ? 'h-9 sm:h-11 lg:h-[40px] xl:h-[45px] min-[1360px]:h-[50px] max-w-[168px] min-[390px]:max-w-[186px] sm:max-w-[238px] lg:max-w-[222px] xl:max-w-[250px] min-[1360px]:max-w-[278px]'
-                  : 'h-10 sm:h-12 lg:h-[44px] xl:h-[50px] min-[1360px]:h-[56px] max-w-[176px] min-[390px]:max-w-[196px] sm:max-w-[258px] lg:max-w-[244px] xl:max-w-[278px] min-[1360px]:max-w-[310px]'
+                  ? 'h-[31px] min-[390px]:h-[34px] sm:h-[45px] lg:h-[41px] xl:h-[46px] min-[1360px]:h-[52px]'
+                  : 'h-[33px] min-[390px]:h-[37px] sm:h-[49px] lg:h-[45px] xl:h-[52px] min-[1360px]:h-[58px]'
+              }`}
+            />
+            <img
+              src="/assets/aistudio/vk-logo-wordmark.png"
+              alt="VK Travels — For your joy"
+              className={`block w-auto shrink-0 border-0 bg-transparent shadow-none outline-none object-contain object-left transition-all duration-300 ${
+                scrolled
+                  ? 'h-[26px] min-[390px]:h-[29px] sm:h-[38px] lg:h-[34px] xl:h-[39px] min-[1360px]:h-[43px]'
+                  : 'h-[27px] min-[390px]:h-[31px] sm:h-[41px] lg:h-[38px] xl:h-[43px] min-[1360px]:h-[48px]'
               }`}
             />
           </Link>
@@ -105,13 +98,9 @@ export const Navbar: React.FC = () => {
                 end={item.to === '/'}
                 className={({ isActive }) =>
                   `group/link relative px-1.5 xl:px-2 min-[1360px]:px-2.5 py-2 text-[13px] xl:text-[13.5px] tracking-[0.01em] whitespace-nowrap shrink-0 transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#087EAA] ${
-                    isTransparent
-                      ? isActive
-                        ? 'text-white font-bold hero-text-shadow'
-                        : 'text-white/92 font-medium hero-text-shadow hover:text-[#E8D9A8]'
-                      : isActive
-                        ? 'text-[#35245F] font-bold'
-                        : 'text-[#25243A]/85 font-medium hover:text-[#087EAA]'
+                    isActive
+                      ? 'text-[#35245F] font-bold'
+                      : 'text-[#25243A] font-medium hover:text-[#087EAA]'
                   }`
                 }
               >
@@ -120,11 +109,7 @@ export const Navbar: React.FC = () => {
                     <span>{item.label}</span>
                     <span
                       aria-hidden="true"
-                      className={`pointer-events-none absolute left-1.5 right-1.5 xl:left-2 xl:right-2 min-[1360px]:left-2.5 min-[1360px]:right-2.5 bottom-0.5 h-[2.5px] rounded-full origin-center transition-transform duration-250 ease-out ${
-                        isTransparent
-                          ? 'bg-[#E8D9A8]'
-                          : 'bg-gradient-to-r from-[#35245F] via-[#087EAA] to-[#087EAA]'
-                      } ${
+                      className={`pointer-events-none absolute left-1.5 right-1.5 xl:left-2 xl:right-2 min-[1360px]:left-2.5 min-[1360px]:right-2.5 bottom-0.5 h-[2.5px] rounded-full bg-gradient-to-r from-[#35245F] via-[#087EAA] to-[#087EAA] origin-center transition-transform duration-250 ease-out ${
                         isActive
                           ? 'scale-x-100 opacity-100'
                           : 'scale-x-0 opacity-0 group-hover/link:scale-x-100 group-hover/link:opacity-80'
@@ -142,16 +127,10 @@ export const Navbar: React.FC = () => {
               href={VK_CALL_URL}
               aria-label={`Call VK Travels at ${VK_PHONE_DISPLAY}`}
               title={`Call ${VK_PHONE_DISPLAY}`}
-              className={`group inline-flex items-center gap-2 rounded-full border px-2.5 xl:px-3 py-2 text-[13px] font-semibold whitespace-nowrap shrink-0 transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#087EAA] ${
-                isTransparent
-                  ? 'border-white/40 bg-[#241843]/38 text-white backdrop-blur-md hover:border-[#E8D9A8] hover:bg-[#241843]/60'
-                  : 'border-[#35245F]/15 bg-[#F5F8FC] text-[#35245F] hover:border-[#087EAA]/40 hover:bg-[#EBF1F8] hover:text-[#087EAA]'
-              }`}
+              className="group inline-flex items-center gap-2 rounded-full border border-[#35245F]/15 bg-[#F5F8FC] px-2.5 xl:px-3 py-2 text-[13px] font-semibold text-[#35245F] whitespace-nowrap shrink-0 transition-colors duration-200 hover:border-[#087EAA]/40 hover:bg-[#EBF1F8] hover:text-[#087EAA] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#087EAA]"
             >
               <Phone
-                className={`h-3.5 w-3.5 transition-transform duration-200 group-hover:-rotate-12 ${
-                  isTransparent ? 'text-[#E8D9A8]' : 'text-[#087EAA]'
-                }`}
+                className="h-3.5 w-3.5 text-[#087EAA] transition-transform duration-200 group-hover:-rotate-12"
                 aria-hidden="true"
               />
               <span className="hidden xl:inline tabular-nums tracking-[0.01em]">
@@ -182,16 +161,9 @@ export const Navbar: React.FC = () => {
             <a
               href={VK_CALL_URL}
               aria-label={`Call VK Travels at ${VK_PHONE_DISPLAY}`}
-              className={`inline-flex h-9 w-9 items-center justify-center rounded-full border transition-colors ${
-                isTransparent
-                  ? 'border-white/40 bg-[#241843]/38 text-white backdrop-blur-md hover:border-[#E8D9A8]'
-                  : 'border-[#35245F]/18 bg-[#F5F8FC] text-[#35245F] hover:bg-[#EBF1F8]'
-              }`}
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#35245F]/18 bg-[#F5F8FC] text-[#35245F] transition-colors hover:bg-[#EBF1F8]"
             >
-              <Phone
-                className={`h-4 w-4 ${isTransparent ? 'text-[#E8D9A8]' : 'text-[#087EAA]'}`}
-                aria-hidden="true"
-              />
+              <Phone className="h-4 w-4 text-[#087EAA]" aria-hidden="true" />
             </a>
             <a
               href={getGeneralWhatsAppUrl()}
@@ -208,11 +180,7 @@ export const Navbar: React.FC = () => {
               onClick={() => setMobileOpen((prev) => !prev)}
               aria-expanded={mobileOpen}
               aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-              className={`inline-flex h-9 w-9 items-center justify-center rounded-full border transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#087EAA] ${
-                isTransparent
-                  ? 'border-white/40 bg-[#241843]/38 text-white backdrop-blur-md hover:border-[#E8D9A8]'
-                  : 'border-[#35245F]/20 bg-white text-[#35245F] hover:border-[#087EAA] hover:bg-[#EBF1F8]'
-              }`}
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#35245F]/20 bg-white text-[#35245F] transition-colors hover:border-[#087EAA] hover:bg-[#EBF1F8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#087EAA]"
             >
               <span className="relative h-3.5 w-4" aria-hidden="true">
                 <span

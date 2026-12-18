@@ -33,6 +33,210 @@ import andaman5n6dHowrahImg from '../assets/images/andaman_5n6d_howrah_bridge_17
 import andaman5n6dCorbynsImg from '../assets/images/andaman_5n6d_corbyns_cove_1797265424776.jpg';
 import andaman5n6dBharatpurImg from '../assets/images/andaman_5n6d_bharatpur_beach_1797265426215.jpg';
 import andaman5n6dSitapurImg from '../assets/images/andaman_5n6d_sitapur_laxmanpur_1797265426844.jpg';
+import maldives3n4dLagoonResortImg from '../assets/images/maldives_pdf_3n4d_day1_beach.jpg';
+import maldives3n4dVillasImg from '../assets/images/maldives_pdf_3n4d_day2_atoll.jpg';
+import maldives3n4dPalmBeachImg from '../assets/images/maldives_pdf_3n4d_day3_villas.jpg';
+import maldives3n4dTerraceImg from '../assets/images/maldives_pdf_3n4d_day4_terrace.jpg';
+import maldives4n5dWaterVillaImg from '../assets/images/maldives_pdf_4n5d_day1_coconuts.jpg';
+import maldives4n5dFamilyBeachImg from '../assets/images/maldives_pdf_4n5d_day2_watervilla.jpg';
+import maldives4n5dSnorkelImg from '../assets/images/maldives_pdf_4n5d_day3_familybeach.jpg';
+import maldives4n5dDepartureImg from '../assets/images/maldives_pdf_4n5d_day5_departure.jpg';
+import maldives5n6dBiolumBeachImg from '../assets/images/maldives_pdf_5n6d_day1_reef.jpg';
+import maldives5n6dReefFishImg from '../assets/images/maldives_pdf_5n6d_day4_twilightpool.jpg';
+import maldives5n6dSunriseVillasImg from '../assets/images/maldives_pdf_5n6d_day5_sunrise.jpg';
+import maldives5n6dAerialAtollImg from '../assets/images/maldives_pdf_5n6d_day6_aerialatoll.jpg';
+import maldivesLagoonVillasImg from '../assets/images/maldives_lagoon_villas_1797522082344.jpg';
+import maldivesSunsetDhoniImg from '../assets/images/maldives_sunset_dhoni_1797522082276.jpg';
+import maleMosqueWaterfrontImg from '../assets/images/male_mosque_waterfront_1797522082170.jpg';
+import malaysia3n4dTempleImg from '../assets/images/malaysia_pdf_3n4d_img1.jpg';
+import malaysia3n4dKlTowersImg from '../assets/images/malaysia_pdf_3n4d_img2.jpg';
+import malaysia3n4dBatuCavesImg from '../assets/images/malaysia_pdf_3n4d_img3.jpg';
+import malaysia4n5dBeachUmbrellaImg from '../assets/images/malaysia_pdf_4n5d_img2.jpg';
+import malaysia4n5dKlMosqueImg from '../assets/images/malaysia_pdf_4n5d_img3.jpg';
+import malaysia4n5dLangkawiJettyImg from '../assets/images/malaysia_pdf_4n5d_img5.jpg';
+import malaysia5n6dKlTowersImg from '../assets/images/malaysia_pdf_5n6d_img1.jpg';
+import malaysia5n6dBatuCavesImg from '../assets/images/malaysia_pdf_5n6d_img2.jpg';
+import malaysia5n6dLangkawiPierImg from '../assets/images/malaysia_pdf_5n6d_img3.jpg';
+import malaysia5n6dKlFountainImg from '../assets/images/malaysia_pdf_5n6d_img4.jpg';
+import malaysia5n6dSkyBridgeImg from '../assets/images/malaysia_pdf_5n6d_img5.jpg';
+import gentingSkywayGondolaImg from '../assets/images/genting_skyway_gondola_1797522083107.jpg';
+import putrajayaPinkMosqueImg from '../assets/images/putrajaya_pink_mosque_1797522082897.jpg';
+import langkawiEagleSquareImg from '../assets/images/langkawi_eagle_square_1797522083022.jpg';
+import bali3n4dRiceTerracesImg from '../assets/images/bali_pdf_3n4d_rice_terraces.jpg';
+import bali3n4dDancersImg from '../assets/images/bali_pdf_3n4d_dancers.jpg';
+import bali4n5dKelingkingCoastImg from '../assets/images/bali_pdf_4n5d_kelingking_coast.jpg';
+import bali4n5dHandaraGateImg from '../assets/images/bali_pdf_4n5d_handara_gate.jpg';
+import bali5n6dUlunDanuDuskImg from '../assets/images/bali_pdf_5n6d_ulun_danu_dusk.jpg';
+import bali5n6dTirtaEmpulImg from '../assets/images/bali_pdf_5n6d_tirta_empul.jpg';
+import bali5n6dBedugulTempleImg from '../assets/images/bali_pdf_5n6d_bedugul_temple.jpg';
+import bali5n6dEastTempleImg from '../assets/images/bali_pdf_5n6d_east_temple.jpg';
+import bali5n6dKelingkingBeachImg from '../assets/images/bali_pdf_5n6d_kelingking_beach.jpg';
+import bali5n6dBrokenBeachImg from '../assets/images/bali_pdf_5n6d_broken_beach.jpg';
+import baliUluwatuSunsetImg from '../assets/images/bali_uluwatu_temple_sunset_1797526000982.jpg';
+import baliTanahLotSunsetImg from '../assets/images/bali_tanah_lot_sunset_1797526002651.jpg';
+import baliKintamaniBaturImg from '../assets/images/bali_kintamani_batur_vista_1797526002666.jpg';
+import baliSafariMarineImg from '../assets/images/bali_safari_marine_park_1797526003462.jpg';
+import baliTanjungBenoaImg from '../assets/images/bali_tanjung_benoa_watersports_1797526002818.jpg';
+import baliSeminyakPoolVillaImg from '../assets/images/bali_seminyak_pool_cruise_villa_1797526003932.jpg';
+
+const BALI_PDF_BASE_INCLUSIONS = [
+  'Private AC Vehicle for pickup and drop at all destinations.',
+  'Havelock / Neil by Luxury/Private/Government Ferry /Similar.',
+  'Exclusive vehicle for complete tour as per the itinerary (Point to Point basis).',
+  'Entry permits, Entry tickets, Parking charges, Boat tickets/Ferry tickets wherever required.',
+  'Tour assistance at all arrival and departure points.',
+  'Accommodation on double sharing basis at respective hotels.',
+  'Daily complimentary breakfast at Hotel.',
+  'A complimentary pick up and drop for shopping.',
+  'Meet and greet service at Airport.',
+];
+
+const BALI_PDF_STANDARD_EXCLUSIONS = [
+  'Note: The above are excluded, as they are to be paid directly on spot when you enter Ross Island.',
+  'All kind of personal expenses such as tips, laundry, telephone bills, beverages, etc.',
+  'It also does not include any meals unless and otherwise specifically mentioned.',
+  'Domestic or International Airfare.',
+  'Guide, Glass bottom boat rides, Jolly ride.',
+  'Optional, suggested or unspecified activities.',
+  'Flower Bed Decoration.',
+  'Candle light Dinner.',
+  'Guide at Cellular Jail and Ross Island will cost extra.',
+  'Camera fee (still or movie).',
+  'Additional sightseeing charges or extra usage of vehicle.',
+  'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
+  'Everything not mentioned in the inclusions.',
+];
+
+const BALI_PDF_PAYMENT_POLICY_POINTS = [
+  'Advance Booking Fee — 30 days or more before date of departure: 60% of total cost.',
+  'Advance Booking Fee — 29 - 20 days before date of departure: 80% of total cost.',
+  'Advance Booking Fee — 15 days or less before date of departure: 100% of total cost.',
+  'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure (stated in supplied PDF — please confirm deadline with VK Travels).',
+];
+
+const BALI_PDF_CANCELLATION_POLICY_POINTS = [
+  '5% retention will be charged if booking is cancelled any time after confirming the package.',
+  '10% of retention will be applicable if any Reservation cancelled before 30 days.',
+  'Any Reservation cancelled between 15 days to 30 days of arrival: 50% retention will be charged.',
+  'Any Reservation cancelled between 10 days to 15 days of arrival: 75% retention will be charged.',
+  'Reservation cancelled within 10 days of arrival: 100% retention will be charged.',
+  'No refund for cancellation received on bookings from 15th Dec to 15th Jan.',
+  'VK Travels is not responsible for cancellation of the services by the clients due to climatic change or any reason (like Hotels, ferries, cruise, vehicles, shows etc.).',
+  'In addition to the above cancellation charges, you may be subjected to cancellation policy of the suppliers/vendors applicable to your particular arrangements.',
+  'All refunds will be processed within but not limited to 30 days of cancellation of service; refunds will be provided by whatever means feasible to VK Tours and Travels.',
+  'Customers are requested to provide correct information; in case of wrong information provided (even if by mistake) and if any issues/dispute arise, VK Tours and Travels will not entertain those and the client bears the problems/fine/extra expenses.',
+];
+
+const BALI_PDF_GENERAL_INFO = [
+  'The itinerary is tentative; the days and timings may be changed depending upon the ferry and boat availability.',
+  'If some of the museums stated in the first day of the itinerary remain unvisited due to lack of time, we will try to cover those on the last day; if any museum remains unvisited even after the last day due to lack of time or museum holiday, there will not be any reimbursement.',
+  'Breakfast is not included on day of arrival and the hotels will charge extra for the same.',
+  'Please intimate and check your breakfast and lunch time at the hotel; you may have to skip some complimentary breakfast or paid lunch at the hotel due to the sightseeing/tour timings.',
+  'The car provided is only for pick up and drop or as per itinerary; any extra usage will be chargeable extra.',
+  'Supplied document notes (verbatim template conditions from PDF): All museums are closed on Monday; North Bay and Ross Island are closed on Wednesday; Limestone cave / Baratang tour is closed on Monday; carry ID Proofs for Havelock, Neil Island, Ross Island, North Bay, Jollybuoy or Wandoor; early checkout at hotels in Andaman and Wandoor snorkeling at Jolly Buoy or Red Skin per Forest Department permit; all activities begin at specific allotted time; destination may have limited facilities.',
+];
+
+const BALI_PDF_COMMON_VERIFICATION_NOTES = [
+  'Template overlap in supplied PDFs: The Package Includes, Package Excludes, and General Information sections in all three uploaded Bali documents retain boilerplate from an Andaman itinerary template (Havelock / Neil ferry, Ross Island Rs. 30/- entry note, Cellular Jail / Ross Island guides, Baratang limestone cave, and Wandoor / Andaman hotel policies). Confirm Bali-specific transport, fast boats, and attraction inclusions directly with VK Travels prior to booking.',
+  'Payment & cancellation policy notice: Supplied policy specifies 100% payment at 15 days or less before departure while warning of cancellation if 100% payment is not received less than 20 days prior; cancellation tiers overlap on exact boundary days (30 days: 10% vs 50%; 15 days: 50% vs 75%; 10 days: 75% vs 100%) and cite both "VK Travels" and "VK Tours and Travels".',
+  'Pricing & hotel confirmation: Package prices, specific hotel names, and international flight schedules are not specified in the supplied Bali PDFs and are confirmed directly on enquiry.',
+];
+
+const MALAYSIA_PDF_INCLUSIONS = [
+  'Private AC Vehicle for pickup and drop at all destinations.',
+  'Havelock / Neil by Luxury/Private/Government Ferry /Similar.',
+  'Exclusive vehicle for complete tour as per the itinerary (Point to Point basis).',
+  'Entry permits, Entry tickets, Parking charges, Boat tickets/Ferry tickets wherever required.',
+  'Tour assistance at all arrival and departure points.',
+  'Accommodation on double sharing basis at respective hotels.',
+  'Daily complimentary breakfast at Hotel.',
+  'A complimentary pick up and drop for shopping.',
+  'Meet and greet service at Airport.',
+];
+
+const MALAYSIA_PDF_EXCLUSIONS = [
+  'Ross Island maintenance entry ticket of worth Rs. 30/- per person.',
+  'Note: The above are excluded, as they are to be paid directly on spot when you enter Ross Island.',
+  'All kind of personal expenses such as tips, laundry, telephone bills, beverages, etc.',
+  'It also does not include any meals unless and otherwise specifically mentioned.',
+  'Domestic or International Airfare.',
+  'Camera fee (still or movie).',
+  'Additional sightseeing charges or extra usage of vehicle.',
+  'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
+  'Everything not mentioned in the inclusions.',
+];
+
+const MALAYSIA_PDF_PAYMENT_POLICY_POINTS = [
+  'Advance Booking Fee — 30 days or more before date of departure: 60% of total cost.',
+  'Advance Booking Fee — 29 - 20 days before date of departure: 80% of total cost.',
+  'Advance Booking Fee — 15 days or less before date of departure: 100% of total cost.',
+  'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure (stated in supplied PDF — please confirm deadline with VK Travels).',
+];
+
+const MALAYSIA_PDF_CANCELLATION_POLICY_POINTS = [
+  '5% retention will be charged if booking is cancelled any time after confirming the package.',
+  '10% of retention will be applicable if any Reservation cancelled before 30 days.',
+  'Any Reservation cancelled between 15 days to 30 days of arrival: 50% retention will be charged.',
+  'Any Reservation cancelled between 10 days to 15 days of arrival: 75% retention will be charged.',
+  'Reservation cancelled within 10 days of arrival: 100% retention will be charged.',
+  'No refund for cancellation received on bookings from 15th Dec to 15th Jan.',
+  'VK Travels is not responsible for cancellation of the services by the clients due to climatic change or any reason (like Hotels, ferries, cruise, vehicles, shows etc.).',
+  'In addition to the above cancellation charges, you may be subjected to cancellation policy of the suppliers/vendors applicable to your particular arrangements.',
+  'All refunds will be processed within but not limited to 30 days of cancellation of service, provided by whatever means feasible to VK Tours and Travels.',
+  'Customers are requested to provide correct information; in case of wrong information provided (even if by mistake) and if any issues/dispute arise, VK Tours and Travels will not entertain those and the client bears the problems/fine/extra expenses.',
+];
+
+const MALAYSIA_PDF_GENERAL_INFO = [
+  'The itinerary is tentative; the days and timings may be changed depending upon the ferry and boat availability.',
+  'If some of the museums stated in the first day of the itinerary remains unvisited due to lack of time then we will try to cover those on the last day, but if due to lack of time or museum holiday some museum remains unvisited even after the last day of the tour period then there will not be any reimbursement.',
+  'Breakfast is not included on day of arrival and the hotels will charge extra for the same.',
+  'Please intimate and check your breakfast and lunch time at the hotel; you may have to skip some complimentary breakfast or paid lunch at the hotel due to the sightseeing/tour timings.',
+  'The car provided is only for pick up and drop or as per itinerary; any extra usage will be chargeable extra.',
+  'Supplied document notes (verbatim template conditions from PDF): All museums are closed on Monday; North Bay and Ross Island are closed on Wednesday; Limestone cave / Baratang tour is closed on Monday; carry ID Proofs for Havelock, Neil Island, Ross Island, North Bay, Jollybuoy or Wandoor; early checkout at hotels in Andaman and Wandoor snorkeling at Jolly Buoy or Red Skin per Forest Department permit; activities at Andaman begin at specific allotted time; destination may have limited facilities.',
+];
+
+const MALAYSIA_PDF_VERIFICATION_NOTES = [
+  'Template overlap in supplied PDFs: The Package Includes, Package Excludes, and General Information sections retain Andaman itinerary boilerplate (Havelock / Neil ferry, Ross Island Rs. 30/- entry ticket, Monday museum / Baratang / Wednesday North Bay & Ross Island closures, Wandoor / Jolly Buoy snorkeling, and Andaman hotel policies). Confirm Malaysia-specific transfers, tickets, and inclusions with VK Travels before booking.',
+  'Airfare & internal flights notice: While the 4N/5D and 5N/6D itineraries mention domestic air transfer between Langkawi and Kuala Lumpur (plus return flight transfers), Package Excludes states "Domestic or International Airfare". Confirm flight inclusions on your official quote.',
+  'Payment & cancellation overlap notice: Supplied policy requires 100% payment 15 days or less before departure while also warning of cancellation if 100% is not received less than 20 days prior; cancellation tiers overlap on boundary days (30, 15, and 10 days) and name both "VK Travels" and "VK Tours and Travels".',
+  'Pricing & hotel confirmation: Package prices, specific hotel names (aside from the Day 02 First World Hotel lobby pick-up landmark in the 3N/4D PDF), GST treatment, and flight timings are not listed in the PDFs and are confirmed on enquiry.',
+];
+
+const MALDIVES_PDF_PAYMENT_POLICY_POINTS = [
+  'Advance Booking Fee — 30 days or more before date of departure: 60% of total cost.',
+  'Advance Booking Fee — 29 - 20 days before date of departure: 80% of total cost.',
+  'Advance Booking Fee — 15 days or less before date of departure: 100% of total cost.',
+  'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure (stated in supplied PDF — please confirm deadline with VK Travels).',
+];
+
+const MALDIVES_PDF_CANCELLATION_POLICY_POINTS = [
+  '5% retention will be charged if booking is cancelled any time after confirming the package.',
+  '10% of retention will be applicable if any Reservation cancelled before 30 days.',
+  'Any Reservation cancelled between 15 days to 30 days of arrival: 50% retention will be charged.',
+  'Any Reservation cancelled between 10 days to 15 days of arrival: 75% retention will be charged.',
+  'Reservation cancelled within 10 days of arrival: 100% retention will be charged.',
+  'No refund for cancellation received on bookings from 15th Dec to 15th Jan.',
+  'VK Travels is not responsible for cancellation of the services by the clients due to climatic change or any reason (like Hotels, ferries, cruise, vehicles, shows etc.).',
+  'In addition to the above cancellation charges, you may be subjected to cancellation policy of the suppliers/vendors applicable to your particular arrangements.',
+  'All refunds will be processed within but not limited to 30 days of cancellation of service, provided by whatever means feasible to VK Tours and Travels.',
+  'Customers are requested to provide correct information; in case of wrong information provided (even if by mistake) and if any issues/dispute arise, the client bears the problems/fine/extra expenses.',
+];
+
+const MALDIVES_PDF_GENERAL_INFO = [
+  'The itinerary is tentative; the days and timings may be changed depending upon the ferry and boat availability.',
+  'If some of the museums stated in the first day remain unvisited due to lack of time, we will try to cover those on the last day; if any museum remains unvisited even after the last day due to lack of time or museum holiday, there will not be any reimbursement.',
+  'Breakfast is not included on day of arrival and the hotels will charge extra for the same.',
+  'Please intimate and check your breakfast and lunch time at the hotel; you may have to skip some complimentary breakfast or paid lunch at the hotel due to the sightseeing/tour timings.',
+  'The car provided is only for pick up and drop or as per itinerary; any extra usage will be chargeable extra.',
+  'Supplied document notes (verbatim template conditions from PDF): All museums are closed on Monday; North Bay and Ross Island are closed on Wednesday; Limestone cave / Baratang tour is closed on Monday; carry ID Proofs for Havelock, Neil Island, Ross Island, North Bay, Jollybuoy or Wandoor; early checkout at hotels in Andaman and Wandoor snorkelling at Jolly Buoy or Red Skin per Forest Department permit; activities begin at allotted times; destination may have limited facilities.',
+];
+
+const MALDIVES_PDF_VERIFICATION_NOTES = [
+  'Template overlap in supplied PDFs: The Package Includes, Package Excludes, and General Information sections in the supplied Maldives documents retain references from an Andaman itinerary template (such as Havelock / Neil ferry, Ross Island Rs. 30/- entry ticket, Cellular Jail / Ross Island guides, Baratang limestone cave, and Wandoor / Andaman hotel policies). Please confirm Maldives-specific resort transfers and exclusions directly with VK Travels prior to booking.',
+  'Payment policy timing notice: The supplied PDF lists 100% payment at 15 days or less before departure while also stating the booking is liable to be cancelled if 100% payment is not received less than 20 days before departure.',
+  'Cancellation boundary overlap notice: The supplied tiers overlap on exact boundary days (30 days: 10% vs 50%; 15 days: 50% vs 75%; 10 days: 75% vs 100%) and mention both "VK Travels" and "VK Tours and Travels". Confirm exact cut-off dates on quotation.',
+  'Pricing & hotel confirmation: Package prices, specific resort/hotel names, and flight schedules are not listed in the supplied PDF documents and are shared directly on enquiry.',
+];
 
 const STANDARD_PAYMENT_POLICY_POINTS = [
   '30 days or more before departure: 25% of total cost.',
@@ -2455,12 +2659,35 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Experience Bali’s cultural heartland and dramatic ocean coasts in five well-balanced days featuring private chauffeur touring and island excursions.',
     priceNote: 'Price on enquiry — resort & private pool villa upgrades available',
     heroImage: '/src/assets/images/dest_bali_coast_1797001241830.jpg',
+    cardImage: baliTanjungBenoaImg,
     scenicTheme: 'island-cliff',
     paletteSeed: 7,
     highlights: [
       'Uluwatu Cliff Temple & Kecak sunset',
       'Kintamani Volcano & Tegalalang Rice Terraces',
       'Nusa Penida West Island speedboat excursion',
+    ],
+    gallery: [
+      {
+        imageSrc: baliTanjungBenoaImg,
+        title: 'Tanjung Benoa Water Sports',
+        caption: 'Day 2 · Morning marine activities across calm coral waters at Tanjung Benoa.',
+      },
+      {
+        imageSrc: baliUluwatuSunsetImg,
+        title: 'Uluwatu Cliff Temple Sunset',
+        caption: 'Day 2 · Evening visit to cliffside Pura Luhur Uluwatu overlooking the Indian Ocean.',
+      },
+      {
+        imageSrc: baliKintamaniBaturImg,
+        title: 'Kintamani Mount Batur & Lake Vista',
+        caption: 'Day 3 · Panoramic volcanic highland viewpoint over Mount Batur and Lake Batur.',
+      },
+      {
+        imageSrc: bali5n6dKelingkingBeachImg,
+        title: 'Nusa Penida Kelingking Cliff',
+        caption: 'Day 4 · Full-day speedboat excursion to Nusa Penida’s coastal cliffs and coves.',
+      },
     ],
     mealsAndStayNote: 'Kuta, Seminyak, or Ubud resort choices confirmed on enquiry.',
     inclusions: ['4 nights Bali stay (confirmed on booking)', 'Private AC car sightseeing & Nusa Penida fast-boat transfers'],
@@ -2470,11 +2697,11 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
     cancellationPolicy: 'Shared prior to confirmation.',
     days: [
-      { day: 1, title: 'Denpasar Arrival & Coast Check-in', placesCovered: 'Ngurah Rai · Seminyak / Kuta', activities: ['Private airport transfer and seaside sunset'], travelInfo: 'Private cab', meals: 'As confirmed', overnight: 'Kuta / Seminyak', theme: 'coastal-palm' },
-      { day: 2, title: 'Tanjung Benoa & Uluwatu Temple', placesCovered: 'Tanjung Benoa · Uluwatu Cliff', activities: ['Morning water sports & evening Uluwatu cliff sunset'], travelInfo: 'Private tour', meals: 'Breakfast', overnight: 'Kuta / Seminyak', theme: 'island-cliff' },
-      { day: 3, title: 'Ubud & Kintamani Volcano Tour', placesCovered: 'Tegalalang · Kintamani · Coffee Plantation', activities: ['Rice terraces, artisan villages & Mount Batur caldera view'], travelInfo: 'Private tour', meals: 'Breakfast', overnight: 'Kuta / Ubud', theme: 'tea-gardens' },
-      { day: 4, title: 'Nusa Penida Day Cruise', placesCovered: 'Kelingking Cliff · Broken Beach · Angel’s Billabong', activities: ['Fast boat island tour across dramatic limestone coves'], travelInfo: 'Fast boat + island car', meals: 'Breakfast + island lunch per selection', overnight: 'Bali', theme: 'tropical-lagoon' },
-      { day: 5, title: 'Departure', placesCovered: 'Denpasar Airport', activities: ['Transfer to airport for return flight'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'island-cliff' },
+      { day: 1, title: 'Denpasar Arrival & Coast Check-in', placesCovered: 'Ngurah Rai · Seminyak / Kuta', activities: ['Private airport transfer and seaside sunset'], travelInfo: 'Private cab', meals: 'As confirmed', overnight: 'Kuta / Seminyak', theme: 'coastal-palm', image: baliSeminyakPoolVillaImg },
+      { day: 2, title: 'Tanjung Benoa & Uluwatu Temple', placesCovered: 'Tanjung Benoa · Uluwatu Cliff', activities: ['Morning water sports & evening Uluwatu cliff sunset'], travelInfo: 'Private tour', meals: 'Breakfast', overnight: 'Kuta / Seminyak', theme: 'island-cliff', image: baliUluwatuSunsetImg },
+      { day: 3, title: 'Ubud & Kintamani Volcano Tour', placesCovered: 'Tegalalang · Kintamani · Coffee Plantation', activities: ['Rice terraces, artisan villages & Mount Batur caldera view'], travelInfo: 'Private tour', meals: 'Breakfast', overnight: 'Kuta / Ubud', theme: 'tea-gardens', image: baliKintamaniBaturImg },
+      { day: 4, title: 'Nusa Penida Day Cruise', placesCovered: 'Kelingking Cliff · Broken Beach · Angel’s Billabong', activities: ['Fast boat island tour across dramatic limestone coves'], travelInfo: 'Fast boat + island car', meals: 'Breakfast + island lunch per selection', overnight: 'Bali', theme: 'tropical-lagoon', image: bali5n6dKelingkingBeachImg },
+      { day: 5, title: 'Departure', placesCovered: 'Denpasar Airport', activities: ['Transfer to airport for return flight'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'island-cliff', image: bali4n5dHandaraGateImg },
     ],
   },
   {
@@ -2493,6 +2720,8 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     overview:
       'Ideal for honeymooners wanting unhurried mornings in Ubud alongside Nusa Penida, Tanah Lot, and North Bali’s Ulun Danu lake temple.',
     priceNote: 'Price on enquiry — pool villa & beach resort pairings available',
+    heroImage: baliSeminyakPoolVillaImg,
+    cardImage: baliSeminyakPoolVillaImg,
     scenicTheme: 'tea-gardens',
     paletteSeed: 18,
     highlights: [
@@ -2508,13 +2737,503 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
     cancellationPolicy: 'Shared prior to confirmation.',
     days: [
-      { day: 1, title: 'Arrival & Coastal Check-in', placesCovered: 'Seminyak / Nusa Dua', activities: ['Airport pickup & evening relax'], travelInfo: 'Private transfer', meals: 'As confirmed', overnight: 'Coastal Bali', theme: 'coastal-palm' },
-      { day: 2, title: 'Tanjung Benoa & Uluwatu', placesCovered: 'Benoa · Uluwatu', activities: ['Waterfront activities & cliff temple sunset'], travelInfo: 'Private tour', meals: 'Breakfast', overnight: 'Coastal Bali', theme: 'island-cliff' },
-      { day: 3, title: 'Nusa Penida Island Day Tour', placesCovered: 'Nusa Penida', activities: ['Kelingking & Crystal Bay boat excursion'], travelInfo: 'Fast boat + car', meals: 'Breakfast + island lunch', overnight: 'Coastal Bali', theme: 'tropical-lagoon' },
-      { day: 4, title: 'Tanah Lot to Ubud Transfer', placesCovered: 'Tanah Lot · Ubud', activities: ['Coastal shrine visit before transferring inland to Ubud'], travelInfo: 'Private transfer', meals: 'Breakfast', overnight: 'Ubud', theme: 'tea-gardens' },
-      { day: 5, title: 'Kintamani & Tegalalang', placesCovered: 'Tegalalang · Mount Batur · Tirta Empul', activities: ['Volcano panorama & emerald rice paddies'], travelInfo: 'Private tour', meals: 'Breakfast', overnight: 'Ubud', theme: 'eastern-ghats' },
-      { day: 6, title: 'Bedugul Lake Temple & Waterfall', placesCovered: 'Ulun Danu Beratan · Handara', activities: ['Cool northern crater lake temple tour'], travelInfo: 'Private tour', meals: 'Breakfast', overnight: 'Ubud', theme: 'waterfall-mist' },
-      { day: 7, title: 'Denpasar Airport Departure', placesCovered: 'Ubud · Denpasar Airport', activities: ['Checkout and return flight drop'], travelInfo: 'Private transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'island-cliff' },
+      { day: 1, title: 'Arrival & Coastal Check-in', placesCovered: 'Seminyak / Nusa Dua', activities: ['Airport pickup & evening relax'], travelInfo: 'Private transfer', meals: 'As confirmed', overnight: 'Coastal Bali', theme: 'coastal-palm', image: baliSeminyakPoolVillaImg },
+      { day: 2, title: 'Tanjung Benoa & Uluwatu', placesCovered: 'Benoa · Uluwatu', activities: ['Waterfront activities & cliff temple sunset'], travelInfo: 'Private tour', meals: 'Breakfast', overnight: 'Coastal Bali', theme: 'island-cliff', image: baliTanjungBenoaImg },
+      { day: 3, title: 'Nusa Penida Island Day Tour', placesCovered: 'Nusa Penida', activities: ['Kelingking & Crystal Bay boat excursion'], travelInfo: 'Fast boat + car', meals: 'Breakfast + island lunch', overnight: 'Coastal Bali', theme: 'tropical-lagoon', image: bali5n6dKelingkingBeachImg },
+      { day: 4, title: 'Tanah Lot to Ubud Transfer', placesCovered: 'Tanah Lot · Ubud', activities: ['Coastal shrine visit before transferring inland to Ubud'], travelInfo: 'Private transfer', meals: 'Breakfast', overnight: 'Ubud', theme: 'tea-gardens', image: baliTanahLotSunsetImg },
+      { day: 5, title: 'Kintamani & Tegalalang', placesCovered: 'Tegalalang · Mount Batur · Tirta Empul', activities: ['Volcano panorama & emerald rice paddies'], travelInfo: 'Private tour', meals: 'Breakfast', overnight: 'Ubud', theme: 'eastern-ghats', image: bali5n6dTirtaEmpulImg },
+      { day: 6, title: 'Bedugul Lake Temple & Waterfall', placesCovered: 'Ulun Danu Beratan · Handara', activities: ['Cool northern crater lake temple tour'], travelInfo: 'Private tour', meals: 'Breakfast', overnight: 'Ubud', theme: 'waterfall-mist', image: bali5n6dBedugulTempleImg },
+      { day: 7, title: 'Denpasar Airport Departure', placesCovered: 'Ubud · Denpasar Airport', activities: ['Checkout and return flight drop'], travelInfo: 'Private transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'island-cliff', image: bali4n5dHandaraGateImg },
+    ],
+  },
+  {
+    slug: 'bali-family-holiday-3n-4d',
+    title: '3 Nights 4 Days Bali Family Holiday',
+    destinationName: 'Bali',
+    destinationSlug: 'bali',
+    scope: 'international',
+    collectionGroup: 'bali-escapes',
+    showHighlightsOnCard: true,
+    regionLabel: 'Indonesia · Bali · Ubud, Kintamani & Uluwatu',
+    durationLabel: '3 Nights / 4 Days',
+    nights: 3,
+    daysCount: 4,
+    categories: ['Family Holidays', 'Cultural Experiences', 'Beach Holidays'],
+    shortDescription:
+      'Celuk gold and silver crafts, Mas wood carving, Ubud Art Market, Kintamani Mount Batur, Tegenungan Waterfall, Tanjung Benoa water sports, Uluwatu Kecak fire dance, and Bali Safari & Marine Park.',
+    overview:
+      'A 3 Nights / 4 Days Bali family holiday pairing Ubud artisan villages (Celuk, Mas, Ubud Art Market), Mt. Batur at Kintamani, and Tegenungan Waterfall with Tanjung Benoa peninsula water sports, Pura Luhur Uluwatu temple with Kecak fire dance, and a full day at Bali Safari & Marine Park.',
+    priceNote:
+      'Price on enquiry — package tariff and specific hotel names are not stated in the supplied PDF and are confirmed directly by VK Travels.',
+    heroImage: bali3n4dRiceTerracesImg,
+    cardImage: baliUluwatuSunsetImg,
+    scenicTheme: 'island-cliff',
+    paletteSeed: 21,
+    accommodationSummary: 'Double-sharing hotel accommodation with daily complimentary breakfast',
+    accommodationDetails: [
+      'Accommodation on double sharing basis at respective hotels (hotel names unspecified in supplied PDF).',
+      'Daily complimentary breakfast at Hotel (except on day of arrival, per supplied policy).',
+      'Day 2 itinerary mentions a candle light dinner on the beach (verify against Exclusions table on official quote).',
+    ],
+    highlights: [
+      'Celuk gold & silver village, Mas woodcraft village, Ubud Art Market, Mt. Batur (Kintamani) & Tegenungan Waterfall',
+      'Tanjung Benoa North Nusa Dua peninsula water sports (banana boat, parasailing, jet skiing) & beach candlelight dinner',
+      'Pura Luhur Uluwatu Temple & famous Balinese Kecak fire dance',
+      'Bali Safari Park & Marine Park: Sumatran tigers, baby orangutans, lions, leopards, dolphins, crocodiles & evening animal shows',
+    ],
+    gallery: [
+      {
+        imageSrc: baliKintamaniBaturImg,
+        title: 'Kintamani Mount Batur & Lake Panorama',
+        caption: 'Day 1 · Arrival and sightseeing across Celuk, Mas, Ubud Art Market, Kintamani & Tegenungan Waterfall.',
+      },
+      {
+        imageSrc: baliUluwatuSunsetImg,
+        title: 'Uluwatu Cliff Temple & Ocean Sunset',
+        caption: 'Day 2 · Tanjung Benoa water sports and Pura Luhur Uluwatu Kecak sunset.',
+      },
+      {
+        imageSrc: baliSafariMarineImg,
+        title: 'Bali Safari & Marine Park Wildlife',
+        caption: 'Day 3 · Natural wildlife habitats, marine attractions & animal shows.',
+      },
+      {
+        imageSrc: bali3n4dDancersImg,
+        title: 'Traditional Balinese Cultural Dancers',
+        caption: 'Day 4 · Cherished Bali island cultural memories prior to return airport transfer.',
+      },
+    ],
+    mealsAndStayNote:
+      'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast at Hotel (arrival day breakfast charged extra per supplied policy). GST included is listed in the 3N/4D PDF inclusions table.',
+    inclusions: [...BALI_PDF_BASE_INCLUSIONS, 'GST included.'],
+    exclusions: BALI_PDF_STANDARD_EXCLUSIONS,
+    paymentPolicy:
+      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
+    paymentPolicyPoints: BALI_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
+    cancellationPolicyPoints: BALI_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: [
+      ...BALI_PDF_COMMON_VERIFICATION_NOTES,
+      'Day 2 vs Exclusions discrepancy: Day 2 itinerary states "Go for a candle light dinner on the beach" and optional Tanjung Benoa water sports (banana boat ride, parasailing, jet skiing), whereas Package Excludes lists "Candle light Dinner." and "Optional, suggested or unspecified activities." Confirm exact inclusions before booking.',
+      'Embedded PDF image notes: Day 3 ("Bali: Safari and Marine Park") in the supplied PDF reuses the exact same coastal sunset photograph shown on Day 2 instead of a wildlife park photo, Day 1 shows terraced Ubud greenery alongside Celuk/Kintamani/Tegenungan, and Day 4 closing text contains the typo "Bail family package" / "Bail international airport".',
+    ],
+    importantInfo: BALI_PDF_GENERAL_INFO,
+    seoTitle: '3 Nights 4 Days Bali Family Holiday | VK Travels',
+    seoDescription:
+      '3 Nights 4 Days Bali Family Holiday covering Celuk, Mas, Ubud Art Market, Kintamani Mt. Batur, Tegenungan Waterfall, Tanjung Benoa, Uluwatu Kecak dance, and Bali Safari & Marine Park.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the 3 Nights 4 Days Bali Family Holiday package. Please share hotel options, inclusions confirmation, and quotation details.',
+    days: [
+      {
+        day: 1,
+        title: 'Bali: Arrival and Sightseeing',
+        placesCovered: 'Bali Airport · Celuk Village · Mas Village · Ubud Art Market · Kintamani (Mt. Batur) · Tegenungan Waterfall',
+        activities: [
+          'Arrive at Bali airport, meet our exclusive personnel, and transfer to the hotel to refresh.',
+          'Visit Celuk village in Gianyar Regency, renowned for its gold and silver handicrafts and international jewellery craftsmanship.',
+          'Continue to Mas village, famous for traditional Balinese wooden crafts, then explore Ubud Art Market souvenir exhibits.',
+          'Drive onward to Kintamani to admire majestic Mt. Batur, followed by Tegenungan Waterfall near Ubud village before returning to the hotel.',
+        ],
+        travelInfo: 'Exclusive airport assistance & private AC point-to-point vehicle',
+        meals: 'Dinner / arrival meals not included unless specified (breakfast excluded on arrival day)',
+        overnight: 'Bali Hotel',
+        theme: 'tea-gardens',
+        image: baliKintamaniBaturImg,
+      },
+      {
+        day: 2,
+        title: 'Bali: Island Exploration',
+        placesCovered: 'Tanjung Benoa (North Nusa Dua) · Pura Luhur Uluwatu Temple · Kecak Fire Dance',
+        activities: [
+          'After a scrumptious breakfast, visit Tanjung Benoa on the peninsula of North Nusa Dua, famous for calm coral-lined shores and Bali water sports such as banana boat ride, parasailing, and jet skiing.',
+          'Proceed to Pura Luhur Uluwatu temple overlooking the sea, showcasing native Balinese heritage and the famous Kecak fire dance.',
+          'Go for a candle light dinner on the beach and return to the hotel for a restful sleep.',
+        ],
+        travelInfo: 'Private sightseeing vehicle',
+        meals: 'Breakfast at hotel; candle light dinner on the beach noted in itinerary (verify against exclusions)',
+        overnight: 'Bali Hotel',
+        theme: 'island-cliff',
+        image: baliUluwatuSunsetImg,
+      },
+      {
+        day: 3,
+        title: 'Bali: Safari and Marine Park',
+        placesCovered: 'Bali Safari Park · Marine Park',
+        activities: [
+          'After breakfast, set out for an adventurous ride through Bali Safari Park and Marine Park.',
+          'Witness diverse wildlife in temple-inspired enclosures reflecting ancient Balinese architecture, including Sumatran tigers, baby orangutans, lions, and leopards.',
+          'Explore dolphins, crocodiles, and aquatic life on the Marine Park side, followed by evening animal entertainment shows before returning to the hotel.',
+        ],
+        travelInfo: 'Private sightseeing transfer',
+        meals: 'Breakfast at hotel',
+        overnight: 'Bali Hotel',
+        theme: 'coastal-palm',
+        image: baliSafariMarineImg,
+      },
+      {
+        day: 4,
+        title: 'Bali: Departure',
+        placesCovered: 'Hotel · Bali International Airport',
+        activities: [
+          'Enjoy breakfast at the hotel and complete check-out formalities.',
+          'Private transfer by road to Bali International Airport ("Bail international airport" in source PDF) for your return flight to India.',
+        ],
+        travelInfo: 'Private airport drop',
+        meals: 'Breakfast at hotel',
+        overnight: 'Departure',
+        theme: 'heritage-ruins',
+        image: bali3n4dDancersImg,
+      },
+    ],
+  },
+  {
+    slug: 'bali-trip-4n-5d',
+    title: 'Bali Trip 4Nights/5days',
+    destinationName: 'Bali',
+    destinationSlug: 'bali',
+    scope: 'international',
+    collectionGroup: 'bali-escapes',
+    showHighlightsOnCard: true,
+    regionLabel: 'Indonesia · Bali · Nusa Dua, Seminyak & Kintamani',
+    durationLabel: '4 Nights / 5 Days',
+    nights: 4,
+    daysCount: 5,
+    categories: ['Honeymoon', 'Beach Holidays', 'Cultural Experiences'],
+    shortDescription:
+      'Nusa Dua sunset candle-light dinner, Bali sea snorkeling & glass-bottom boat to Turtle Island, Seminyak deluxe pool cottage stay with Balinese spa & sunset dinner cruise, plus full-day Barong Kintamani tour via Singapadu.',
+    overview:
+      'Experience 4 Nights / 5 Days in Bali beginning in Nusa Dua with beachside sunset candle-light dining, marine snorkeling and Turtle Island by glass-bottom boat, before moving to a deluxe reserved pool cottage at a honeymoon resort in Seminyak with Balinese spa, Kuta–Seminyak shopping, sunset cruise dinner, and Barong Kintamani cultural touring.',
+    priceNote:
+      'Price on enquiry — package tariff and specific resort names are not stated in the supplied PDF and are confirmed directly by VK Travels.',
+    heroImage: bali4n5dHandaraGateImg,
+    cardImage: bali4n5dKelingkingCoastImg,
+    scenicTheme: 'coastal-palm',
+    paletteSeed: 22,
+    accommodationSummary: 'Nusa Dua hotel & deluxe reserved pool cottage resort in Seminyak (Double-sharing)',
+    accommodationDetails: [
+      'Hotel stay in Nusa Dua on Days 1 & 2; transfer on Day 3 to a deluxe reserved pool cottage at a honeymoon resort in Seminyak (exact hotel names unspecified in PDF).',
+      'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast at Hotel (except arrival day per general policy).',
+      'In-house dinner on Day 2 plus candle-light dinners mentioned on Day 1 (Nusa Dua sunset), Day 3 (sunset dinner cruise), and Day 4 (Seminyak pool villa).',
+    ],
+    highlights: [
+      'Nusa Dua hotel stay with sunset candle-light dinner & seaside property leisure',
+      'Afternoon sea snorkeling, glass-bottom boat ride to Turtle Island & optional banana boat ride',
+      'Balinese spa, Kuta & Seminyak shopping, deluxe Seminyak reserved pool cottage stay & sunset dinner cruise',
+      'Full-day Barong Kintamani tour (volcano vistas), Singapadu fragrant plantations & evening traditional dance enactment',
+    ],
+    gallery: [
+      {
+        imageSrc: bali4n5dKelingkingCoastImg,
+        title: 'Coastal Cliffs & Tropical Cove',
+        caption: 'Day 01 · Arrival in Bali & Nusa Dua leisure exploration (PDF coastal view).',
+      },
+      {
+        imageSrc: baliTanjungBenoaImg,
+        title: 'Tanjung Benoa Water Sports',
+        caption: 'Day 02 · Bali snorkeling, glass-bottom boat to Turtle Island & marine water sports.',
+      },
+      {
+        imageSrc: baliSeminyakPoolVillaImg,
+        title: 'Seminyak Pool Villa & Sunset Dinner Cruise',
+        caption: 'Day 03 · Balinese spa, Kuta & Seminyak, and sunset candle-light cruise dinner.',
+      },
+      {
+        imageSrc: baliKintamaniBaturImg,
+        title: 'Barong Kintamani & Volcano Vista',
+        caption: 'Day 04 · Barong Kintamani, Singapadu village & evening dance showcase.',
+      },
+      {
+        imageSrc: bali4n5dHandaraGateImg,
+        title: 'Handara Balinese Split Gate',
+        caption: 'Day 05 · Morning photography leisure prior to Denpasar Airport departure.',
+      },
+    ],
+    mealsAndStayNote:
+      'Double-sharing accommodation at Nusa Dua hotel and a deluxe reserved pool cottage in Seminyak, with daily complimentary breakfast (excluding arrival day per policy). Dinners noted on Days 1–4 in daily itinerary.',
+    inclusions: BALI_PDF_BASE_INCLUSIONS,
+    exclusions: BALI_PDF_STANDARD_EXCLUSIONS,
+    paymentPolicy:
+      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
+    paymentPolicyPoints: BALI_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
+    cancellationPolicyPoints: BALI_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: [
+      ...BALI_PDF_COMMON_VERIFICATION_NOTES,
+      'Spelling typo in source PDF: The supplied document spells "Bali" as "Bail" in the main heading ("Bail Trip 4Nights/5days") and Day 05 heading ("Departure from Bail"), while referring to Bali throughout the itinerary.',
+      'Itinerary vs Exclusions discrepancy: Day 01, Day 03, and Day 04 describe candle-light dinners (hotel sunset, sunset cruise, and pool villa) and Day 02 includes a glass-bottom boat ride to Turtle Island, whereas Package Excludes lists "Candle light Dinner." and "Guide, Glass bottom boat rides, Jolly ride." GST inclusion is not listed in this 4N/5D PDF table.',
+      'Volcano & embedded photo notes: Day 04 cites "active Agung Volcano" during the Barong Kintamani tour (Kintamani normally views Mount Batur, as named in the 3N/4D & 5N/6D PDFs). Day 03 in the source PDF used a 3-panel multi-photo collage, replaced here with a clean Bali sunset ocean view from the uploaded PDFs; Days 01, 02, 04, and 05 retain the exact destination landmarks embedded in the PDF (Kelingking/island cliffs, Ulun Danu sunrise, and Handara Gate).',
+    ],
+    importantInfo: BALI_PDF_GENERAL_INFO,
+    seoTitle: 'Bali Trip 4Nights/5days | VK Travels',
+    seoDescription:
+      'Bali 4 Nights 5 Days itinerary with Nusa Dua stay, Turtle Island snorkeling & glass-bottom boat, Seminyak reserved pool cottage, Balinese spa, sunset cruise dinner, and Barong Kintamani.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Bali Trip 4Nights/5days package (Nusa Dua & Seminyak pool cottage). Please share availability and official quote details.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrival and Leisure',
+        placesCovered: 'Denpasar International Airport · Nusa Dua',
+        activities: [
+          'Arrive at Denpasar International Airport in Bali, meet our local travel representative, and escort transfer to your hotel in Nusa Dua.',
+          'Relax at the hotel and spend the afternoon discovering the surrounding area.',
+          'In the evening, enjoy a candle-light dinner organized by the hotel while watching the sunset, followed by a stroll across the property.',
+        ],
+        travelInfo: 'Representative airport escort & private transfer to Nusa Dua',
+        meals: 'Candle-light dinner organized by hotel (arrival day breakfast excluded)',
+        overnight: 'Nusa Dua Hotel',
+        theme: 'coastal-palm',
+        image: bali4n5dKelingkingCoastImg,
+      },
+      {
+        day: 2,
+        title: 'Witness Marine Life and Do Water Sports',
+        placesCovered: 'Bali Sea Snorkeling · Turtle Island (Glass-Bottom Boat)',
+        activities: [
+          'Post breakfast, set out to explore Bali underwater marine life with an afternoon snorkeling session in the sea.',
+          'Hop on a glass-bottom boat ride over to Turtle Island to see turtles.',
+          'Enjoy the option of a banana boat ride (optional extra), return to the hotel by private cab, and relish dinner at the hotel in-house restaurant.',
+        ],
+        travelInfo: 'Glass-bottom boat transfer & private return cab',
+        meals: 'Breakfast & dinner at hotel in-house restaurant',
+        overnight: 'Nusa Dua Hotel',
+        theme: 'tropical-lagoon',
+        image: baliTanjungBenoaImg,
+      },
+      {
+        day: 3,
+        title: 'Spa and Dinner on Cruise',
+        placesCovered: 'Balinese Spa · Seminyak Resort · Kuta · Sunset Dinner Cruise',
+        activities: [
+          'Enjoy an indulgent breakfast followed by a calming, revitalizing traditional Balinese spa session.',
+          'Transfer to a deluxe reserved pool cottage at a honeymoon resort in Seminyak; check in and unwind.',
+          'Explore local zones and shop for souvenirs across Kuta and Seminyak before an evening sunset candle-light dinner on a cruise.',
+        ],
+        travelInfo: 'Inter-resort transfer, Kuta–Seminyak touring & cruise evening',
+        meals: 'Breakfast & sunset cruise candle-light dinner',
+        overnight: 'Seminyak Deluxe Pool Cottage Resort',
+        theme: 'island-cliff',
+        image: baliSeminyakPoolVillaImg,
+      },
+      {
+        day: 4,
+        title: 'Fun at Barong Kintamani',
+        placesCovered: 'Barong Kintamani · Volcano Vista · Singapadu Village · Traditional Dance',
+        activities: [
+          'Start with breakfast in Seminyak and dawn relaxation around your reserved pool.',
+          'Set off on a full-day tour of Barong Kintamani framed by misty volcanic scenery ("active Agung Volcano" noted in source PDF), stopping en route back at Singapadu village to view fragrant plantations.',
+          'In the evening, watch an energetic traditional dance performance by local artists before returning to the resort for a candle-light dinner in your pool villa.',
+        ],
+        travelInfo: 'Full-day private cab excursion',
+        meals: 'Breakfast & candle-light dinner at pool villa',
+        overnight: 'Seminyak Deluxe Pool Cottage Resort',
+        theme: 'tea-gardens',
+        image: baliKintamaniBaturImg,
+      },
+      {
+        day: 5,
+        title: 'Departure from Bali',
+        placesCovered: 'Seminyak Resort · Denpasar International Airport',
+        activities: [
+          'Kick start your final morning with breakfast and leisure photography around the beautiful surroundings.',
+          'Complete check-out formalities at the resort and take a private cab drop to Denpasar International Airport.',
+        ],
+        travelInfo: 'Private cab transfer to Denpasar International Airport',
+        meals: 'Breakfast at resort',
+        overnight: 'Departure',
+        theme: 'heritage-ruins',
+        image: bali4n5dHandaraGateImg,
+      },
+    ],
+  },
+  {
+    slug: 'bali-trip-5n-6d',
+    title: 'Bali Trip 5Nights/6days',
+    destinationName: 'Bali',
+    destinationSlug: 'bali',
+    scope: 'international',
+    collectionGroup: 'bali-escapes',
+    showHighlightsOnCard: true,
+    regionLabel: 'Indonesia · Bali · Ubud, Bedugul, East Bali & Nusa Penida',
+    durationLabel: '5 Nights / 6 Days',
+    nights: 5,
+    daysCount: 6,
+    categories: ['Cultural Experiences', 'Family Holidays', 'Honeymoon', 'Adventure'],
+    shortDescription:
+      'Ubud sanctuary stay, Barong Dance, Celuk art, Tirta Empul Holy Spring, Mount & Lake Batur, Tegallalang terraces, Ulun Danu Bedugul, Handara Gate, Wanagiri Hidden Hill, Tanah Lot sunset, East Bali heritage, and West Nusa Penida speedboat excursion.',
+    overview:
+      'Discover Bali across 5 Nights / 6 Days based from tranquil Ubud: Barong Dance, Celuk silversmiths, Tirta Empul Holy Spring Temple, Kintamani Mount Batur & Tegallalang rice terraces; Ulun Danu Beratan, Handara Gate, Wanagiri Hidden Hill & Tanah Lot sunset; Kertha Gosa, Goa Lawah Bat Temple, Tenganan Traditional Village, Tirta Gangga & Taman Ujung in East Bali; plus an early speedboat expedition to Nusa Penida (Angel Billabong, Broken Beach, Kelingking Beach & Crystal Beach).',
+    priceNote:
+      'Price on enquiry — package cost and hotel names are not specified in the supplied PDF and are confirmed directly by VK Travels.',
+    heroImage: bali5n6dUlunDanuDuskImg,
+    cardImage: bali5n6dKelingkingBeachImg,
+    scenicTheme: 'tea-gardens',
+    paletteSeed: 23,
+    accommodationSummary: 'Ubud hotel stay on double-sharing basis with daily complimentary breakfast',
+    accommodationDetails: [
+      'Check-in on Day 01 at your Ubud hotel; double-sharing accommodation across respective hotels as confirmed on booking.',
+      'Daily complimentary breakfast at Hotel (except on day of arrival, per supplied policy), plus lunches included on Day 2 (Kintamani), Day 3 (Indonesian lunch), Day 4 (Candidasa area), and Day 5 (Nusa Penida Indonesian lunch).',
+    ],
+    highlights: [
+      'Barong Dance, Celuk gold & silver art, Tirta Empul Holy Spring Temple, Mount Batur (Kintamani) & Tegallalang Rice Terrace',
+      'Ulun Danu Beratan Temple (Bedugul), Handara Gate, Wanagiri Hidden Hill overlooking Tamblingan Lake & Tanah Lot sunset',
+      'East Bali circuit: Kertha Gosa (08:30 AM pickup), Goa Lawah Bat Shrine, Tenganan Traditional Village, Tirta Gangga & Taman Ujung Sukasada',
+      'Full-day Nusa Penida speedboat tour from Sanur Port (06:30 AM pickup, 5:00 PM return): Angel Billabong, Broken Beach, Kelingking Beach & Crystal Beach',
+    ],
+    gallery: [
+      {
+        imageSrc: bali5n6dUlunDanuDuskImg,
+        title: 'Twilight Over Bali Lake Temple',
+        caption: 'Day 01 · Arrival in Bali and transfer to your serene Ubud hotel sanctuary.',
+      },
+      {
+        imageSrc: baliKintamaniBaturImg,
+        title: 'Kintamani Mount Batur & Lake Vista',
+        caption: 'Day 02 · Ubud crafts, Barong Dance, Tirta Empul, Mount Batur & Tegallalang.',
+      },
+      {
+        imageSrc: baliTanahLotSunsetImg,
+        title: 'Tanah Lot Sea Temple Sunset',
+        caption: 'Day 03 · Bedugul Lake Temple, Handara Gate, Wanagiri & Tanah Lot sunset.',
+      },
+      {
+        imageSrc: bali5n6dEastTempleImg,
+        title: 'East Bali Traditional Temple Courtyard',
+        caption: 'Day 04 · Kertha Gosa, Goa Lawah, Tenganan Village, Tirta Gangga & Taman Ujung.',
+      },
+      {
+        imageSrc: bali5n6dKelingkingBeachImg,
+        title: 'Kelingking Cliff & Turquoise Cove, Nusa Penida',
+        caption: 'Day 05 · Sanur Port speedboat to Angel Billabong, Broken Beach, Kelingking & Crystal Beach.',
+      },
+      {
+        imageSrc: bali5n6dBrokenBeachImg,
+        title: 'Broken Beach Coastal Arch, Nusa Penida',
+        caption: 'Day 06 · Free leisure & airport departure transfer filled with Bali memories.',
+      },
+    ],
+    mealsAndStayNote:
+      'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast (excluding arrival day per policy). Lunches explicitly mentioned in itinerary on Days 2, 3, 4, and 5.',
+    inclusions: BALI_PDF_BASE_INCLUSIONS,
+    exclusions: [
+      'Ross Island maintenance entry ticket of worth Rs. 30/- per person.',
+      'Note: The above are excluded, as they are to be paid directly on spot when you enter Ross Island.',
+      'All kind of personal expenses such as tips, laundry, telephone bills, beverages, etc.',
+      'It also does not include any meals unless and otherwise specifically mentioned.',
+      'Domestic or International Airfare.',
+      'Camera fee (still or movie).',
+      'Additional sightseeing charges or extra usage of vehicle.',
+      'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
+      'Everything not mentioned in the inclusions.',
+    ],
+    paymentPolicy:
+      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
+    paymentPolicyPoints: BALI_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
+    cancellationPolicyPoints: BALI_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: [
+      ...BALI_PDF_COMMON_VERIFICATION_NOTES,
+      'Spelling typos in source PDF: The supplied document spells "Bali" as "Bail" in the heading ("Bail Trip 5Nights/6days") and Day 01 ("Arrival in Bail"), and writes "Handara Gold Course gate" instead of Handara Golf Course gate on Day 3. GST line is not included in this 5N/6D PDF inclusions table.',
+      'Photo placement notes from PDF: Day 01 (Arrival in Ubud) embeds a lakeside Ulun Danu twilight image and Day 06 (Free leisure & Airport Transfer) embeds Nusa Penida Broken Beach from Day 05; Days 02–05 align directly with Tirta Empul, Bedugul Ulun Danu, East Bali heritage temple architecture, and Kelingking Beach.',
+    ],
+    importantInfo: BALI_PDF_GENERAL_INFO,
+    seoTitle: 'Bali Trip 5Nights/6days | VK Travels',
+    seoDescription:
+      'Bali 5 Nights 6 Days itinerary covering Ubud, Barong Dance, Tirta Empul, Mt. Batur, Tegallalang, Ulun Danu Bedugul, Handara Gate, Tanah Lot, East Bali, and Nusa Penida.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Bali Trip 5Nights/6days package (Ubud, Bedugul, East Bali & Nusa Penida). Please share availability and official quotation.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrival in Bali',
+        placesCovered: 'Bali Airport · Ubud Hotel',
+        activities: [
+          'Arrive in Bali ("Arrival in Bail" in source PDF) and receive a warm welcome from our attentive local team.',
+          'Assisted transfer to the captivating town of Ubud and check in at your Ubud hotel to embrace its peaceful, tranquil atmosphere.',
+        ],
+        travelInfo: 'Meet & greet at airport + private transfer to Ubud',
+        meals: 'Breakfast excluded on arrival day; meals per booking confirmation',
+        overnight: 'Ubud Hotel',
+        theme: 'tea-gardens',
+        image: bali5n6dUlunDanuDuskImg,
+      },
+      {
+        day: 2,
+        title: 'Ubud – Kintamani Volcano View Tour',
+        placesCovered: 'Barong Dance · Celuk Village · Tirta Empul (Tampak Siring) · Kintamani (Mt. & Lake Batur) · Tegallalang',
+        activities: [
+          'After breakfast, watch the traditional Barong Dance depicting the battle between the good Barong and evil Rangda.',
+          'Visit Celuk Village to view gold and silver art, then continue to Tirta Empul Temple (Holy Spring Temple of Tampak Siring).',
+          'Enjoy lunch at a local restaurant in Kintamani Village overlooking scenic Mount Batur and Lake Batur.',
+          'Visit Tegallalang Village to see the famous green rice terraces before returning to your hotel.',
+        ],
+        travelInfo: 'Full-day private tour with driver',
+        meals: 'Breakfast at hotel & local restaurant lunch in Kintamani',
+        overnight: 'Ubud Hotel',
+        theme: 'eastern-ghats',
+        image: baliKintamaniBaturImg,
+      },
+      {
+        day: 3,
+        title: 'Bedugul Ulun Danu Temple – Tanah Lot Temple',
+        placesCovered: 'Ulun Danu Beratan Temple · Handara Gate · Wanagiri Hidden Hill (Tamblingan Lake) · Tanah Lot Temple',
+        activities: [
+          'After breakfast, visit the scenic lakeside Ulun Danu Beratan Temple at Bedugul.',
+          'Stop for photos at Handara Gate (noted as "Handara Gold Course gate" in PDF) and Wanagiri Hidden Hill viewpoints overlooking Tamblingan Lake.',
+          'Enjoy an Indonesian lunch before visiting iconic Tanah Lot Temple for sunset views and returning to the hotel.',
+        ],
+        travelInfo: 'Full-day private highland & coastal temple tour',
+        meals: 'Breakfast at hotel & Indonesian lunch',
+        overnight: 'Ubud Hotel',
+        theme: 'temple-gopuram',
+        image: baliTanahLotSunsetImg,
+      },
+      {
+        day: 4,
+        title: 'Tenganan Traditional Village – East Bali',
+        placesCovered: 'Kertha Gosa · Goa Lawah Temple · Tenganan Village · Candidasa · Tirta Gangga · Taman Ujung Sukasada',
+        activities: [
+          'Morning pickup around 08:30 AM after breakfast to visit Kertha Gosa heritage Balinese pavilion architecture.',
+          'Visit Goa Lawah Temple (bat cave shrine) and Tenganan Traditional Village to observe indigenous Balinese community life and culture.',
+          'Enjoy lunch near Candidasa, followed by Tirta Gangga Water Garden and Taman Ujung Sukasada (fish pond park surrounding the Karangasem Empire heritage palace) before returning to your hotel.',
+        ],
+        travelInfo: 'Private East Bali day tour (08:30 AM pickup)',
+        meals: 'Breakfast at hotel & Candidasa area lunch',
+        overnight: 'Ubud / Bali Hotel',
+        theme: 'heritage-ruins',
+        image: bali5n6dEastTempleImg,
+      },
+      {
+        day: 5,
+        title: 'West Bali Nusa Penida',
+        placesCovered: 'Sanur Port · Angel Billabong · Broken Beach · Kelingking Beach · Crystal Beach',
+        activities: [
+          'Early morning pickup around 06:30 AM after breakfast and transfer to Sanur Port for the 45–60 minute speedboat ride to Nusa Penida.',
+          'Meet our island driver and visit Angel Billabong natural pool, Broken Beach coastal arch, and Kelingking Beach (famous for its pinky-finger cliff silhouette), followed by an Indonesian lunch.',
+          'Visit Crystal Beach with clear waters, then head to Nusa Penida port for the 5:00 PM speedboat back to Bali and private drop to your hotel.',
+        ],
+        travelInfo: 'Sanur Port round-trip speedboat (approx. 45–60 mins each way; 06:30 AM pickup, 5:00 PM return boat) & Nusa Penida island car',
+        meals: 'Breakfast at hotel & Indonesian food lunch on Nusa Penida',
+        overnight: 'Bali Hotel',
+        theme: 'tropical-lagoon',
+        image: bali5n6dKelingkingBeachImg,
+      },
+      {
+        day: 6,
+        title: 'Free leisure – Airport Transfer',
+        placesCovered: 'Hotel · Bali International Airport',
+        activities: [
+          'After breakfast / leisure morning, receive pickup from your hotel and transfer to the airport for your departure flight home.',
+        ],
+        travelInfo: 'Private airport transfer',
+        meals: 'Breakfast as applicable',
+        overnight: 'Departure',
+        theme: 'island-cliff',
+        image: bali5n6dBrokenBeachImg,
+      },
     ],
   },
   {
@@ -2942,6 +3661,8 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     overview:
       'Designed for couples seeking effortless tropical calm just a few hours’ flight from South India.',
     priceNote: 'Price on enquiry — varies widely by villa type & meal plan',
+    heroImage: maldivesLagoonVillasImg,
+    cardImage: maldivesLagoonVillasImg,
     scenicTheme: 'tropical-lagoon',
     paletteSeed: 10,
     highlights: [
@@ -2957,10 +3678,559 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
     cancellationPolicy: 'Island resorts enforce strict date-change & cancellation windows shared prior to payment.',
     days: [
-      { day: 1, title: 'Malé Arrival & Speedboat to Resort', placesCovered: 'Velana Airport · Atoll Lagoon', activities: ['Speedboat welcome & lagoon sunset leisure'], travelInfo: 'Speedboat / seaplane', meals: 'Per chosen meal plan', overnight: 'Maldives Resort', theme: 'tropical-lagoon' },
-      { day: 2, title: 'Coral Reef Snorkelling & Kayak', placesCovered: 'House Reef · Lagoon', activities: ['Morning snorkelling & afternoon ocean relaxation'], travelInfo: 'Island leisure', meals: 'Per chosen meal plan', overnight: 'Maldives Resort', theme: 'coastal-palm' },
-      { day: 3, title: 'Sunset Dhoni & Spa Leisure', placesCovered: 'Sandbank / Open Lagoon', activities: ['Optional sunset dolphin cruise or spa ritual'], travelInfo: 'Island leisure', meals: 'Per chosen meal plan', overnight: 'Maldives Resort', theme: 'island-cliff' },
-      { day: 4, title: 'Return to Malé Airport', placesCovered: 'Velana Airport', activities: ['Scheduled speedboat return to Malé for departure flight'], travelInfo: 'Speedboat transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'tropical-lagoon' },
+      { day: 1, title: 'Malé Arrival & Speedboat to Resort', placesCovered: 'Velana Airport · Atoll Lagoon', activities: ['Speedboat welcome & lagoon sunset leisure'], travelInfo: 'Speedboat / seaplane', meals: 'Per chosen meal plan', overnight: 'Maldives Resort', theme: 'tropical-lagoon', image: maldivesLagoonVillasImg },
+      { day: 2, title: 'Coral Reef Snorkelling & Kayak', placesCovered: 'House Reef · Lagoon', activities: ['Morning snorkelling & afternoon ocean relaxation'], travelInfo: 'Island leisure', meals: 'Per chosen meal plan', overnight: 'Maldives Resort', theme: 'coastal-palm', image: maldives5n6dReefFishImg },
+      { day: 3, title: 'Sunset Dhoni & Spa Leisure', placesCovered: 'Sandbank / Open Lagoon', activities: ['Optional sunset dolphin cruise or spa ritual'], travelInfo: 'Island leisure', meals: 'Per chosen meal plan', overnight: 'Maldives Resort', theme: 'island-cliff', image: maldivesSunsetDhoniImg },
+      { day: 4, title: 'Return to Malé Airport', placesCovered: 'Velana Airport', activities: ['Scheduled speedboat return to Malé for departure flight'], travelInfo: 'Speedboat transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'tropical-lagoon', image: maldives3n4dTerraceImg },
+    ],
+  },
+  {
+    slug: 'maldives-trip-3n-4d',
+    title: 'Maldives 3Nights/ 4Days Trip',
+    destinationName: 'Maldives',
+    destinationSlug: 'maldives',
+    scope: 'international',
+    collectionGroup: 'maldives-escapes',
+    showHighlightsOnCard: true,
+    regionLabel: 'Maldives · Resort & Malé Excursions',
+    durationLabel: '3 Nights / 4 Days',
+    nights: 3,
+    daysCount: 4,
+    categories: ['Beach Holidays', 'Honeymoon', 'Family Holidays', 'Cruise Holidays'],
+    shortDescription:
+      'Assisted speedboat transfer from Male Airport to a pre-booked island resort, optional atoll cruising with water sports, and optional Male sightseeing.',
+    overview:
+      'Enjoy a 3 Nights / 4 Days Maldives getaway beginning with meet-and-greet at Male Airport and an assisted speed boat transfer to your pre-booked resort, paired with leisure atolls cruising, adventure water sports, and optional excursions to Male capital landmarks.',
+    priceNote:
+      'Price on enquiry — package cost and resort selection are not specified in the supplied itinerary and are confirmed directly by VK Travels.',
+    heroImage: maldives3n4dVillasImg,
+    cardImage: maldives3n4dLagoonResortImg,
+    scenicTheme: 'tropical-lagoon',
+    paletteSeed: 16,
+    accommodationSummary: 'Pre-booked resort stay on double-sharing basis',
+    accommodationDetails: [
+      'Accommodation on double sharing basis at respective hotels/pre-booked resort as confirmed on booking.',
+      'Daily complimentary breakfast at Hotel (except on day of arrival, per supplied policy).',
+      'Dinners included on Days 1, 2, and 3 as stated in the daily tour itinerary.',
+    ],
+    highlights: [
+      'Meet & greet at Male Airport with assisted speed boat transfer',
+      'Optional luxury atoll cruise with kayaking, kite surfing, jet-skiing, snorkeling & scuba diving',
+      'Optional excursions to Male: Tsunami Monument, Jumhoorie Maidan, National Mosque & Hukuru Miskiiy',
+      'Private AC pickup & drop, daily complimentary breakfast, and complimentary shopping transfer',
+    ],
+    gallery: [
+      {
+        imageSrc: maldives3n4dPalmBeachImg,
+        title: 'Maldives Turquoise Shoreline',
+        caption: 'Day 01 · Arrival in Maldives, soft sandy beaches and lagoon waters.',
+      },
+      {
+        imageSrc: maldives3n4dLagoonResortImg,
+        title: 'Island Lagoon & Atoll Cruising',
+        caption: 'Day 02 · Leisure resort stay and optional cruise towards the atolls.',
+      },
+      {
+        imageSrc: maleMosqueWaterfrontImg,
+        title: 'Overwater Villas & Coral Reef',
+        caption: 'Day 03 · Island vistas and optional Male sightseeing excursions.',
+      },
+      {
+        imageSrc: maldives3n4dTerraceImg,
+        title: 'Waterfront Resort Terrace',
+        caption: 'Day 04 · Sunset lagoon deck prior to departure transfer.',
+      },
+    ],
+    mealsAndStayNote:
+      'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast at Hotel (arrival day breakfast excluded). Itinerary specifies dinners on Days 1, 2, and 3.',
+    inclusions: [
+      'Private AC Vehicle for pickup and drop at all destinations.',
+      'Havelock / Neil by Luxury/Private/Government Ferry /Similar.',
+      'Exclusive vehicle for complete tour as per the itinerary (Point to Point basis).',
+      'Entry permits, Entry tickets, Parking charges, Boat tickets/Ferry tickets wherever required.',
+      'Tour assistance at all arrival and departure points.',
+      'Accommodation on double sharing basis at respective hotels.',
+      'Daily complimentary breakfast at Hotel.',
+      'A complimentary pick up and drop for shopping.',
+      'Meet and greet service at Airport.',
+    ],
+    exclusions: [
+      'Ross Island maintenance entry ticket of worth Rs. 30/- per person. Note: The above are excluded, as they are to be paid directly on spot when you enter Ross Island.',
+      'All kind of personal expenses such as tips, laundry, telephone bills, beverages, etc.',
+      'It also does not include any meals unless and otherwise specifically mentioned.',
+      'Domestic or International Airfare.',
+      'Guide, Glass bottom boat rides, Jolly ride.',
+      'Optional, suggested or unspecified activities.',
+      'Flower Bed Decoration.',
+      'Candle light Dinner.',
+      'Guide at Cellular Jail and Ross Island will cost extra.',
+      'Camera fee (still or movie).',
+      'Additional sightseeing charges or extra usage of vehicle.',
+      'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
+      'Everything not mentioned in the inclusions.',
+    ],
+    paymentPolicy:
+      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
+    paymentPolicyPoints: MALDIVES_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
+    cancellationPolicyPoints: MALDIVES_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: MALDIVES_PDF_VERIFICATION_NOTES,
+    importantInfo: MALDIVES_PDF_GENERAL_INFO,
+    seoTitle: 'Maldives 3Nights/ 4Days Trip | VK Travels',
+    seoDescription:
+      'Maldives 3Nights/ 4Days Trip with Male Airport speedboat transfer, resort leisure, optional atoll cruise and adventure sports, and optional Male sightseeing.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Maldives 3Nights/ 4Days Trip package. Please share availability and quotation details.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrive into Maldives',
+        placesCovered: 'Male Airport · Pre-booked Resort · Nearby Beaches & Local Market',
+        activities: [
+          'On arrival at Male Airport, meet and greet tour representative and get an assisted speed boat transfer to the pre-booked resort.',
+          'Complete check-in formalities and unwind; rest of the time is free at leisure.',
+          'Enjoy a leisure walk on the soft sand of the nearby beaches, relish local cuisine, take a dip in the turquoise waters, or visit the local market.',
+          'Return to the resort, relish dinner, and overnight stay at the hotel.',
+        ],
+        travelInfo: 'Assisted speed boat transfer from Male Airport',
+        meals: 'Dinner (breakfast not included on day of arrival)',
+        overnight: 'Pre-booked Resort / Hotel',
+        theme: 'coastal-palm',
+        image: maldives3n4dPalmBeachImg,
+      },
+      {
+        day: 2,
+        title: 'Maldives A Day at Leisure',
+        placesCovered: 'Resort Facilities · Optional Atolls Cruise · Water Sports',
+        activities: [
+          'Wake up early in the morning, relish delicious breakfast, and enjoy the leisure day at your own pace.',
+          'Unwind and pamper yourself with resort facilities, or optionally board a cruise towards the atolls (cruise options available according to budget with cabins and facilities).',
+          'After deboarding, partake in adventure activities such as kayaking, kite surfing, jet-skiing, snorkeling, scuba diving, banana boat riding, and more.',
+          'Return to the resort for dinner and overnight stay.',
+        ],
+        travelInfo: 'Leisure at resort / optional cruise excursion',
+        meals: 'Breakfast & Dinner',
+        overnight: 'Pre-booked Resort / Hotel',
+        theme: 'tropical-lagoon',
+        image: maldives3n4dLagoonResortImg,
+      },
+      {
+        day: 3,
+        title: 'Maldives Sightseeing',
+        placesCovered: 'Male City · Tsunami Monument · Jumhoorie Maidan · National Mosque · Hukuru Miskiiy · Sultan Mosque',
+        activities: [
+          'Arise to a nutritious breakfast and enjoy optional excursions to Male offered by the resort.',
+          'Explore Male capital city (~1.77 sq km blending historic mosques, modern skyscrapers, and shopping markets).',
+          'Popular attractions include Tsunami Monument, Jumhoorie Maidan, National Mosque, Hukuru Miskiiy (Old Friday Mosque), and Sultan Mosque.',
+          'Visit attractions on your own or enjoy sandy beaches and leisure activities; return to the resort for dinner and restful sleep.',
+        ],
+        travelInfo: 'Optional resort excursion to Male',
+        meals: 'Breakfast & Dinner',
+        overnight: 'Pre-booked Resort / Hotel',
+        theme: 'city-skyline',
+        image: maleMosqueWaterfrontImg,
+      },
+      {
+        day: 4,
+        title: 'Departure',
+        placesCovered: 'Resort · Maldives International Airport',
+        activities: [
+          'Complete check-out formalities at the resort.',
+          'Assisted transfer to the Maldives International Airport to board your flight for the onward destination.',
+        ],
+        travelInfo: 'Assisted transfer to Maldives International Airport',
+        meals: 'Breakfast as applicable',
+        overnight: 'Departure',
+        theme: 'tropical-lagoon',
+        image: maldives3n4dTerraceImg,
+      },
+    ],
+  },
+  {
+    slug: 'maldives-family-holiday-4n-5d',
+    title: '4 Nights 5 Days Maldives Family Holiday',
+    destinationName: 'Maldives',
+    destinationSlug: 'maldives',
+    scope: 'international',
+    collectionGroup: 'maldives-escapes',
+    showHighlightsOnCard: true,
+    regionLabel: 'Maldives · Malé, Villigilli & Hulhumale',
+    durationLabel: '4 Nights / 5 Days',
+    nights: 4,
+    daysCount: 5,
+    categories: ['Family Holidays', 'Beach Holidays', 'Adventure'],
+    shortDescription:
+      'Family holiday featuring Male city sightseeing, Villigilli public ferry & snorkeling, traditional dhoni Sand Bank and dolphin trip, Hulhumale PADI scuba diving, and a submarine tour with Ocean Oasis Villa experience.',
+    overview:
+      'Explore Maldives on a 4 Nights 5 Days family holiday combining Male city attractions and traditional hedika tasting with a Maldivian dhoni sandbank and dolphin trip, PADI scuba diving from Hulhumale, a submarine underwater tour, and floating sundeck leisure at a two-room Ocean Oasis Villa in Hulhumale lagoon.',
+    priceNote:
+      'Price on enquiry — package cost and hotel names are not specified in the supplied itinerary and are confirmed directly by VK Travels.',
+    heroImage: maldives4n5dWaterVillaImg,
+    cardImage: maldives4n5dFamilyBeachImg,
+    scenicTheme: 'tropical-lagoon',
+    paletteSeed: 17,
+    accommodationSummary: 'Hotel stay in Male / Maldives & Ocean Oasis Villa lagoon experience (Double-sharing)',
+    accommodationDetails: [
+      'Accommodation on double sharing basis at respective hotels (Male stay noted on Day 1; Ocean Oasis Villa two-room floating villa sundeck visit in Hulhumale lagoon on Day 4).',
+      'Daily complimentary breakfast at Hotel (excluding arrival day), plus lunches mentioned on Days 1, 2, and 4.',
+    ],
+    highlights: [
+      'Male city tour: Presidents Palace, Sultan Park, Friday Mosque, Museum & fish market + Villigilli beach ferry',
+      'Traditional Maldivian dhoni adventure trip to Sand Bank, snorkeling, local island & dolphin watching',
+      'Scuba diving in dhoni via Hulhumale PADI dive school (single/double tank dive or Discover SCUBA)',
+      'Nearly one-hour underwater submarine tour & two-room Ocean Oasis Villa lagoon experience in Hulhumale',
+    ],
+    gallery: [
+      {
+        imageSrc: maleMosqueWaterfrontImg,
+        title: 'Arrival & Island Welcome',
+        caption: 'Day 1 · Arrival at Maldives international airport, Male city tour & Villigilli.',
+      },
+      {
+        imageSrc: maldives4n5dWaterVillaImg,
+        title: 'Lagoon Adventure & Sand Bank',
+        caption: 'Day 2 · Traditional dhoni Sand Bank visit, snorkeling & dolphin trip.',
+      },
+      {
+        imageSrc: maldives4n5dFamilyBeachImg,
+        title: 'Maldives Family Beach Moments',
+        caption: 'Day 3 · Hulhumale PADI-affiliated dive school excursion by dhoni.',
+      },
+      {
+        imageSrc: maldives4n5dSnorkelImg,
+        title: 'Marine Life & Submarine Tour',
+        caption: 'Day 4 · Nearly 1-hour underwater submarine tour & Ocean Oasis Villa lagoon sundeck.',
+      },
+      {
+        imageSrc: maldives4n5dDepartureImg,
+        title: 'Sunlit Family Shore',
+        caption: 'Day 5 · Breakfast, hotel checkout, and airport transfer back to India.',
+      },
+    ],
+    mealsAndStayNote:
+      'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast (not included on arrival day). Lunches are mentioned on Day 1 (waterfront restaurant), Day 2 (local island trip), and Day 4.',
+    inclusions: [
+      'Private AC Vehicle for pickup and drop at all destinations.',
+      'Havelock / Neil by Luxury/Private/Government Ferry /Similar.',
+      'Exclusive vehicle for complete tour as per the itinerary (Point to Point basis).',
+      'Entry permits, Entry tickets, Parking charges, Boat tickets/Ferry tickets wherever required.',
+      'Tour assistance at all arrival and departure points.',
+      'Accommodation on double sharing basis at respective hotels.',
+      'Daily complimentary breakfast at Hotel.',
+      'A complimentary pick up and drop for shopping.',
+      'Meet and greet service at Airport.',
+      'GST included.',
+    ],
+    exclusions: [
+      'Note: The above are excluded, as they are to be paid directly on spot when you enter Ross Island.',
+      'All kind of personal expenses such as tips, laundry, telephone bills, beverages, etc.',
+      'It also does not include any meals unless and otherwise specifically mentioned.',
+      'Domestic or International Airfare.',
+      'Guide, Glass bottom boat rides, Jolly ride.',
+      'Optional, suggested or unspecified activities.',
+      'Flower Bed Decoration.',
+      'Candle light Dinner.',
+      'Guide at Cellular Jail and Ross Island will cost extra.',
+      'Camera fee (still or movie).',
+      'Additional sightseeing charges or extra usage of vehicle.',
+      'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
+      'Everything not mentioned in the inclusions.',
+    ],
+    paymentPolicy:
+      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
+    paymentPolicyPoints: MALDIVES_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
+    cancellationPolicyPoints: MALDIVES_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: [
+      ...MALDIVES_PDF_VERIFICATION_NOTES,
+      'Duplicate PDF detection note: Two uploaded files ("Maldeives_Trip_e3fcfbdf.pdf" and "Maldeives_4n-5d_Trip_dd66d694.pdf") contain identical "4 Nights 5 Days Maldives Family Holiday" itineraries, inclusions, exclusions, and policies; a single consolidated record is published here.',
+    ],
+    importantInfo: MALDIVES_PDF_GENERAL_INFO,
+    seoTitle: '4 Nights 5 Days Maldives Family Holiday | VK Travels',
+    seoDescription:
+      '4 Nights 5 Days Maldives Family Holiday covering Male city tour, Villigilli ferry, Sand Bank & dolphin dhoni trip, PADI scuba diving, and submarine tour.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the 4 Nights 5 Days Maldives Family Holiday package. Please share availability and quotation details.',
+    days: [
+      {
+        day: 1,
+        title: 'Maldives: Arrival and sightseeing Maldeives',
+        placesCovered: 'Maldives Airport · Male City · Presidents Palace · Sultan Park · Friday Mosque · Museum · Fish Market · Villigilli',
+        activities: [
+          'On arrival at Maldives international airport, an agent’s representative will greet and escort you to the hotel for check-in and refresh.',
+          'Enjoy a Male city tour with shopping at the local market covering Presidents Palace, Sultan Park, Friday Mosque, Museum, and fish market.',
+          'Halt at a restaurant overlooking the waterfront for lunch and board a public ferry to Villigilli to relax on the beach or go snorkeling.',
+          'Sample traditional "hedika" (sweet and savory snacks served with black tea) at a local café, then return to Male for overnight stay.',
+        ],
+        travelInfo: 'Airport pickup, Male city tour & public ferry to Villigilli',
+        meals: 'Lunch (breakfast not included on day of arrival)',
+        overnight: 'Male',
+        theme: 'coastal-palm',
+        image: maleMosqueWaterfrontImg,
+      },
+      {
+        day: 2,
+        title: 'Maldives: An adventure day trip',
+        placesCovered: 'Traditional Dhoni · Sand Bank · Snorkeling · Local Island · Dolphin Trip',
+        activities: [
+          'Arise to a wholesome breakfast and set out for an adventure tour transferred by traditional Maldivian dhoni.',
+          'Enjoy a Sand Bank visit and optional snorkeling trip.',
+          'Delight in a local island trip and savor lunch.',
+          'Go on a dolphin trip to watch dolphins, then return to the hotel for overnight stay.',
+        ],
+        travelInfo: 'Traditional Maldivian dhoni boat excursion',
+        meals: 'Breakfast & Lunch',
+        overnight: 'Hotel Stay',
+        theme: 'tropical-lagoon',
+        image: maldives4n5dWaterVillaImg,
+      },
+      {
+        day: 3,
+        title: 'Maldives: Enjoy scuba diving',
+        placesCovered: 'Hulhumale PADI Dive School · Maldives Dive Sites',
+        activities: [
+          'Savor breakfast and go scuba diving via the local PADI affiliated dive school of Hulhumale taking you to dive sites in a dhoni.',
+          'Certified divers can enjoy a single tank or double tank morning dive; others can opt for a short PADI Discover SCUBA course.',
+          'Return to the hotel for an overnight stay.',
+        ],
+        travelInfo: 'Dhoni boat dive excursion via Hulhumale dive school',
+        meals: 'Breakfast',
+        overnight: 'Hotel Stay',
+        theme: 'tropical-lagoon',
+        image: maldives4n5dFamilyBeachImg,
+      },
+      {
+        day: 4,
+        title: 'Maldives: Enjoy a submarine tour',
+        placesCovered: 'Underwater Submarine Tour · Ocean Oasis Villa (Hulhumale Lagoon)',
+        activities: [
+          'Relish breakfast and set off for a submarine tour spending almost an hour exploring underwater.',
+          'Visit an Ocean Oasis Villa (a two-room floating villa in Hulhumale lagoon) and enjoy time on the sundeck.',
+          'Enjoy a hearty lunch and return to sleep peacefully at the hotel.',
+        ],
+        travelInfo: 'Submarine excursion & lagoon villa transfer',
+        meals: 'Breakfast & Lunch',
+        overnight: 'Hotel Stay',
+        theme: 'tropical-lagoon',
+        image: maldives4n5dSnorkelImg,
+      },
+      {
+        day: 5,
+        title: 'Maldives Departure back home',
+        placesCovered: 'Hotel Checkout · Maldives International Airport',
+        activities: [
+          'Enjoy breakfast and checkout from the hotel.',
+          'Transfer to Maldives international airport for your return journey back to India.',
+        ],
+        travelInfo: 'Private AC airport departure transfer',
+        meals: 'Breakfast',
+        overnight: 'Departure',
+        theme: 'coastal-palm',
+        image: maldives4n5dDepartureImg,
+      },
+    ],
+  },
+  {
+    slug: 'maldives-trip-5n-6d',
+    title: 'Maldives 5Nights/ 6Days Trip',
+    destinationName: 'Maldives',
+    destinationSlug: 'maldives',
+    scope: 'international',
+    collectionGroup: 'maldives-escapes',
+    showHighlightsOnCard: true,
+    regionLabel: 'Maldives · Beach Villa & Water Villa Stay',
+    durationLabel: '5 Nights / 6 Days',
+    nights: 5,
+    daysCount: 6,
+    categories: ['Honeymoon', 'Beach Holidays', 'Family Holidays', 'Adventure'],
+    shortDescription:
+      'Velana Airport arrival with seaplane or speedboat resort transfer, beach villa and water villa stays, watersports, Male city sightseeing, island hopping, and whale or dolphin watching.',
+    overview:
+      'Spend 5 Nights / 6 Days split between a luxurious beach villa and a water villa—starting at Velana International Airport with seaplane or speedboat transfer, followed by snorkelling, kayaking and kitesurfing, a speedboat excursion to Male City, island hopping, morning yoga, and whale or dolphin watching.',
+    priceNote:
+      'Price on enquiry — package rates and specific resort names are not specified in the supplied itinerary and are confirmed directly by VK Travels.',
+    heroImage: maldives5n6dAerialAtollImg,
+    cardImage: maldives5n6dBiolumBeachImg,
+    scenicTheme: 'tropical-lagoon',
+    paletteSeed: 18,
+    accommodationSummary: '2N Beach Villa · 3N Water Villa at Island Resort (Double-sharing)',
+    accommodationDetails: [
+      'Days 1–2 overnight stay in a beach villa at the resort (2 nights).',
+      'Days 3–5 overnight stay in a water villa at the resort (3 nights).',
+      'Accommodation on double sharing basis at respective hotels; seaplane or speedboat transfer from Velana International Airport.',
+    ],
+    highlights: [
+      'Seaplane or speedboat transfer from Velana International Airport to island resort',
+      'Split stay featuring both Beach Villa (2 nights) and Water Villa (3 nights)',
+      'Water sports (snorkelling, kayaking, kitesurfing) & land activities (tennis, volleyball)',
+      'Speedboat excursion to Male City (Artificial beach & National museum), island hopping & whale/dolphin watching',
+    ],
+    gallery: [
+      {
+        imageSrc: maldives5n6dReefFishImg,
+        title: 'Coral Reef Marine Life',
+        caption: 'Day 1 · Arrival at Velana Airport, resort spa & beach stroll.',
+      },
+      {
+        imageSrc: maldivesLagoonVillasImg,
+        title: 'Tropical Coral Island Waters',
+        caption: 'Day 2 · Snorkelling, kayaking, kitesurfing & beachside bar.',
+      },
+      {
+        imageSrc: maleMosqueWaterfrontImg,
+        title: 'Twilight Island Coastline',
+        caption: 'Day 3 · Speedboat day trip to Male City & check-in to water villa.',
+      },
+      {
+        imageSrc: maldives5n6dSunriseVillasImg,
+        title: 'Resort Infinity Lagoon Deck',
+        caption: 'Day 4 · Island hopping, regional specialties & water villa evening.',
+      },
+      {
+        imageSrc: maldivesSunsetDhoniImg,
+        title: 'Sunrise Overwater Horizon',
+        caption: 'Day 5 · Morning yoga or meditation & Whale or Dolphin watching.',
+      },
+      {
+        imageSrc: maldives5n6dAerialAtollImg,
+        title: 'Overwater Villas Atoll Panorama',
+        caption: 'Day 6 · Sunrise from water villa, Maldivian breakfast & airport boat transfer.',
+      },
+    ],
+    mealsAndStayNote:
+      'Double-sharing resort stay across Beach Villa (Days 1–2) and Water Villa (Days 3–5), with daily breakfast (except arrival day per General Information) and meals referenced across Days 1–6 in the itinerary.',
+    inclusions: [
+      'Private AC Vehicle for pickup and drop at all destinations.',
+      'Havelock / Neil by Luxury/Private/Government Ferry /Similar.',
+      'Exclusive vehicle for complete tour as per the itinerary (Point to Point basis).',
+      'Entry permits, Entry tickets, Parking charges, Boat tickets/Ferry tickets wherever required.',
+      'Tour assistance at all arrival and departure points.',
+      'Accommodation on double sharing basis at respective hotels.',
+      'Daily complimentary breakfast at Hotel.',
+      'A complimentary pick up and drop for shopping.',
+      'Meet and greet service at Airport.',
+    ],
+    exclusions: [
+      'Ross Island maintenance entry ticket of worth Rs. 30/- per person. Note: The above are excluded, as they are to be paid directly on spot when you enter Ross Island.',
+      'All kind of personal expenses such as tips, laundry, telephone bills, beverages, etc.',
+      'It also does not include any meals unless and otherwise specifically mentioned.',
+      'Domestic or International Airfare.',
+      'Guide, Glass bottom boat rides, Jolly ride.',
+      'Optional, suggested or unspecified activities.',
+      'Flower Bed Decoration.',
+      'Candle light Dinner.',
+      'Guide at Cellular Jail and Ross Island will cost extra.',
+      'Camera fee (still or movie).',
+      'Additional sightseeing charges or extra usage of vehicle.',
+      'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
+      'Everything not mentioned in the inclusions.',
+    ],
+    paymentPolicy:
+      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
+    paymentPolicyPoints: MALDIVES_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
+    cancellationPolicyPoints: MALDIVES_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: MALDIVES_PDF_VERIFICATION_NOTES,
+    importantInfo: MALDIVES_PDF_GENERAL_INFO,
+    seoTitle: 'Maldives 5Nights/ 6Days Trip | VK Travels',
+    seoDescription:
+      'Maldives 5Nights/ 6Days Trip with Beach Villa & Water Villa stay, seaplane/speedboat transfers, water sports, Male City excursion, island hopping, and dolphin watching.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Maldives 5Nights/ 6Days Trip package. Please share availability and quotation details.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrival at the Tropical Paradise',
+        placesCovered: 'Velana International Airport · Island Resort · Beach Villa',
+        activities: [
+          'Arrive at Velana International Airport in the Maldives and transfer to your resort by seaplane or speedboat.',
+          'Enjoy welcoming refreshments and snacks on arrival and settle into your beach villa.',
+          'After lunch, choose between relaxing at a spa or strolling along the beach.',
+          'Enjoy meals at a restaurant, resort evening entertainment, and overnight stay in the beach villa.',
+        ],
+        travelInfo: 'Seaplane or speedboat transfer from Velana International Airport',
+        meals: 'Welcome refreshments, Lunch & Dinner (arrival day breakfast excluded)',
+        overnight: 'Beach Villa',
+        theme: 'tropical-lagoon',
+        image: maldives5n6dReefFishImg,
+      },
+      {
+        day: 2,
+        title: 'A Day Full of Thrill',
+        placesCovered: 'Resort Lagoon · Water Sports & Beachside Bar',
+        activities: [
+          'Start with breakfast and enjoy resort water activities including snorkelling, kayaking, kitesurfing, and more.',
+          'Optional land activities include tennis, volleyball, and other resort sports.',
+          'Rest at your beach villa, unwind with a refreshing beverage at a beachside bar, enjoy dinner, and sleep in your beach villa.',
+        ],
+        travelInfo: 'Resort water & land activities',
+        meals: 'Breakfast & Dinner',
+        overnight: 'Beach Villa',
+        theme: 'tropical-lagoon',
+        image: maldivesLagoonVillasImg,
+      },
+      {
+        day: 3,
+        title: 'Explore Male City',
+        placesCovered: 'Speedboat to Male · Artificial Beach · National Museum · Local Markets · Water Villa',
+        activities: [
+          'After breakfast, take a speedboat to Male for a day exploring the city.',
+          'Visit Artificial beach, discover Maldives history at the National museum, shop in local markets, and try local food.',
+          'Return to the resort, unwind in your water villa or visit a spa (optional in-villa dinner setup available on request).',
+        ],
+        travelInfo: 'Speedboat transfers to/from Male',
+        meals: 'Breakfast & Dinner (in-villa setup on request)',
+        overnight: 'Water Villa',
+        theme: 'city-skyline',
+        image: maleMosqueWaterfrontImg,
+      },
+      {
+        day: 4,
+        title: 'Enjoy some great views',
+        placesCovered: 'Island Hopping · Local Islands · Water Villa',
+        activities: [
+          'Begin with a hearty breakfast and head out for island hopping.',
+          'Discover neighbouring islands, interact with locals, and sample regional specialties.',
+          'Return to your resort for dinner and overnight stay in your water villa.',
+        ],
+        travelInfo: 'Boat excursion for island hopping',
+        meals: 'Breakfast & Dinner',
+        overnight: 'Water Villa',
+        theme: 'coastal-palm',
+        image: maldives5n6dSunriseVillasImg,
+      },
+      {
+        day: 5,
+        title: 'Go dolphin or whale watching',
+        placesCovered: 'Morning Yoga / Meditation · Whale or Dolphin Watching · Water Villa',
+        activities: [
+          'Start with a peaceful yoga or meditation session surrounded by greenery and azure waters.',
+          'Eat breakfast and participate in a Whale or Dolphin watching excursion.',
+          'Return to your water villa to rest, enjoy a sumptuous meal, and stay overnight.',
+        ],
+        travelInfo: 'Ocean excursion for whale/dolphin watching',
+        meals: 'Breakfast & Meal',
+        overnight: 'Water Villa',
+        theme: 'tropical-lagoon',
+        image: maldivesSunsetDhoniImg,
+      },
+      {
+        day: 6,
+        title: 'Say bye to the Maldives',
+        placesCovered: 'Water Villa Sunrise · Airport Boat Transfer',
+        activities: [
+          'Get up early to enjoy sunrise views from your water villa.',
+          'Have a Maldivian breakfast and take a quick boat ride to the airport for departure.',
+        ],
+        travelInfo: 'Quick boat ride transfer to airport',
+        meals: 'Maldivian Breakfast',
+        overnight: 'Departure',
+        theme: 'tropical-lagoon',
+        image: maldives5n6dAerialAtollImg,
+      },
     ],
   },
   {
@@ -2979,6 +4249,8 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     overview:
       'Enjoy cosmopolitan Kuala Lumpur paired with cool misty mountain air at Genting Highlands and vibrant cultural stops.',
     priceNote: 'Price on enquiry — easily combinable with Singapore',
+    heroImage: gentingSkywayGondolaImg,
+    cardImage: malaysia3n4dKlTowersImg,
     scenicTheme: 'city-skyline',
     paletteSeed: 11,
     highlights: [
@@ -2994,11 +4266,488 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
     cancellationPolicy: 'Shared prior to confirmation.',
     days: [
-      { day: 1, title: 'KL Arrival & Evening Leisure', placesCovered: 'KLIA · Bukit Bintang', activities: ['Airport pickup & evening stroll near Petronas Towers'], travelInfo: 'Private/coach transfer', meals: 'As confirmed', overnight: 'Kuala Lumpur', theme: 'city-skyline' },
-      { day: 2, title: 'Batu Caves & Genting Highlands', placesCovered: 'Batu Caves · Awana SkyWay · Genting', activities: ['Visit Batu Caves & ride cable car up to Genting plateau'], travelInfo: 'Full-day tour', meals: 'Breakfast', overnight: 'Genting / Kuala Lumpur', theme: 'eastern-ghats' },
-      { day: 3, title: 'Kuala Lumpur City Highlights', placesCovered: 'Merdeka Square · King’s Palace · KL Tower', activities: ['Guided heritage & skyline tour'], travelInfo: 'City tour', meals: 'Breakfast', overnight: 'Kuala Lumpur', theme: 'city-skyline' },
-      { day: 4, title: 'Sunway Lagoon / Shopping Day', placesCovered: 'Central Market · Little India', activities: ['Free day for Sunway Lagoon or city markets'], travelInfo: 'Optional add-on', meals: 'Breakfast', overnight: 'Kuala Lumpur', theme: 'heritage-ruins' },
-      { day: 5, title: 'Putrajaya & Departure', placesCovered: 'Putrajaya · KLIA Airport', activities: ['En-route Putrajaya tour before airport drop'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'heritage-ruins' },
+      { day: 1, title: 'KL Arrival & Evening Leisure', placesCovered: 'KLIA · Bukit Bintang', activities: ['Airport pickup & evening stroll near Petronas Towers'], travelInfo: 'Private/coach transfer', meals: 'As confirmed', overnight: 'Kuala Lumpur', theme: 'city-skyline', image: malaysia3n4dKlTowersImg },
+      { day: 2, title: 'Batu Caves & Genting Highlands', placesCovered: 'Batu Caves · Awana SkyWay · Genting', activities: ['Visit Batu Caves & ride cable car up to Genting plateau'], travelInfo: 'Full-day tour', meals: 'Breakfast', overnight: 'Genting / Kuala Lumpur', theme: 'eastern-ghats', image: gentingSkywayGondolaImg },
+      { day: 3, title: 'Kuala Lumpur City Highlights', placesCovered: 'Merdeka Square · King’s Palace · KL Tower', activities: ['Guided heritage & skyline tour'], travelInfo: 'City tour', meals: 'Breakfast', overnight: 'Kuala Lumpur', theme: 'city-skyline', image: malaysia4n5dKlMosqueImg },
+      { day: 4, title: 'Sunway Lagoon / Shopping Day', placesCovered: 'Central Market · Little India', activities: ['Free day for Sunway Lagoon or city markets'], travelInfo: 'Optional add-on', meals: 'Breakfast', overnight: 'Kuala Lumpur', theme: 'heritage-ruins', image: malaysia3n4dTempleImg },
+      { day: 5, title: 'Putrajaya & Departure', placesCovered: 'Putrajaya · KLIA Airport', activities: ['En-route Putrajaya tour before airport drop'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'heritage-ruins', image: putrajayaPinkMosqueImg },
+    ],
+  },
+  {
+    slug: 'malaysia-trip-3n-4d',
+    title: 'Malaysia Trip 3Nights/4Days',
+    destinationName: 'Malaysia',
+    destinationSlug: 'malaysia',
+    scope: 'international',
+    collectionGroup: 'malaysia-escapes',
+    showHighlightsOnCard: true,
+    regionLabel: 'Malaysia · Kuala Lumpur, Genting & Sunway Lagoon',
+    durationLabel: '3 Nights / 4 Days',
+    nights: 3,
+    daysCount: 4,
+    categories: ['Family Holidays', 'Cultural Experiences', 'Adventure', 'Hill Stations'],
+    shortDescription:
+      'Kuala Lumpur Night City Tour (Chinatown, Sri Mahamariamman Temple, Independence Square & Petronas/KL Towers drive), Genting Highland cable car with Batu Caves, and a full day at Sunway Lagoon.',
+    overview:
+      'Discover Kuala Lumpur and Genting Highlands in 3 Nights / 4 Days, pairing an illuminated KL city night tour (Chinatown, Sri Mahamariamman Temple, Independence Square, Petronas & KL Towers) with a 6,000-foot Genting Highland cable car excursion, Batu Caves, and all five theme zones at Sunway Lagoon.',
+    priceNote:
+      'Price on enquiry — package cost and hotel names are not specified in the supplied itinerary and are confirmed directly by VK Travels.',
+    heroImage: malaysia3n4dKlTowersImg,
+    cardImage: malaysia3n4dKlTowersImg,
+    scenicTheme: 'city-skyline',
+    paletteSeed: 19,
+    accommodationSummary: 'Pre-booked hotel stay on double-sharing basis',
+    accommodationDetails: [
+      'Accommodation on double sharing basis at respective pre-booked hotels in Kuala Lumpur (Day 02 PDF notes both overnight stay at Genting Highland and an 1800 hrs return pick-up at First World Hotel lobby; Day 04 checks out from Kuala Lumpur).',
+      'Daily complimentary breakfast at Hotel (not included on day of arrival, per supplied policy) and Day 01 dinner as noted in the itinerary.',
+    ],
+    highlights: [
+      'Kuala Lumpur Night City Tour: Chinatown, 100+ year old Sri Mahamariamman Temple, Independence Square & Petronas/KL Towers drive',
+      'Genting Highland at 6,000 ft via cable car ride & Batu Caves visit on the way back (1800 hrs pick-up note at First World Hotel lobby)',
+      'Full-day Sunway Lagoon theme park access across Scream Park, Water Park, Extreme Park, Nickelodeon Lost Lagoon & Wildlife Park',
+      'Private AC vehicle transfers, entry permits/tickets per itinerary, daily breakfast & complimentary shopping drop',
+    ],
+    gallery: [
+      {
+        imageSrc: malaysia3n4dTempleImg,
+        title: 'Sri Mahamariamman Temple & Heritage Trail',
+        caption: 'Day 01 · Arrival in Kuala Lumpur and evening city night tour.',
+      },
+      {
+        imageSrc: gentingSkywayGondolaImg,
+        title: 'Kuala Lumpur Skyline & Petronas Twin Towers',
+        caption: 'Day 02 · Genting Highland excursion & Kuala Lumpur night skyline.',
+      },
+      {
+        imageSrc: malaysia3n4dBatuCavesImg,
+        title: 'Batu Caves & Subang Sightseeing',
+        caption: 'Day 03 · Batu Caves limestone shrine & Sunway Lagoon theme park day.',
+      },
+      {
+        imageSrc: putrajayaPinkMosqueImg,
+        title: 'Malaysian Peninsula Coastal Horizon',
+        caption: 'Day 04 · Departure transfer from Kuala Lumpur to the airport.',
+      },
+    ],
+    mealsAndStayNote:
+      'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast at Hotel (breakfast not included on day of arrival; dinner mentioned on Day 01).',
+    inclusions: MALAYSIA_PDF_INCLUSIONS,
+    exclusions: MALAYSIA_PDF_EXCLUSIONS,
+    paymentPolicy:
+      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
+    paymentPolicyPoints: MALAYSIA_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
+    cancellationPolicyPoints: MALAYSIA_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: [
+      ...MALAYSIA_PDF_VERIFICATION_NOTES,
+      'Day 02 overnight clarity: The 3N/4D PDF states "Enjoy the whole day at Genting Highland, come back for an overnight stay" alongside "Note: Return pick-up at 1800 hrs at First World Hotel lobby", and Day 04 concludes with checkout from Kuala Lumpur.',
+    ],
+    importantInfo: MALAYSIA_PDF_GENERAL_INFO,
+    seoTitle: 'Malaysia Trip 3Nights/4Days | VK Travels',
+    seoDescription:
+      'Malaysia Trip 3Nights/4Days featuring Kuala Lumpur Night City Tour, Genting Highland cable car with Batu Caves, and Sunway Lagoon.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Malaysia Trip 3Nights/4Days package. Please share availability and quotation details.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrival and Night City Tour',
+        placesCovered: 'Airport · Pre-booked Hotel · Chinatown · Sri Mahamariamman Temple · Independence Square · Petronas Tower & KL Towers',
+        activities: [
+          'Arrive at the airport, greet the representative, transfer to the pre-booked hotel, check in and freshen up.',
+          'Take a night tour of Kuala Lumpur city starting at Chinatown open market (hundreds of shops and food stalls).',
+          'Visit the sacred Sri Mahamariamman temple (believed to be more than 100 years old).',
+          'Click pictures at Independence Square and drive through the Petronas tower and KL Towers.',
+          'Return to the hotel for dinner and overnight rest.',
+        ],
+        travelInfo: 'Airport pickup & KL night city tour vehicle',
+        meals: 'Dinner (breakfast not included on day of arrival)',
+        overnight: 'Pre-booked Hotel, Kuala Lumpur',
+        theme: 'city-skyline',
+        image: malaysia3n4dTempleImg,
+      },
+      {
+        day: 2,
+        title: 'Kuala Lumpur: Genting Tour',
+        placesCovered: 'Genting Highland (6,000 ft) · Cable Car · First World Hotel Lobby · Batu Caves',
+        activities: [
+          'Wake up early and have breakfast.',
+          'Visit Genting Highland for the entire day (6,000 feet elevation, panoramic views, casinos, and resort complex), reached via cable car ride.',
+          'Note: Return pick-up at 1800 hrs at First World Hotel lobby.',
+          'Visit Batu Caves on the way back; overnight stay as per schedule.',
+        ],
+        travelInfo: 'Full-day excursion with cable car ride (1800 hrs return pick-up note)',
+        meals: 'Breakfast',
+        overnight: 'Genting Highland / Kuala Lumpur (per confirmation)',
+        theme: 'eastern-ghats',
+        image: gentingSkywayGondolaImg,
+      },
+      {
+        day: 3,
+        title: 'Kuala Lumpur: Sunway Lagoon',
+        placesCovered: 'Sunway Lagoon · Scream Park · Water Park · Extreme Park · Nickelodeon Lost Lagoon · Wildlife Park',
+        activities: [
+          'Wake up early and have breakfast at the hotel.',
+          'Spend a full day at Sunway Lagoon theme park in Kuala Lumpur exploring Scream Park, Water Park, Extreme Park, Nickelodeon Lost Lagoon, and Wildlife Park.',
+          'Return to the hotel after an exciting day.',
+        ],
+        travelInfo: 'Point-to-point Sunway Lagoon transfers',
+        meals: 'Breakfast',
+        overnight: 'Kuala Lumpur',
+        theme: 'city-skyline',
+        image: malaysia5n6dKlFountainImg,
+      },
+      {
+        day: 4,
+        title: 'Departure',
+        placesCovered: 'Kuala Lumpur Hotel · Airport',
+        activities: [
+          'Wake up early, have breakfast, and pack your bags.',
+          'Check out from the hotel in Kuala Lumpur and transfer to the airport for your flight back home.',
+        ],
+        travelInfo: 'Airport drop transfer',
+        meals: 'Breakfast',
+        overnight: 'Departure',
+        theme: 'coastal-palm',
+        image: putrajayaPinkMosqueImg,
+      },
+    ],
+  },
+  {
+    slug: 'malaysia-trip-4n-5d',
+    title: 'Malaysia Trip 4Nights/5Days',
+    destinationName: 'Malaysia',
+    destinationSlug: 'malaysia',
+    scope: 'international',
+    collectionGroup: 'malaysia-escapes',
+    showHighlightsOnCard: true,
+    regionLabel: 'Malaysia · Langkawi, Kuala Lumpur & Genting',
+    durationLabel: '4 Nights / 5 Days',
+    nights: 4,
+    daysCount: 5,
+    categories: ['Beach Holidays', 'Family Holidays', 'Hill Stations', 'Cultural Experiences'],
+    shortDescription:
+      'Langkawi island hopping (Pulau Singa Besar, Lake of the Pregnant Maiden & Beras Basah Island), domestic flight to Kuala Lumpur city attractions, and a Genting Highlands day trip with Batu Caves & Snow World.',
+    overview:
+      'Experience both island and city highlights on a 4 Nights / 5 Days Malaysia itinerary beginning with 2 days of beaches and three-island hopping in Langkawi, continuing by air (~1 hour) to Kuala Lumpur’s Petronas Towers, Chinatown, Aquaria KLCC & I-City options, and topped off with Batu Caves, a one-way cable car ride, and Snow World in Genting Highlands.',
+    priceNote:
+      'Price on enquiry — package cost, airfare inclusions, and hotel names are not specified in the supplied itinerary and are confirmed directly by VK Travels.',
+    heroImage: malaysia4n5dKlMosqueImg,
+    cardImage: malaysia4n5dLangkawiJettyImg,
+    scenicTheme: 'coastal-palm',
+    paletteSeed: 20,
+    accommodationSummary: 'Hotels in Langkawi & Kuala Lumpur (Double-sharing)',
+    accommodationDetails: [
+      'Accommodation on double sharing basis at respective hotels in Langkawi (Days 01–02) and Kuala Lumpur (Days 03–04).',
+      'Daily complimentary breakfast at Hotel (excluding arrival day per General Information).',
+    ],
+    highlights: [
+      'Langkawi boat island-hopping: Pulau Singa Besar eagle feeding, Pulau Dayang Bunting (Lake Guillemard) & Beras Basah Island',
+      'Kuala Lumpur leisure touring options: Petronas Twin Towers, Petaling Street, Aquaria KLCC, Petrosains Art Gallery, Lake Gardens & I-City',
+      'Genting Highlands day trip (~55.5 km / 1 hr): Batu Caves limestone temples, one-way cable car & Snow World (below -6°C)',
+      'Private AC transfers, entry tickets per itinerary, daily breakfast & complimentary shopping pick-up/drop',
+    ],
+    gallery: [
+      {
+        imageSrc: langkawiEagleSquareImg,
+        title: 'Malaysia Highlights Collage',
+        caption: 'Day 01 · Arrival in Langkawi with leisure & optional East Village/Underwater World.',
+      },
+      {
+        imageSrc: malaysia4n5dBeachUmbrellaImg,
+        title: 'Langkawi Island Hopping Shores',
+        caption: 'Day 02 · Pulau Singa Besar, Lake of the Pregnant Maiden & Beras Basah Island.',
+      },
+      {
+        imageSrc: malaysia4n5dKlMosqueImg,
+        title: 'Kuala Lumpur Skyline & Landmarks',
+        caption: 'Day 03 · Air transfer from Langkawi to Kuala Lumpur (~1 hour approx.).',
+      },
+      {
+        imageSrc: gentingSkywayGondolaImg,
+        title: 'Batu Caves Murugan Shrine & Steps',
+        caption: 'Day 04 · En route Batu Caves stop on the Genting Highlands day trip.',
+      },
+      {
+        imageSrc: malaysia4n5dLangkawiJettyImg,
+        title: 'Emerald Bay Timber Jetty',
+        caption: 'Day 05 · Departure transfer for your flight back to India.',
+      },
+    ],
+    mealsAndStayNote:
+      'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast at Hotel (not included on day of arrival per General Information).',
+    inclusions: MALAYSIA_PDF_INCLUSIONS,
+    exclusions: MALAYSIA_PDF_EXCLUSIONS,
+    paymentPolicy:
+      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
+    paymentPolicyPoints: MALAYSIA_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
+    cancellationPolicyPoints: MALAYSIA_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: [
+      ...MALAYSIA_PDF_VERIFICATION_NOTES,
+      'Day text & optional charges notes (4N/5D PDF): Day 01 refers to "your Langkawi 2 days 1 night trip" although Days 01–02 stay in Langkawi before flying to KL on Day 03 (where text also reads "Your Kuala Lumpur 3 days itinerary"); Day 01 notes Underwater World Langkawi & Elephant ride carry extra charges.',
+    ],
+    importantInfo: MALAYSIA_PDF_GENERAL_INFO,
+    seoTitle: 'Malaysia Trip 4Nights/5Days | VK Travels',
+    seoDescription:
+      'Malaysia Trip 4Nights/5Days covering Langkawi island hopping, Kuala Lumpur skyline attractions, Batu Caves, Genting one-way cable car & Snow World.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Malaysia Trip 4Nights/5Days (Langkawi & Kuala Lumpur) package. Please share availability and quotation details.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrival in Langkawi and Relax',
+        placesCovered: 'Langkawi International Airport · Underwater World Langkawi (Optional) · East Village',
+        activities: [
+          'Land at Langkawi International airport; meet agent’s representative and transfer to the hotel.',
+          'Complete check-in formalities and freshen up.',
+          'Remainder of the day is at leisure: choose to visit Underwater World Langkawi, ride on elephants (charges extra), or go shopping in East Village.',
+          'Return to the hotel for a restful night.',
+        ],
+        travelInfo: 'Langkawi airport pickup & hotel transfer',
+        meals: 'Breakfast not included on day of arrival',
+        overnight: 'Langkawi Hotel',
+        theme: 'coastal-palm',
+        image: langkawiEagleSquareImg,
+      },
+      {
+        day: 2,
+        title: 'Island Hopping',
+        placesCovered: 'Pulau Singa Besar (Giant Lion Island) · Pulau Dayang Bunting (Lake Guillemard) · Beras Basah Island',
+        activities: [
+          'Hearty morning meal before heading out for Langkawi island hopping by speedboat.',
+          'Visit Pulau Singa Besar (rock formations, beaches, mangroves) and watch soaring eagles descend for feeding.',
+          'Continue to Pulau Dayang Bunting (Lake of the Pregnant Maiden / Lake Guillemard), the second largest island in Langkawi’s cluster.',
+          'Conclude at Beras Basah Island (Wet Rice Island) for crystal clear water, soft sand, and panoramic views before returning to the hotel.',
+        ],
+        travelInfo: 'Speedboat island hopping tour',
+        meals: 'Breakfast',
+        overnight: 'Langkawi Hotel',
+        theme: 'tropical-lagoon',
+        image: malaysia4n5dBeachUmbrellaImg,
+      },
+      {
+        day: 3,
+        title: 'Visit to the Capital City',
+        placesCovered: 'Langkawi · Kuala Lumpur · Petronas Twin Towers · Petaling Street · Aquaria KLCC · Petrosains · Sultan Abdul Samad · Lake Gardens · I-City',
+        activities: [
+          'Have breakfast, check out from the Langkawi hotel, and transfer by air to Kuala Lumpur (approx. 1 hour flight time).',
+          'Meet representative on arrival, transfer to the KL hotel, register and unwind.',
+          'Explore at leisure: options include Petronas Twin Towers, Petaling Street market in Chinatown, indoor Aquaria KLCC (oceanarium), Petrosains Art Gallery, Sultan Abdul Samad Building, Lake Gardens, and I-City in Shah Alam.',
+        ],
+        travelInfo: 'Air transfer Langkawi to Kuala Lumpur (~1 hr approx.) & hotel transfer',
+        meals: 'Breakfast',
+        overnight: 'Kuala Lumpur Hotel',
+        theme: 'city-skyline',
+        image: malaysia4n5dKlMosqueImg,
+      },
+      {
+        day: 4,
+        title: 'Day Trip to Genting Highlands',
+        placesCovered: 'Batu Caves · Genting Highlands · One-way Cable Car · Snow World',
+        activities: [
+          'Enjoy breakfast before transferring from Kuala Lumpur to Genting Highlands (~55.5 km / approx. 1 hour).',
+          'En route halt to visit Batu Caves, the limestone outcrop home to caves and cave temples.',
+          'Experience a one-way cable car ride sliding thousands of feet above the ground.',
+          'Visit Snow World for a snow carnival experience in temperatures below -6 degrees before returning to Kuala Lumpur.',
+        ],
+        travelInfo: 'Approx. 55.5 km (1 hr) road transfer + one-way cable car',
+        meals: 'Breakfast',
+        overnight: 'Kuala Lumpur Hotel',
+        theme: 'eastern-ghats',
+        image: gentingSkywayGondolaImg,
+      },
+      {
+        day: 5,
+        title: 'The Tour Concludes',
+        placesCovered: 'Kuala Lumpur Hotel · Airport',
+        activities: [
+          'Relish breakfast and complete hotel check-out formalities.',
+          'Transfer to the airport to board your flight back to India.',
+        ],
+        travelInfo: 'Airport departure transfer',
+        meals: 'Breakfast',
+        overnight: 'Departure',
+        theme: 'coastal-palm',
+        image: malaysia4n5dLangkawiJettyImg,
+      },
+    ],
+  },
+  {
+    slug: 'malaysia-trip-5n-6d',
+    title: 'Malaysia Trip 5Nights/6Days',
+    destinationName: 'Malaysia',
+    destinationSlug: 'malaysia',
+    scope: 'international',
+    collectionGroup: 'malaysia-escapes',
+    showHighlightsOnCard: true,
+    regionLabel: 'Malaysia · Kuala Lumpur, Genting & Langkawi',
+    durationLabel: '5 Nights / 6 Days',
+    nights: 5,
+    daysCount: 6,
+    categories: ['Family Holidays', 'Beach Holidays', 'Hill Stations', 'Adventure'],
+    shortDescription:
+      'Kuala Lumpur arrival, Batu Caves & Genting Highland excursion, domestic flight to Langkawi with 3-island boat hopping, Eagle Square, and Langkawi Sky Bridge.',
+    overview:
+      'Explore Malaysia over 5 Nights / 6 Days combining Kuala Lumpur leisure, the limestone cave temples of Batu Caves in Gombak, Genting Highland entertainment and adventure sports, a flight to tropical Langkawi for boat island hopping (Pulau Singa Besar, Pulau Dayang Bunting & Pulau Beras Basah), and Langkawi City’s Eagle Square and Langkawi Sky Bridge.',
+    priceNote:
+      'Price on enquiry — package cost, flight tickets, and hotel names are not specified in the supplied itinerary and are confirmed directly by VK Travels.',
+    heroImage: gentingSkywayGondolaImg,
+    cardImage: langkawiEagleSquareImg,
+    scenicTheme: 'coastal-palm',
+    paletteSeed: 21,
+    accommodationSummary: 'Hotels in Kuala Lumpur & Langkawi (Double-sharing)',
+    accommodationDetails: [
+      'Accommodation on double sharing basis at respective hotels in mainland Malaysia / Kuala Lumpur (Days 01–02) and Langkawi (Days 03–05).',
+      'Daily complimentary breakfast at Hotel (arrival day excluded) and dinner on Day 03 in Langkawi as stated in itinerary.',
+    ],
+    highlights: [
+      'Batu Caves in Gombak, Selangor (limestone caves & Cave Temples) paired with Genting Highland entertainment & adventure sports',
+      'Flight from Kuala Lumpur to Langkawi & boat island-hopping tour: Pulau Singa Besar, Pulau Dayang Bunting & Pulau Beras Basah',
+      'Langkawi City sightseeing: Eagle Square & iconic panoramic Langkawi Sky Bridge',
+      'Private AC transfers, entry tickets/boat fares per itinerary, daily breakfast & complimentary shopping pick-up/drop',
+    ],
+    gallery: [
+      {
+        imageSrc: malaysia5n6dKlTowersImg,
+        title: 'Kuala Lumpur Illuminated Cityscape',
+        caption: 'Day 01 · Arrival in Malaysia and independent local exploration.',
+      },
+      {
+        imageSrc: gentingSkywayGondolaImg,
+        title: 'Genting Highlands & Awana SkyWay',
+        caption: 'Day 02 · Batu Caves in Gombak & Genting Highland adventure.',
+      },
+      {
+        imageSrc: langkawiEagleSquareImg,
+        title: 'Langkawi Eagle Square Waterfront',
+        caption: 'Day 03 · Flight to Langkawi and island arrival.',
+      },
+      {
+        imageSrc: malaysia5n6dLangkawiPierImg,
+        title: 'Langkawi Turquoise Waters & Island Jetty',
+        caption: 'Day 04 · Boat island-hopping tour across three islands.',
+      },
+      {
+        imageSrc: malaysia5n6dSkyBridgeImg,
+        title: 'Langkawi Sky Bridge Mountain Curve',
+        caption: 'Day 05 · Langkawi City tour featuring Eagle Square & Sky Bridge.',
+      },
+      {
+        imageSrc: malaysia4n5dLangkawiJettyImg,
+        title: 'Langkawi Coastal Jetty Farewell',
+        caption: 'Day 06 · Breakfast & airport transfer for departure.',
+      },
+    ],
+    mealsAndStayNote:
+      'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast at Hotel (arrival day breakfast excluded; dinner noted on Day 03 at Langkawi hotel).',
+    inclusions: MALAYSIA_PDF_INCLUSIONS,
+    exclusions: MALAYSIA_PDF_EXCLUSIONS,
+    paymentPolicy:
+      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
+    paymentPolicyPoints: MALAYSIA_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
+    cancellationPolicyPoints: MALAYSIA_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: MALAYSIA_PDF_VERIFICATION_NOTES,
+    importantInfo: MALAYSIA_PDF_GENERAL_INFO,
+    seoTitle: 'Malaysia Trip 5Nights/6Days | VK Travels',
+    seoDescription:
+      'Malaysia Trip 5Nights/6Days featuring Batu Caves, Genting Highland, Langkawi boat island hopping, Eagle Square, and Langkawi Sky Bridge.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Malaysia Trip 5Nights/6Days package. Please share availability and quotation details.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrival in Malaysia',
+        placesCovered: 'Malaysian Airport · Hotel · Local Cuisine & Shopping',
+        activities: [
+          'Arrive at the Malaysian Airport where agents greet and escort you to the hotel.',
+          'Check in, freshen up, and explore Malaysia at your own pace—tour around the hotel, sample local cuisine, or shop.',
+          'Return to the hotel for a relaxing overnight stay.',
+        ],
+        travelInfo: 'Airport pickup & hotel escort',
+        meals: 'Breakfast not included on day of arrival',
+        overnight: 'Malaysia Hotel (Kuala Lumpur region)',
+        theme: 'city-skyline',
+        image: malaysia5n6dKlTowersImg,
+      },
+      {
+        day: 2,
+        title: 'Explore Batu Caves and Genting Highland Today',
+        placesCovered: 'Batu Caves (Gombak, Selangor) · Cave Temples · Genting Highland',
+        activities: [
+          'Enjoy breakfast at the hotel.',
+          'Proceed to the Batu Caves in Gombak, Selangor to explore the limestone caves and crafted Cave Temples.',
+          'Continue to Genting Highland for entertainment options and adventure sports before returning to your hotel.',
+        ],
+        travelInfo: 'Private vehicle excursion',
+        meals: 'Breakfast',
+        overnight: 'Malaysia Hotel',
+        theme: 'eastern-ghats',
+        image: malaysia5n6dBatuCavesImg,
+      },
+      {
+        day: 3,
+        title: 'Fly off to Langkawi today',
+        placesCovered: 'Airport Transfer · Domestic Flight · Langkawi Hotel',
+        activities: [
+          'Have breakfast at the hotel and complete check-out formalities.',
+          'Agents smoothly transfer you to the airport to board your flight to Langkawi.',
+          'On arrival in Langkawi, escort to your hotel, relax, and enjoy dinner at the hotel.',
+        ],
+        travelInfo: 'Airport transfer & flight to Langkawi',
+        meals: 'Breakfast & Dinner',
+        overnight: 'Langkawi Hotel',
+        theme: 'coastal-palm',
+        image: langkawiEagleSquareImg,
+      },
+      {
+        day: 4,
+        title: 'Travel through Langkawi today',
+        placesCovered: 'Pulau Singa Besar · Pulau Dayang Bunting · Pulau Beras Basah',
+        activities: [
+          'After breakfast, embark on an island-hopping boat tour of Langkawi.',
+          'Cover three spots in total: Pulau Singa Besar, Pulau Dayang Bunting, and Pulau Beras Basah.',
+          'Enjoy watersports or relax on the beaches before returning to the hotel.',
+        ],
+        travelInfo: 'Boat island-hopping tour',
+        meals: 'Breakfast',
+        overnight: 'Langkawi Hotel',
+        theme: 'tropical-lagoon',
+        image: malaysia5n6dLangkawiPierImg,
+      },
+      {
+        day: 5,
+        title: 'Explore the Gems of Langkawi today',
+        placesCovered: 'Langkawi City · Eagle Square · Langkawi Sky Bridge',
+        activities: [
+          'After breakfast at the hotel, set out on a tour of Langkawi City.',
+          'Enjoy sightseeing at Eagle Square followed by a visit to the Langkawi Sky Bridge.',
+          'Return to the hotel for your final overnight stay.',
+        ],
+        travelInfo: 'Langkawi sightseeing vehicle',
+        meals: 'Breakfast',
+        overnight: 'Langkawi Hotel',
+        theme: 'eastern-ghats',
+        image: malaysia5n6dSkyBridgeImg,
+      },
+      {
+        day: 6,
+        title: 'Departure',
+        placesCovered: 'Langkawi Hotel · Airport',
+        activities: [
+          'Feast on breakfast and complete hotel check-out.',
+          'Smooth airport transfer to board your flight back home.',
+        ],
+        travelInfo: 'Airport departure transfer',
+        meals: 'Breakfast',
+        overnight: 'Departure',
+        theme: 'coastal-palm',
+        image: malaysia4n5dLangkawiJettyImg,
+      },
     ],
   },
   {

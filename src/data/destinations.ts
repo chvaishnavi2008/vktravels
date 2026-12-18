@@ -8,6 +8,19 @@ import vietnamNinhBinhImg from '../assets/images/vietnam_ninhbinh_card_179743325
 import europeHeroImg from '../assets/images/europe_alps_hero_1797433249817.jpg';
 import europeParisImg from '../assets/images/europe_paris_card_1797433252597.jpg';
 import europeVeniceImg from '../assets/images/europe_venice_card_1797433251321.jpg';
+import maldivesLagoonVillasImg from '../assets/images/maldives_lagoon_villas_1797522082344.jpg';
+import maldivesSunsetDhoniImg from '../assets/images/maldives_sunset_dhoni_1797522082276.jpg';
+import maldivesWaterVillaImg from '../assets/images/maldives_pdf_4n5d_day1_coconuts.jpg';
+import maldivesReefFishImg from '../assets/images/maldives_pdf_5n6d_day4_twilightpool.jpg';
+import malaysiaKlFountainImg from '../assets/images/malaysia_pdf_5n6d_img4.jpg';
+import malaysiaKlTowersImg from '../assets/images/malaysia_pdf_3n4d_img2.jpg';
+import malaysiaBatuCavesImg from '../assets/images/malaysia_pdf_4n5d_img4.jpg';
+import gentingSkywayGondolaImg from '../assets/images/genting_skyway_gondola_1797522083107.jpg';
+import putrajayaPinkMosqueImg from '../assets/images/putrajaya_pink_mosque_1797522082897.jpg';
+import baliUluwatuSunsetImg from '../assets/images/bali_uluwatu_temple_sunset_1797526000982.jpg';
+import baliTanahLotSunsetImg from '../assets/images/bali_tanah_lot_sunset_1797526002651.jpg';
+import bali3n4dRiceTerracesImg from '../assets/images/bali_pdf_3n4d_rice_terraces.jpg';
+import bali5n6dKelingkingBeachImg from '../assets/images/bali_pdf_5n6d_kelingking_beach.jpg';
 
 export interface StateDirectoryGroup {
   state: string;
@@ -790,10 +803,10 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     indicativeBudgetInr: '₹36,000 – ₹72,000 per person excluding flights (indicative estimate, subject to confirmation)',
     categories: ['Honeymoon', 'Beach Holidays', 'Cultural Experiences', 'Adventure'],
     attractions: [
-      { name: 'Uluwatu Cliff Temple', location: 'South Bali', description: '11th-century sea temple perched 70 metres above crashing Indian Ocean waves with sunset Kecak performances.', theme: 'island-cliff' },
-      { name: 'Tegalalang Rice Terraces', location: 'Ubud', description: 'Emerald stepped paddies sculpted across lush coconut valleys using traditional subak irrigation.', theme: 'tea-gardens' },
-      { name: 'Tanah Lot Sea Shrine', location: 'Tabanan Coast', description: 'Iconic offshore rock temple framed by dramatic sunset surf.', theme: 'coastal-palm' },
-      { name: 'Nusa Penida Kelingking Cliff', location: 'Nusa Penida Island', description: 'Soaring limestone headlands overlooking vivid turquoise coves.', theme: 'tropical-lagoon' },
+      { name: 'Uluwatu Cliff Temple', location: 'South Bali', description: '11th-century sea temple perched 70 metres above crashing Indian Ocean waves with sunset Kecak performances.', theme: 'island-cliff', image: baliUluwatuSunsetImg },
+      { name: 'Tegalalang Rice Terraces', location: 'Ubud', description: 'Emerald stepped paddies sculpted across lush coconut valleys using traditional subak irrigation.', theme: 'tea-gardens', image: bali3n4dRiceTerracesImg },
+      { name: 'Tanah Lot Sea Shrine', location: 'Tabanan Coast', description: 'Iconic offshore rock temple framed by dramatic sunset surf.', theme: 'coastal-palm', image: baliTanahLotSunsetImg },
+      { name: 'Nusa Penida Kelingking Cliff', location: 'Nusa Penida Island', description: 'Soaring limestone headlands overlooking vivid turquoise coves.', theme: 'tropical-lagoon', image: bali5n6dKelingkingBeachImg },
     ],
     thingsToDo: [
       { title: 'Kintamani Volcano & Coffee Tasting', category: 'Sightseeing', detail: 'Enjoy panoramic views of Mount Batur caldera alongside Luwak and spiced Balinese coffee.' },
@@ -1035,6 +1048,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     country: 'Maldives',
     scope: 'international',
     featured: true,
+    heroImage: maldivesLagoonVillasImg,
     scenicTheme: 'tropical-lagoon',
     paletteSeed: 10,
     tagline: 'Turquoise coral atolls, overwater timber villas, bioluminescent shores, and serene lagoon calm.',
@@ -1045,10 +1059,10 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     indicativeBudgetInr: '₹55,000 – ₹1,45,000 per person excluding flights (indicative estimate, subject to confirmation)',
     categories: ['Honeymoon', 'Beach Holidays', 'Cruise Holidays'],
     attractions: [
-      { name: 'Overwater & Beach Island Resorts', location: 'North & South Malé Atolls', description: 'Direct lagoon deck access surrounded by thriving house reefs and gentle rays.', theme: 'tropical-lagoon' },
-      { name: 'Sandbank Private Picnic Lagoons', location: 'Outer Reefs', description: 'Tidal white-sand islets encircled 360 degrees by clear turquoise waters.', theme: 'coastal-palm' },
-      { name: 'Banana Reef & Coral Gardens', location: 'North Malé Atoll', description: 'Vibrant snorkelling and beginner diving sites rich in parrotfish and sea turtles.', theme: 'tropical-lagoon' },
-      { name: 'Sunset Dolphin Cruise', location: 'Open Atoll Channels', description: 'Evening dhoni sail watching spinner dolphins glide across golden horizon swells.', theme: 'island-cliff' },
+      { name: 'Overwater & Beach Island Resorts', location: 'North & South Malé Atolls', description: 'Direct lagoon deck access surrounded by thriving house reefs and gentle rays.', theme: 'tropical-lagoon', image: maldivesWaterVillaImg },
+      { name: 'Sandbank Private Picnic Lagoons', location: 'Outer Reefs', description: 'Tidal white-sand islets encircled 360 degrees by clear turquoise waters.', theme: 'coastal-palm', image: maldivesLagoonVillasImg },
+      { name: 'Banana Reef & Coral Gardens', location: 'North Malé Atoll', description: 'Vibrant snorkelling and beginner diving sites rich in parrotfish and sea turtles.', theme: 'tropical-lagoon', image: maldivesReefFishImg },
+      { name: 'Sunset Dolphin Cruise', location: 'Open Atoll Channels', description: 'Evening dhoni sail watching spinner dolphins glide across golden horizon swells.', theme: 'island-cliff', image: maldivesSunsetDhoniImg },
     ],
     thingsToDo: [
       { title: 'House Reef Snorkelling', category: 'Adventure', detail: 'Swim directly off lagoon steps over living coral gardens.' },
@@ -1071,6 +1085,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     country: 'Malaysia',
     scope: 'international',
     featured: true,
+    heroImage: malaysiaKlFountainImg,
     scenicTheme: 'city-skyline',
     paletteSeed: 11,
     tagline: 'Petronas twin towers, Batu Caves limestone steps, misty Genting highlands, and Penang heritage.',
@@ -1081,10 +1096,10 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     indicativeBudgetInr: '₹32,000 – ₹62,000 per person excluding flights (indicative estimate, subject to confirmation)',
     categories: ['Family Holidays', 'Cultural Experiences', 'Hill Stations'],
     attractions: [
-      { name: 'Petronas Twin Towers & KLCC', location: 'Kuala Lumpur', description: 'Iconic steel-and-glass spires framed by landscaped city parklands and skybridge vistas.', theme: 'city-skyline' },
-      { name: 'Batu Caves Murugan Shrine', location: 'Gombak', description: '272 vibrant steps ascending into soaring cathedral-like limestone caverns.', theme: 'temple-gopuram' },
-      { name: 'Genting Highlands & Awana SkyWay', location: 'Pahang Hills', description: 'Cool mountain-top resort complex reached via glass-floor rainforest cable car.', theme: 'eastern-ghats' },
-      { name: 'Putrajaya Pink Mosque & Lake', location: 'Putrajaya', description: 'Graceful lakeside boulevard architecture between airport and central KL.', theme: 'heritage-ruins' },
+      { name: 'Petronas Twin Towers & KLCC', location: 'Kuala Lumpur', description: 'Iconic steel-and-glass spires framed by landscaped city parklands and skybridge vistas.', theme: 'city-skyline', image: malaysiaKlTowersImg },
+      { name: 'Batu Caves Murugan Shrine', location: 'Gombak', description: '272 vibrant steps ascending into soaring cathedral-like limestone caverns.', theme: 'temple-gopuram', image: malaysiaBatuCavesImg },
+      { name: 'Genting Highlands & Awana SkyWay', location: 'Pahang Hills', description: 'Cool mountain-top resort complex reached via glass-floor rainforest cable car.', theme: 'eastern-ghats', image: gentingSkywayGondolaImg },
+      { name: 'Putrajaya Pink Mosque & Lake', location: 'Putrajaya', description: 'Graceful lakeside boulevard architecture between airport and central KL.', theme: 'heritage-ruins', image: putrajayaPinkMosqueImg },
     ],
     thingsToDo: [
       { title: 'Awana SkyWay Cable Car Ride', category: 'Hill Stations', detail: 'Glide above 130-million-year-old rainforest canopies up to Genting Highlands.' },

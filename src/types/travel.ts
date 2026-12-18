@@ -115,7 +115,13 @@ export interface HolidayPackage {
   mealsAndStayNote: string;
   accommodationSummary?: string;
   accommodationDetails?: string[];
-  collectionGroup?: 'kerala-family-gateway' | 'south-india-getaways';
+  collectionGroup?:
+    | 'kerala-family-gateway'
+    | 'south-india-getaways'
+    | 'maldives-escapes'
+    | 'malaysia-escapes'
+    | 'bali-escapes';
+  showHighlightsOnCard?: boolean;
   seasonalNote?: string;
   verificationNotes?: string[];
   houseboatExperience?: {

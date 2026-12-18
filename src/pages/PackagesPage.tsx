@@ -73,6 +73,21 @@ export const PackagesPage: React.FC = () => {
     (p) => !p.collectionGroup
   );
   const internationalPackages = filtered.filter((p) => p.scope === 'international');
+  const baliPackages = internationalPackages.filter(
+    (p) => p.destinationSlug === 'bali'
+  );
+  const malaysiaPackages = internationalPackages.filter(
+    (p) => p.destinationSlug === 'malaysia'
+  );
+  const maldivesPackages = internationalPackages.filter(
+    (p) => p.destinationSlug === 'maldives'
+  );
+  const otherInternationalPackages = internationalPackages.filter(
+    (p) =>
+      p.destinationSlug !== 'maldives' &&
+      p.destinationSlug !== 'malaysia' &&
+      p.destinationSlug !== 'bali'
+  );
   const filteredInternationalDestinations = useMemo(() => {
     const q = query.trim().toLowerCase();
     return INTERNATIONAL_DESTINATIONS.filter((dest) => {
@@ -126,6 +141,19 @@ export const PackagesPage: React.FC = () => {
           <p className="mt-2 text-xs leading-relaxed text-[#54526D]">
             {pkg.shortDescription}
           </p>
+          {pkg.showHighlightsOnCard && pkg.highlights.length > 0 && (
+            <ul className="mt-2.5 space-y-1 border-t border-[#35245F]/8 pt-2.5 text-[11px] leading-snug text-[#25243A]">
+              {pkg.highlights.slice(0, 3).map((hl) => (
+                <li key={hl} className="flex items-start gap-1.5">
+                  <span
+                    className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-[#087EAA]"
+                    aria-hidden="true"
+                  />
+                  <span className="line-clamp-2">{hl}</span>
+                </li>
+              ))}
+            </ul>
+          )}
           {pkg.accommodationSummary && (
             <p className="mt-2 text-[11px] font-semibold text-[#35245F]">
               Stay: {pkg.accommodationSummary}
@@ -136,7 +164,13 @@ export const PackagesPage: React.FC = () => {
           </p>
         </div>
 
-        <div className="mt-5 grid grid-cols-2 gap-2.5 border-t border-[#35245F]/10 pt-4">
+        <div
+          className={`mt-5 grid gap-2 border-t border-[#35245F]/10 pt-4 ${
+            pkg.showHighlightsOnCard
+              ? 'grid-cols-1 xl:grid-cols-[1fr_1.45fr]'
+              : 'grid-cols-2 gap-2.5'
+          }`}
+        >
           <Link
             to={`/packages/${pkg.slug}`}
             className="inline-flex min-h-[42px] items-center justify-center rounded-md bg-[#35245F] px-3 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 hover:bg-[#087EAA] transition-colors"
@@ -153,8 +187,8 @@ export const PackagesPage: React.FC = () => {
             rel="noopener noreferrer"
             className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-md btn-whatsapp px-3 py-2 text-xs font-semibold text-[#FFFFFF] whitespace-nowrap shrink-0"
           >
-            <MessageCircle className="h-3.5 w-3.5 text-[#FFFFFF]" aria-hidden="true" />
-            <span>WhatsApp</span>
+            <MessageCircle className="h-3.5 w-3.5 shrink-0 text-[#FFFFFF]" aria-hidden="true" />
+            <span>{pkg.showHighlightsOnCard ? 'Enquire on WhatsApp' : 'WhatsApp'}</span>
           </a>
         </div>
       </div>
@@ -410,15 +444,84 @@ export const PackagesPage: React.FC = () => {
               </h3>
             </div>
 
-            {internationalPackages.length > 0 ? (
-              <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-                {internationalPackages.map(renderPackageCard)}
+            {/* Bali Section under International Packages */}
+            {baliPackages.length > 0 && (
+              <div
+                id="bali-international-packages"
+                className="mt-8 overflow-hidden rounded-2xl border border-[#35245F]/15 bg-white shadow-[0_14px_38px_rgba(53,36,95,0.08)]"
+              >
+                <div className="bg-gradient-to-r from-[#241843] via-[#35245F] to-[#066287] px-6 py-7 sm:px-8">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#E8D9A8]">
+                    Indonesia · Island of the Gods · Bali Collection
+                  </p>
+                  <h4 className="hero-text-shadow mt-1.5 font-display text-3xl font-semibold text-white sm:text-4xl">
+                    <span className="hero-gold-accent">Bali</span> Holiday Packages ({baliPackages.length})
+                  </h4>
+                  <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/88">
+                    Explore our 3N/4D, 4N/5D, 5N/6D, and 6N/7D Bali itineraries spanning Ubud artisan villages, Kintamani volcano vistas, Nusa Dua, Seminyak pool cottages, East Bali heritage temples, and Nusa Penida coastal coves.
+                  </p>
+                </div>
+                <div className="grid gap-6 p-6 md:grid-cols-2 lg:grid-cols-3 sm:p-7">
+                  {baliPackages.map(renderPackageCard)}
+                </div>
               </div>
-            ) : (
+            )}
+
+            {/* Malaysia Section under International Packages */}
+            {malaysiaPackages.length > 0 && (
+              <div
+                id="malaysia-international-packages"
+                className="mt-8 overflow-hidden rounded-2xl border border-[#35245F]/15 bg-white shadow-[0_14px_38px_rgba(53,36,95,0.08)]"
+              >
+                <div className="bg-gradient-to-r from-[#241843] via-[#35245F] to-[#066287] px-6 py-7 sm:px-8">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#E8D9A8]">
+                    South-East Asia · Malaysia Collection
+                  </p>
+                  <h4 className="hero-text-shadow mt-1.5 font-display text-3xl font-semibold text-white sm:text-4xl">
+                    <span className="hero-gold-accent">Malaysia</span> Holiday Packages ({malaysiaPackages.length})
+                  </h4>
+                  <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/88">
+                    Discover Kuala Lumpur night tours, Batu Caves, Genting Highlands, Sunway Lagoon, and Langkawi island-hopping &amp; Sky Bridge itineraries across 3N/4D, 4N/5D, and 5N/6D durations.
+                  </p>
+                </div>
+                <div className="grid gap-6 p-6 md:grid-cols-2 lg:grid-cols-3 sm:p-7">
+                  {malaysiaPackages.map(renderPackageCard)}
+                </div>
+              </div>
+            )}
+
+            {/* Maldives Section under International Packages */}
+            {maldivesPackages.length > 0 && (
+              <div
+                id="maldives-international-packages"
+                className="mt-8 overflow-hidden rounded-2xl border border-[#35245F]/15 bg-white shadow-[0_14px_38px_rgba(53,36,95,0.08)]"
+              >
+                <div className="bg-gradient-to-r from-[#241843] via-[#35245F] to-[#066287] px-6 py-7 sm:px-8">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#E8D9A8]">
+                    Indian Ocean · Maldives Collection
+                  </p>
+                  <h4 className="hero-text-shadow mt-1.5 font-display text-3xl font-semibold text-white sm:text-4xl">
+                    <span className="hero-gold-accent">Maldives</span> Holiday Packages ({maldivesPackages.length})
+                  </h4>
+                  <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/88">
+                    Explore our coral atoll island getaways, family beach &amp; submarine holidays, and Beach Villa &amp; Water Villa stays across 3N/4D, 4N/5D, and 5N/6D itineraries.
+                  </p>
+                </div>
+                <div className="grid gap-6 p-6 md:grid-cols-2 lg:grid-cols-3 sm:p-7">
+                  {maldivesPackages.map(renderPackageCard)}
+                </div>
+              </div>
+            )}
+
+            {otherInternationalPackages.length > 0 ? (
+              <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {otherInternationalPackages.map(renderPackageCard)}
+              </div>
+            ) : internationalPackages.length === 0 ? (
               <p className="mt-6 text-sm text-[#54526D]">
                 No international packages match your selected filters.
               </p>
-            )}
+            ) : null}
           </section>
         )}
       </div>
