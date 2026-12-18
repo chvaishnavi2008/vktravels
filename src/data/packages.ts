@@ -78,6 +78,19 @@ import baliKintamaniBaturImg from '../assets/images/bali_kintamani_batur_vista_1
 import baliSafariMarineImg from '../assets/images/bali_safari_marine_park_1797526003462.jpg';
 import baliTanjungBenoaImg from '../assets/images/bali_tanjung_benoa_watersports_1797526002818.jpg';
 import baliSeminyakPoolVillaImg from '../assets/images/bali_seminyak_pool_cruise_villa_1797526003932.jpg';
+import sg4n5dNightSafariImg from '../assets/images/singapore_night_safari_1797581071728.jpg';
+import sg4n5dMarinaBayImg from '../assets/images/singapore_merlion_park_1797581072511.jpg';
+import sg4n5dCableCarImg from '../assets/images/singapore_cable_car_1797581074011.jpg';
+import sgCruiseTopDeckDuskImg from '../assets/images/singapore_pdf_cruise_2.jpg';
+import sgCruisePoolStageImg from '../assets/images/singapore_pdf_cruise_3.jpg';
+import sgGardensSupertreesImg from '../assets/images/singapore_gardens_supertrees_1797572201896.jpg';
+import sgUniversalStudiosImg from '../assets/images/singapore_universal_studios_1797572201408.jpg';
+import sgGentingCruiseImg from '../assets/images/singapore_genting_cruise_1797572202903.jpg';
+import sgPhuketCoastImg from '../assets/images/singapore_phuket_coast_1797572202129.jpg';
+import sgMarinaBaySandsPoolImg from '../assets/images/marina_bay_sands_1797572203819.jpg';
+import sgJewelChangiImg from '../assets/images/singapore_jewel_changi_1797572201607.jpg';
+import sgBirdParadiseImg from '../assets/images/singapore_bird_paradise_1797581070860.jpg';
+import sgOrchidGardenImg from '../assets/images/singapore_orchid_garden_1797581073268.jpg';
 
 const BALI_PDF_BASE_INCLUSIONS = [
   'Private AC Vehicle for pickup and drop at all destinations.',
@@ -2454,6 +2467,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Ideal for quick international breaks from Chennai or Bengaluru, packing Singapore’s signature skyline, Sentosa entertainment, and Mandai Night Safari into four well-paced days.',
     priceNote: 'Price on enquiry — excludes international flights & visa unless opted',
     heroImage: '/src/assets/images/dest_singapore_skyline_1797001240527.jpg',
+    cardImage: '/src/assets/images/dest_singapore_skyline_1797001240527.jpg',
     scenicTheme: 'city-skyline',
     paletteSeed: 6,
     highlights: [
@@ -2481,6 +2495,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'As per package confirmation',
         overnight: 'Singapore',
         theme: 'city-skyline',
+        image: sg4n5dNightSafariImg,
       },
       {
         day: 2,
@@ -2491,6 +2506,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Breakfast if hotel-inclusive',
         overnight: 'Singapore',
         theme: 'tropical-lagoon',
+        image: sg4n5dCableCarImg,
       },
       {
         day: 3,
@@ -2501,6 +2517,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Breakfast if hotel-inclusive',
         overnight: 'Singapore',
         theme: 'city-skyline',
+        image: sgGardensSupertreesImg,
       },
       {
         day: 4,
@@ -2511,6 +2528,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Breakfast',
         overnight: 'Departure',
         theme: 'city-skyline',
+        image: sg4n5dMarinaBayImg,
       },
     ],
   },
@@ -2520,85 +2538,161 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     destinationName: 'Singapore',
     destinationSlug: 'singapore',
     scope: 'international',
-    regionLabel: 'Singapore · 4N / 5D',
+    showHighlightsOnCard: true,
+    regionLabel: 'Singapore · 4 Nights / 5 Days',
     durationLabel: '4 Nights / 5 Days',
     nights: 4,
     daysCount: 5,
     categories: ['Family Holidays', 'Honeymoon', 'Cultural Experiences'],
     featured: true,
     shortDescription:
-      'Complete 5-day Singapore experience including Universal Studios, Sentosa Island, Gardens by the Bay, and Night Safari.',
+      '4 Nights 5 Days Singapore Family Holiday featuring Night Safari with Tram, City Tour, Gardens by the Bay Flower Dome & Super Tree, ArtScience Museum, Sentosa (2-way Cable Car, Madame Tussauds 4+1, Luge & Skyride, Wings of Time), and Universal Studios Singapore.',
     overview:
-      'Our most requested Singapore duration, adding a dedicated full day at Universal Studios Singapore alongside Gardens by the Bay, Sentosa Island, and cultural city discovery.',
-    priceNote: 'Price on enquiry — flights, visa & hotel options customized',
+      'Our 4 Nights / 5 Days Singapore Family Holiday brings together evening Night Safari wildlife habitats and fire/animal shows, a Singapore City Tour through Merlion, City Hall, the Civic District, Chinatown, and Little India, Gardens by the Bay Flower Dome & Super Tree, the lotus-inspired ArtScience Museum, a full Sentosa day with 2-way Cable Car, Madame Tussauds (4+1 with Spirit of Singapore Boat Ride), Luge & Skyride, and Wings of Time, plus a dedicated full day at Universal Studios Singapore (with S.E.A. Aquarium noted as an alternative).',
+    priceNote:
+      'Price on enquiry — package tariffs, airline fares, and specific Singapore hotel names are not listed in the supplied PDF and are confirmed directly by VK Travels.',
     heroImage: '/src/assets/images/dest_singapore_skyline_1797001240527.jpg',
+    cardImage: sg4n5dCableCarImg,
     scenicTheme: 'city-skyline',
     paletteSeed: 16,
+    accommodationSummary: '4 nights Singapore hotel accommodation on double-sharing basis with daily complimentary breakfast',
+    accommodationDetails: [
+      'Accommodation on double sharing basis at respective Singapore hotels (specific hotel names confirmed on official VK Travels quotation).',
+      'Daily complimentary breakfast at the hotel (arrival day breakfast excluded per supplied policy).',
+    ],
     highlights: [
-      'Full-day Universal Studios Singapore pass',
-      'Gardens by the Bay (Flower Dome & Cloud Forest)',
-      'Sentosa Cable Car, Wings of Time & Night Safari',
+      'Evening Night Safari with Tram across 40-hectare tropical habitats + Thumbuakar fire-eating / Creatures of the Night Show (weather permitting)',
+      'Singapore City Tour (Merlion, City Hall, Civic District, Chinatown & Little India), Gardens by the Bay (Flower Dome + Super Tree) & ArtScience Museum',
+      'Sentosa Island: 2-Way Cable Car, Madame Tussauds (4+1 + Spirit of Singapore Boat Ride), Luge & Skyride & Wings of Time',
+      'Full day at Universal Studios Singapore across 7 movie-themed districts (S.E.A. Aquarium™ at Resorts World Sentosa listed as alternative)',
     ],
-    mealsAndStayNote: 'Hotel selection around Little India, Bugis, or Orchard confirmed on enquiry.',
+    gallery: [
+      {
+        imageSrc: sg4n5dNightSafariImg,
+        title: 'Singapore Night Safari Entrance',
+        caption: 'Day 1 · Illuminated evening gateway to the 40-hectare Night Safari with Tram.',
+      },
+      {
+        imageSrc: sg4n5dMarinaBayImg,
+        title: 'Marina Bay Sands & ArtScience Museum Waterfront',
+        caption: 'Day 2 · City Tour skyline highlights and the lotus-shaped ArtScience Museum.',
+      },
+      {
+        imageSrc: sgGardensSupertreesImg,
+        title: 'Gardens by the Bay Supertrees',
+        caption: 'Day 2 · Illuminated Super Tree structures beside the Flower Dome conservatory.',
+      },
+      {
+        imageSrc: sg4n5dCableCarImg,
+        title: 'Singapore Cable Car Over Sentosa Harbour',
+        caption: 'Day 3 · 2-Way Cable Car glide to Madame Tussauds, Luge & Skyride, and Wings of Time.',
+      },
+      {
+        imageSrc: sgUniversalStudiosImg,
+        title: 'Universal Studios Singapore — Minion Land Avenue',
+        caption: 'Day 4 · Seven movie-themed districts at Resorts World Sentosa (S.E.A. Aquarium alternative noted).',
+      },
+    ],
+    mealsAndStayNote:
+      'Double sharing hotel accommodation with daily complimentary breakfast at Hotel (except on arrival day per supplied policy). Private AC point-to-point transfers per itinerary.',
     inclusions: [
-      '4 nights Singapore stay (confirmed on booking)',
-      'Two-way Changi Airport transfers & listed attraction transfers',
+      ...BALI_PDF_BASE_INCLUSIONS,
+      'GST included.',
     ],
-    exclusions: ['Airfare, visa fee, personal shopping, lunches/dinners unless specified'],
-    visaInfo: 'Singapore tourist visa guidelines & assistance provided upon confirmation.',
-    importantInfo: ['Separate 4N/5D digital brochure — distinct from 3N/4D and 5N/6D editions.'],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Attraction tickets are generally non-refundable once issued; full terms shared on quote.',
+    exclusions: BALI_PDF_STANDARD_EXCLUSIONS,
+    visaInfo:
+      'Singapore tourist visa guidelines & documentation checklist shared directly by VK Travels upon enquiry and confirmation.',
+    importantInfo: BALI_PDF_GENERAL_INFO,
+    paymentPolicy:
+      'Advance Booking Fee: 60% of total cost (30+ days before departure), 80% (29–20 days), and 100% (15 days or less); booking stands liable to be cancelled if 100% is not received less than 20 days prior.',
+    paymentPolicyPoints: BALI_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on bookings from 15th Dec to 15th Jan.',
+    cancellationPolicyPoints: BALI_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: [
+      'Airport name typo in Day 1 of supplied PDF: Day 1 reads "On arrival at Maldives international airport, an agent’s representative will greet and escort you", while Day 5 correctly specifies "Singapore international airport". Treated as Singapore Changi arrival per itinerary context.',
+      'Day 2 city tour duration & conservatory note: Bullet heading lists "CITY TOUR (3 HOURS)" alongside "CITY TOUR (3 HRS)" while the Day 2 paragraph describes "their four hours sightseeing tour"; prose also compares Flower Dome with the adjacent Cloud Forest whereas the bullet specifies "GARDEN BY BAY (FLOWER DOME + SUPER TREE)".',
+      'Day 3 & Day 4 attraction wording: Day 3 prints "LUGE & SKYRIDE" in bullets and "LUGE & SKYLINE" in prose; Day 4 describes full-day Universal Studios Singapore followed by "S.E.A. Aquarium™ at Resorts World™ Sentosa — Alternatively, embark on an odyssey beneath the waves". Confirm preferred Sentosa ticket set and hotel names with VK Travels.',
+      'Template boilerplate overlap in supplied PDF (Pages 3–5): Package Includes, Package Excludes, and General Information retain text from an Andaman template (Havelock / Neil ferry, Ross Island Rs. 30/- spot ticket, Cellular Jail guide, North Bay / Baratang closures, Wandoor snorkeling, and Andaman hotel checkout rules) plus overlapping payment/cancellation boundary days (15 vs 20 days; 10/15/30-day tiers).',
+    ],
+    seoTitle: 'Singapore Family Classic (4 Nights / 5 Days) | VK Travels',
+    seoDescription:
+      '4 Nights 5 Days Singapore Family Holiday covering Night Safari with Tram, City Tour, Gardens by the Bay, ArtScience Museum, Sentosa Cable Car, Madame Tussauds, Luge & Skyride, Wings of Time, and Universal Studios Singapore.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the 4 Nights 5 Days Singapore Family Holiday package (Night Safari, Gardens by the Bay, Sentosa & Universal Studios). Please share official quote details.',
     days: [
       {
         day: 1,
-        title: 'Arrival & Night Safari',
-        placesCovered: 'Changi · Mandai Night Safari',
-        activities: ['Airport pickup, check-in, and evening Night Safari tram ride'],
-        travelInfo: 'Coach / private transfers',
-        meals: 'As per package confirmation',
-        overnight: 'Singapore',
+        title: 'Arrival, Hotel Transfer & Evening Night Safari',
+        placesCovered: 'Singapore Airport · Hotel · Mandai Night Safari',
+        activities: [
+          'Airport meet-and-greet by an agent’s representative and escort transfer to the hotel (source PDF mistakenly prints "Maldives international airport" here).',
+          'Evening Night Safari with Tram across 40 hectares of secondary jungle under subtle moon-glow lighting, passing a large reservoir and wildlife habitats from the Himalayan Foothills to the Southeast Asian Rainforest and Indian Subcontinent.',
+          'Opportunity to watch either the Thumbuakar fire-eating performance or the 20-minute Creatures of the Night Show (subject to weather conditions) before returning to your hotel.',
+        ],
+        travelInfo: 'Airport pickup & private AC point-to-point evening Night Safari transfer',
+        meals: 'As per confirmation (arrival day breakfast excluded)',
+        overnight: 'Singapore Hotel',
         theme: 'city-skyline',
+        image: sg4n5dNightSafariImg,
       },
       {
         day: 2,
-        title: 'City Tour & Gardens by the Bay',
-        placesCovered: 'Merlion · Marina Bay · Flower Dome & Cloud Forest',
-        activities: ['Morning city highlights followed by Gardens by the Bay conservatories'],
-        travelInfo: 'Guided transfers',
-        meals: 'Breakfast if hotel-inclusive',
-        overnight: 'Singapore',
+        title: 'City Tour, Gardens by the Bay & ArtScience Museum',
+        placesCovered: 'Merlion · City Hall · Civic District · Chinatown · Little India · Gardens by the Bay (Flower Dome + Super Tree) · ArtScience Museum',
+        activities: [
+          'Guided Singapore City Tour ("3 hours" in heading bullets; "four hours sightseeing tour" in paragraph) covering Merlion, City Hall, the Civic District, and scenic drive-bys past Chinatown and Little India.',
+          'Visit Gardens by the Bay — Flower Dome (world’s largest glass greenhouse with a cool dry Mediterranean climate; adjacent Cloud Forest also referenced in text) and Super Tree Grove.',
+          'Visit the lily-pond framed ArtScience Museum, Singapore’s lotus-inspired ten-finger architectural landmark featuring skylights, rainwater-collecting roof atrium, and reflective pool, before returning to the hotel.',
+        ],
+        travelInfo: 'Exclusive point-to-point AC sightseeing vehicle',
+        meals: 'Complimentary breakfast at hotel',
+        overnight: 'Singapore Hotel',
         theme: 'city-skyline',
+        image: sg4n5dMarinaBayImg,
       },
       {
         day: 3,
-        title: 'Full Day Universal Studios Singapore',
-        placesCovered: 'Resorts World Sentosa',
-        activities: ['Full day enjoying themed zones, shows, and family rides'],
-        travelInfo: 'Two-way Sentosa transfer',
-        meals: 'Breakfast if hotel-inclusive',
-        overnight: 'Singapore',
+        title: 'Sentosa Island — Cable Car, Madame Tussauds, Luge & Wings of Time',
+        placesCovered: '2-Way Cable Car · Madame Tussauds (4+1) · Luge & Skyride · Wings of Time',
+        activities: [
+          'Ride the scenic 2-Way Cable Car across Keppel Harbour into Sentosa Island.',
+          'Explore Madame Tussauds Singapore (4+1) across Music, A-List Party, Sports, History & Leaders, and Film zones, plus The Spirit of Singapore Boat Ride through a tropical garden setting.',
+          'Experience the Luge & Skyride ("Luge & Skyline" in PDF text) followed by the evening Wings of Time multi-sensory show starring Shahbaz, Rachel, and Felix across timeless landscapes, then return to the hotel.',
+        ],
+        travelInfo: 'Two-way Sentosa transfer & 2-way Cable Car',
+        meals: 'Complimentary breakfast at hotel',
+        overnight: 'Singapore Hotel',
         theme: 'tropical-lagoon',
+        image: sg4n5dCableCarImg,
       },
       {
         day: 4,
-        title: 'Sentosa Afternoon & Wings of Time',
-        placesCovered: 'Mount Faber Cable Car · Sentosa Beaches · Wings of Time',
-        activities: ['Morning shopping leisure and afternoon Sentosa sunset showcase'],
-        travelInfo: 'Two-way transfers',
-        meals: 'Breakfast if hotel-inclusive',
-        overnight: 'Singapore',
+        title: 'Universal Studios Singapore (or S.E.A. Aquarium)',
+        placesCovered: 'Resorts World Sentosa · Universal Studios Singapore · S.E.A. Aquarium™',
+        activities: [
+          'Spend the day experiencing rides and attractions across the seven movie-themed districts of Universal Studios Singapore at Resorts World Sentosa.',
+          'PDF also notes an alternative option at S.E.A. Aquarium™ (home to 100,000 marine creatures across the Shark Seas Habitat and Open Ocean Habitat), returning to your hotel afterwards.',
+        ],
+        travelInfo: 'Exclusive point-to-point AC Sentosa transfer',
+        meals: 'Complimentary breakfast at hotel',
+        overnight: 'Singapore Hotel',
         theme: 'coastal-palm',
+        image: sgUniversalStudiosImg,
       },
       {
         day: 5,
-        title: 'Changi Departure',
-        placesCovered: 'Jewel Changi · Airport Drop',
-        activities: ['Airport transfer with time to view Jewel Changi Rain Vortex'],
-        travelInfo: 'Airport transfer',
-        meals: 'Breakfast',
+        title: 'Hotel Checkout & Singapore Airport Departure',
+        placesCovered: 'Singapore Hotel · Singapore International Airport',
+        activities: [
+          'Enjoy breakfast at the hotel and complete check-out formalities.',
+          'Private AC airport transfer to Singapore International Airport for your return journey back to India.',
+        ],
+        travelInfo: 'Private AC airport drop-off transfer',
+        meals: 'Complimentary breakfast at hotel',
         overnight: 'Departure',
         theme: 'city-skyline',
+        image: sgGardensSupertreesImg,
       },
     ],
   },
@@ -2618,6 +2712,8 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     overview:
       'Crafted for families with children or travellers wanting deeper wildlife, river cruise, and shopping time without rushing between attractions.',
     priceNote: 'Price on enquiry — tailored to travel dates & hotel choice',
+    heroImage: '/src/assets/images/dest_singapore_skyline_1797001240527.jpg',
+    cardImage: sg4n5dMarinaBayImg,
     scenicTheme: 'city-skyline',
     paletteSeed: 17,
     highlights: [
@@ -2633,12 +2729,201 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
     cancellationPolicy: 'Shared prior to confirmation.',
     days: [
-      { day: 1, title: 'Arrival & Night Safari', placesCovered: 'Changi · Night Safari', activities: ['Airport greeting & evening safari'], travelInfo: 'Transfers included', meals: 'As confirmed', overnight: 'Singapore', theme: 'city-skyline' },
-      { day: 2, title: 'City Tour & River Cruise', placesCovered: 'Merlion · Clarke Quay · Marina Bay SkyPark', activities: ['City sights, river bumboat cruise & SkyPark sunset'], travelInfo: 'Coach transfers', meals: 'Breakfast', overnight: 'Singapore', theme: 'city-skyline' },
-      { day: 3, title: 'Universal Studios Singapore', placesCovered: 'Resorts World Sentosa', activities: ['Full day inside Universal Studios'], travelInfo: 'Two-way transfer', meals: 'Breakfast', overnight: 'Singapore', theme: 'tropical-lagoon' },
-      { day: 4, title: 'Gardens by the Bay & Sentosa', placesCovered: 'Cloud Forest · Sentosa Cable Car · Wings of Time', activities: ['Botanical domes & evening Sentosa laser show'], travelInfo: 'Coach transfers', meals: 'Breakfast', overnight: 'Singapore', theme: 'coastal-palm' },
-      { day: 5, title: 'Mandai Bird Paradise / Shopping', placesCovered: 'Bird Paradise · Little India · Orchard', activities: ['Morning wildlife park & afternoon shopping leisure'], travelInfo: 'Transfers per selection', meals: 'Breakfast', overnight: 'Singapore', theme: 'eastern-ghats' },
-      { day: 6, title: 'Changi Departure', placesCovered: 'Jewel Changi · Airport', activities: ['Return airport drop'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'city-skyline' },
+      { day: 1, title: 'Arrival & Night Safari', placesCovered: 'Changi · Night Safari', activities: ['Airport greeting & evening safari'], travelInfo: 'Transfers included', meals: 'As confirmed', overnight: 'Singapore', theme: 'city-skyline', image: sg4n5dNightSafariImg },
+      { day: 2, title: 'City Tour & River Cruise', placesCovered: 'Merlion · Clarke Quay · Marina Bay SkyPark', activities: ['City sights, river bumboat cruise & SkyPark sunset'], travelInfo: 'Coach transfers', meals: 'Breakfast', overnight: 'Singapore', theme: 'city-skyline', image: sg4n5dMarinaBayImg },
+      { day: 3, title: 'Universal Studios Singapore', placesCovered: 'Resorts World Sentosa', activities: ['Full day inside Universal Studios'], travelInfo: 'Two-way transfer', meals: 'Breakfast', overnight: 'Singapore', theme: 'tropical-lagoon', image: sgUniversalStudiosImg },
+      { day: 4, title: 'Gardens by the Bay & Sentosa', placesCovered: 'Cloud Forest · Sentosa Cable Car · Wings of Time', activities: ['Botanical domes & evening Sentosa laser show'], travelInfo: 'Coach transfers', meals: 'Breakfast', overnight: 'Singapore', theme: 'coastal-palm', image: sgGardensSupertreesImg },
+      { day: 5, title: 'Mandai Bird Paradise / Shopping', placesCovered: 'Bird Paradise · Little India · Orchard', activities: ['Morning wildlife park & afternoon shopping leisure'], travelInfo: 'Transfers per selection', meals: 'Breakfast', overnight: 'Singapore', theme: 'eastern-ghats', image: sgBirdParadiseImg },
+      { day: 6, title: 'Changi Departure', placesCovered: 'Jewel Changi · Airport', activities: ['Return airport drop'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'city-skyline', image: sgJewelChangiImg },
+    ],
+  },
+  {
+    slug: 'singapore-cruise-4n-6d',
+    title: 'Singapore & Phuket Cruise Holiday (Genting Dream)',
+    destinationName: 'Singapore',
+    destinationSlug: 'singapore',
+    scope: 'international',
+    showHighlightsOnCard: true,
+    regionLabel: 'Singapore · Phuket · Genting Dream Cruise',
+    durationLabel: '4 Nights / 6 Days (Ex-India)',
+    nights: 4,
+    daysCount: 6,
+    categories: ['Cruise Holidays', 'Family Holidays', 'Honeymoon'],
+    featured: true,
+    shortDescription:
+      'Ex-India Singapore & Phuket sail-and-stay itinerary featuring half-day Singapore City Tour, 2 nights aboard Dream Cruises’ Genting Dream (Balcony Cabins), 1 night in Phuket with a 2-hour Gala Dinner, and 1 night at Marina Bay Sands Hotel Singapore.',
+    overview:
+      'Extracted from the uploaded Singapore Cruise Trip document: depart from your Indian departure hub for Singapore, explore the Civic District, Merlion Park, Thian Hock Keng Temple, National Orchid Garden (60,000 orchids), and Little India before boarding Dream Cruises’ Genting Dream. Sail to Phuket for a 2-hour Gala Dinner with free-flow liquor and overnight hotel stay, re-board Genting Dream to enjoy 35 bars and restaurants, Zouk nightclub, karaoke, and spa lounges, then dock back in Singapore for an overnight stay at Marina Bay Sands Hotel and final-day shopping near Mustafa Market.',
+    priceNote:
+      'Price on enquiry — departure hub airfare tariffs, Phuket hotel name, and group departure dates are confirmed directly by VK Travels.',
+    heroImage: sgGentingCruiseImg,
+    cardImage: sgGentingCruiseImg,
+    scenicTheme: 'coastal-palm',
+    paletteSeed: 25,
+    accommodationSummary:
+      '02 Nights Genting Dream Cruise (Balcony Cabins · Twin Sharing) + 01 Night Phuket Hotel + 01 Night Marina Bay Sands Hotel Singapore',
+    accommodationDetails: [
+      '02 Nights onboard Dream Cruises’ Genting Dream on Twin Sharing Basis in Balcony Cabins (Days 2 and 4).',
+      '01 Night stay at hotel in Phuket (Day 3) and 01 Night stay at Singapore Marina Bay Sands Hotel (Day 5 — Page 2 Inclusions lists "SGL Sharing in Phuket & Singapore hotel", whereas Page 3 table lists double sharing; confirm rooming directly with VK Travels).',
+    ],
+    highlights: [
+      'Half-day Singapore City Tour: Civic District, Merlion Park, Suntec City, Fountain of Wealth, Orchard Road, Thian Hock Keng Temple, Chinatown drive-past, Local Handicraft Centre, National Orchid Garden (60,000 plants) & Little India',
+      '02 Nights on Genting Dream Cruise (Balcony Cabins): 35 bars, restaurants & cafes, specialty Zouk nightclub, karaoke rooms, VIP section & spa facilities with cruise lunches & dinners',
+      'Phuket stopover with 02-hour Gala Dinner featuring food & free-flow liquor plus overnight Phuket hotel stay',
+      '01 Night stay at Marina Bay Sands Hotel Singapore (world’s largest rooftop infinity pool), Indian restaurant meals, 2-country visas (Singapore + Thailand), Tour Escort & travel insurance up to age 60',
+    ],
+    gallery: [
+      {
+        imageSrc: sgGentingCruiseImg,
+        title: 'Dream Cruises — Genting Dream at Sea',
+        caption: 'Day 2 · Embark Genting Dream after your Singapore City Tour & National Orchid Garden visit.',
+      },
+      {
+        imageSrc: sgCruiseTopDeckDuskImg,
+        title: 'Genting Dream Top Deck Dusk Sailing',
+        caption: 'Day 3 · Leisure day onboard cruising toward Phuket for an evening Gala Dinner.',
+      },
+      {
+        imageSrc: sgCruisePoolStageImg,
+        title: 'Cruise Pool Deck & Waterslides at Sunset',
+        caption: 'Day 4 · Return aboard from Phuket to experience Genting Dream’s outdoor pool stage and slides.',
+      },
+      {
+        imageSrc: sgMarinaBaySandsPoolImg,
+        title: 'Illuminated Evening Entertainment Deck',
+        caption: 'Day 5 · Nightlife aboard ship before docking back in Singapore for Marina Bay Sands stay.',
+      },
+      {
+        imageSrc: sgGentingCruiseImg,
+        title: 'Genting Dream Passing Singapore Marina Bay Skyline',
+        caption: 'Day 6 · Final morning checkout, Mustafa Market lunch & shopping, and airport departure.',
+      },
+    ],
+    mealsAndStayNote:
+      'Daily breakfast at hotels, 02 Indian restaurant lunches & 01 Indian restaurant dinner in Singapore, 01 Gala Dinner in Phuket (02 hrs free-flow liquor), and lunches & dinners on cruise as detailed day by day.',
+    inclusions: [
+      'Economy class flight ticket from respective hubs (stated as "Economy class Ticket fro respective HUBS" in PDF).',
+      'VISA Charges for Two Countries (Singapore + Thailand).',
+      'Singapore City Tour as mentioned in the itinerary.',
+      'Daily Breakfast @ Hotel, plus Lunches and Dinners onboard cruise.',
+      '02 Lunches and 01 Dinner in an INDIAN restaurant in Singapore.',
+      '01 Gala Dinner in PHUKET with free flow of liquor (02 HRS).',
+      '02 Nights Stay in Cruise (Twin Sharing Basis — Balcony Cabins) + 01 Night Stay in Phuket Hotel + 01 Night Stay in Singapore Marina Bay Sands Hotel (Page 2 notes "SGL Sharing in Phuket & Singapore hotel").',
+      '01 Indian Tour Escort per Coach.',
+      'Airport – Hotel – Airport Transfers & GST included.',
+      'Travel Insurance up to age 60 years.',
+    ],
+    exclusions: BALI_PDF_STANDARD_EXCLUSIONS,
+    visaInfo:
+      'SINGAPORE & THAILAND VISA DOCUMENT REQUIREMENTS (per uploaded PDF): Passport valid for at least 6 months from exit from Singapore plus old passport (if holding prior visas/Singapore travel); FIVE fresh color photos (35mm × 45mm, white background, contrasting attire/"contract costume", semi-matte finish, both ears visible, 80% face, unused for prior visas — PDF notes both within 6 months and not over 3 months old); TWO separate covering letters (on company letterhead if Self-Employed or plain paper if Employed) with name, designation, passport number, purpose & duration; last month payslip / business proof / employed ID card copy; confirmed onward/return flight itinerary & hotel confirmation; and TWO copies (Singapore + Thailand) of last 3 months personal bank statements showing >60,000 INR balance, signed and stamped by the bank manager.',
+    importantInfo: BALI_PDF_GENERAL_INFO,
+    paymentPolicy:
+      'Advance Booking Fee: 60% of total cost (30+ days before departure), 80% (29–20 days), and 100% (15 days or less); booking stands liable to be cancelled if 100% is not received less than 20 days prior.',
+    paymentPolicyPoints: BALI_PDF_PAYMENT_POLICY_POINTS,
+    cancellationPolicy:
+      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on bookings from 15th Dec to 15th Jan.',
+    cancellationPolicyPoints: BALI_PDF_CANCELLATION_POLICY_POINTS,
+    verificationNotes: [
+      'Duration & heading contradiction in supplied PDF: Main title and sub-heading print "4Nights 5 Days Singapore Family Holiday" / "Detailed Tour Itinerary for (4Nights/5Days):", whereas the itinerary spans Day 1 (Ex-India // Singapore flight) through Day 6 (Singapore // India) across 02 nights on Genting Dream Cruise + 01 night in Phuket + 01 night in Marina Bay Sands Singapore (4 nights of onboard/hotel accommodation).',
+      'Room sharing & inclusions contradiction: Page 2 Cruise Inclusions states "Twin Sharing Basis in Cruise (Balcony Cabins)" and "SGL Sharing in Phuket & Singapore hotel", while Page 3 boilerplate table lists "Accommodation on double sharing basis at respective hotels". Page 2 also explicitly includes Economy airfare, 2-country Visas, Indian lunches/dinners, Phuket Gala Dinner, cruise meals, and Travel Insurance up to age 60, whereas Page 3 boilerplate Package Excludes retains "Domestic or International Airfare" and extra meal exclusions.',
+      'Andaman template overlap & source PDF typos: Pages 3–5 include generic Andaman boilerplate (Havelock / Neil ferry, Ross Island Rs. 30/- entry note, Cellular Jail guides, Baratang Monday closure, Wandoor snorkeling, and Andaman hotel checkout notes) along with minor PDF spelling quirks ("Marina By Sands", "fro respective HUBS", "liqour", "contract costume", and Visa photo recency stated as both within 6 months and not more than 3 months old). Specific Phuket hotel name, airport hubs, and final package price must be confirmed directly with VK Travels.',
+    ],
+    seoTitle: 'Singapore & Phuket Cruise Holiday (Genting Dream) | VK Travels',
+    seoDescription:
+      'Singapore & Phuket Genting Dream Cruise holiday: Singapore City Tour & National Orchid Garden, 2 nights on Genting Dream Balcony Cabins, Phuket Gala Dinner, and 1 night Marina Bay Sands stay.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Singapore & Phuket Genting Dream Cruise Holiday package (Marina Bay Sands stay + 2N Cruise + 1N Phuket). Please share departure dates and official quote details.',
+    days: [
+      {
+        day: 1,
+        title: 'Ex-India // Departure to Singapore',
+        placesCovered: 'Indian Departure Hubs · In-Flight to Singapore',
+        activities: [
+          'Departure from respective Indian hubs as per scheduled flight.',
+          'Overnight flight to Singapore.',
+        ],
+        travelInfo: 'Economy class flight from respective Indian hub (as per Page 2 Inclusions)',
+        meals: 'As per airline flight service',
+        overnight: 'In-Flight / Arrival Day 2 Morning',
+        theme: 'city-skyline',
+        image: '/src/assets/images/dest_singapore_skyline_1797001240527.jpg',
+      },
+      {
+        day: 2,
+        title: 'Singapore Arrival, City Tour & Embark Genting Dream Cruise',
+        placesCovered: 'Changi Airport · Civic District · Merlion Park · Thian Hock Keng · National Orchid Garden · Little India · Cruise Terminal',
+        activities: [
+          'Arrive in Singapore, airport pickup and freshen up at the airport.',
+          'Half-day Singapore City Tour: drive around the Civic District passing the Padang, Cricket Club, historic Parliament House, Supreme Court, and City Hall; view Suntec City, Fountain of Wealth, and Orchard Road; photo stop at Merlion Park overlooking Marina Bay.',
+          'Visit Thian Hock Keng Temple (one of Singapore’s oldest Buddhist-Taoist temples), drive past Chinatown, stop at a Local Handicraft Centre, explore the National Orchid Garden within Singapore Botanic Gardens (60,000 orchid plants), and stroll Little India.',
+          'Lunch at an Indian restaurant in Singapore, transfer to the cruise terminal, complete cruise check-in, and enjoy dinner & overnight stay onboard Genting Dream.',
+        ],
+        travelInfo: 'Airport pickup, AC City Tour coach & Cruise Terminal transfer (with Indian Tour Escort per coach)',
+        meals: 'Lunch (Indian Restaurant in Singapore), Dinner onboard Cruise (L, D)',
+        overnight: 'Genting Dream Cruise (Balcony Cabin)',
+        theme: 'city-skyline',
+        image: sgOrchidGardenImg,
+      },
+      {
+        day: 3,
+        title: 'Cruise // Phuket Arrival & Gala Dinner',
+        placesCovered: 'Genting Dream Cruise at Sea · Phuket Island',
+        activities: [
+          'Breakfast and lunch onboard the cruise with free time to explore the ship at your own pace.',
+          'Arrive in Phuket and complete cruise disembarkation/checkout procedure.',
+          'Proceed to the Phuket Gala Dinner venue for a 2-hour Gala Dinner featuring delicious food and free-flow liquor, followed by hotel check-in and overnight stay in Phuket.',
+        ],
+        travelInfo: 'Cruise disembarkation & Phuket Gala Dinner / hotel coach transfer',
+        meals: 'Breakfast & Lunch onboard Cruise, 02-Hr Phuket Gala Dinner with free-flow liquor (B, L, D)',
+        overnight: 'Phuket Hotel',
+        theme: 'tropical-lagoon',
+        image: sgPhuketCoastImg,
+      },
+      {
+        day: 4,
+        title: 'Phuket // Re-board Genting Dream Cruise',
+        placesCovered: 'Phuket Hotel · Genting Dream Cruise Facilities',
+        activities: [
+          'Breakfast at the Phuket hotel, depart for the cruise port, and complete embarkation check-in.',
+          'Enjoy Dream Cruises’ Genting Dream onboard amenities featuring 35 bars, restaurants, and cafes, specialty nightclub Zouk, karaoke rooms, dedicated VIP area, and top-of-the-line spa treatments.',
+          'Savour lunch, dinner, and overnight cruising back toward Singapore.',
+        ],
+        travelInfo: 'Hotel to Cruise Terminal transfer & sail back toward Singapore',
+        meals: 'Breakfast at Phuket Hotel, Lunch & Dinner onboard Cruise (B, L, D)',
+        overnight: 'Genting Dream Cruise (Balcony Cabin)',
+        theme: 'coastal-palm',
+        image: sgCruisePoolStageImg,
+      },
+      {
+        day: 5,
+        title: 'Cruise // Return to Singapore & Marina Bay Sands Stay',
+        placesCovered: 'Singapore Cruise Terminal · Marina Bay Sands Hotel',
+        activities: [
+          'Breakfast and lunch onboard the cruise prior to arriving back in Singapore.',
+          'Transfer and check in at Marina Bay Sands Hotel (printed as "Marina By Sands" in PDF), featuring the world’s largest rooftop infinity pool, celebrity chef dining, entertainment, and luxury shopping.',
+          'Evening dinner at an Indian restaurant with coach transfers before returning for your overnight stay at Marina Bay Sands Hotel.',
+        ],
+        travelInfo: 'Cruise Terminal to hotel transfer & Indian restaurant coach transfer',
+        meals: 'Breakfast & Lunch onboard Cruise, Dinner at Indian Restaurant (B, L, D)',
+        overnight: 'Marina Bay Sands Hotel, Singapore',
+        theme: 'city-skyline',
+        image: sgMarinaBaySandsPoolImg,
+      },
+      {
+        day: 6,
+        title: 'Singapore Checkout, Mustafa Shopping & Return to India',
+        placesCovered: 'Marina Bay Sands · Mustafa Market Area · Changi Airport',
+        activities: [
+          'Breakfast at the hotel and complete check-out formalities from Marina Bay Sands Hotel.',
+          'Lunch at an Indian restaurant near Mustafa Market plus leisure time for Singapore shopping (as time permits).',
+          'Escorted transfer to Singapore Airport to board your return flight home to India.',
+        ],
+        travelInfo: 'Hotel checkout coach & escorted Airport transfer',
+        meals: 'Breakfast at Hotel, Lunch near Mustafa Market at Indian Restaurant (B, L)',
+        overnight: 'Departure to India',
+        theme: 'city-skyline',
+        image: sgGentingCruiseImg,
+      },
     ],
   },
   {
@@ -3253,7 +3538,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     overview:
       'A classic Thailand itinerary tailored for families and first-time international groups departing from Chennai, Bengaluru, or Hyderabad.',
     priceNote: 'Price on enquiry — group & family hotel options available',
-    heroImage: '/assets/aistudio/image_b5d4f150.png',
+    heroImage: '/assets/aistudio/image_4bcf7cf3.png',
     scenicTheme: 'tropical-lagoon',
     paletteSeed: 8,
     highlights: [
@@ -3271,9 +3556,9 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     days: [
       { day: 1, title: 'Bangkok Arrival to Pattaya', placesCovered: 'Suvarnabhumi · Pattaya', activities: ['Expressway transfer to Pattaya & evening beach leisure'], travelInfo: 'Approx. 2 hrs', meals: 'As confirmed', overnight: 'Pattaya', theme: 'coastal-palm', image: '/assets/aistudio/image_f73f65f3.png' },
       { day: 2, title: 'Coral Island Excursion', placesCovered: 'Koh Larn Coral Island', activities: ['Speedboat crossing to white-sand coves'], travelInfo: 'Speedboat + shuttle', meals: 'Breakfast', overnight: 'Pattaya', theme: 'tropical-lagoon', image: '/assets/aistudio/image_c9525e66.png' },
-      { day: 3, title: 'Pattaya to Bangkok Temple Tour', placesCovered: 'Bangkok Golden Buddha · Gems Gallery', activities: ['Transfer to Bangkok & city temple circuit'], travelInfo: 'Approx. 2 hrs', meals: 'Breakfast', overnight: 'Bangkok', theme: 'temple-gopuram', image: '/assets/aistudio/image_18670579.png' },
-      { day: 4, title: 'Safari World & Marine Park', placesCovered: 'Safari World · Bangkok Markets', activities: ['Full-day wildlife park & evening market shopping'], travelInfo: 'Coach transfer', meals: 'Breakfast', overnight: 'Bangkok', theme: 'city-skyline', image: '/assets/aistudio/image_89872889.png' },
-      { day: 5, title: 'Bangkok Airport Departure', placesCovered: 'Bangkok Airport', activities: ['Transfer for return flight'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'city-skyline', image: '/assets/aistudio/image_61923da2.png' },
+      { day: 3, title: 'Pattaya to Bangkok Temple Tour', placesCovered: 'Bangkok Golden Buddha · Gems Gallery', activities: ['Transfer to Bangkok & city temple circuit'], travelInfo: 'Approx. 2 hrs', meals: 'Breakfast', overnight: 'Bangkok', theme: 'temple-gopuram', image: '/assets/aistudio/image_27cd4255.png' },
+      { day: 4, title: 'Safari World & Marine Park', placesCovered: 'Safari World · Bangkok Markets', activities: ['Full-day wildlife park & evening market shopping'], travelInfo: 'Coach transfer', meals: 'Breakfast', overnight: 'Bangkok', theme: 'city-skyline', image: '/assets/aistudio/image_c5737116.png' },
+      { day: 5, title: 'Bangkok Airport Departure', placesCovered: 'Bangkok Airport', activities: ['Transfer for return flight'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'city-skyline', image: '/assets/aistudio/image_4bcf7cf3.png' },
     ],
   },
   {
@@ -3409,7 +3694,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Daily buffet continental breakfast',
         overnight: 'Bangkok',
         theme: 'temple-gopuram',
-        image: '/assets/aistudio/image_18670579.png',
+        image: '/assets/aistudio/image_4bcf7cf3.png',
       },
       {
         day: 4,
@@ -3424,7 +3709,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Daily buffet continental breakfast',
         overnight: 'Departure',
         theme: 'city-skyline',
-        image: '/assets/aistudio/image_61923da2.png',
+        image: '/assets/aistudio/image_4bcf7cf3.png',
       },
     ],
   },
@@ -3446,7 +3731,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'An unhurried Bangkok and Pattaya holiday featuring 2 nights in Bangkok and 2 nights in Pattaya. Experience Bangkok’s temples including Mahaputtaram Temple, Golden Buddha, and the Grand Palace, vibrant floating and night markets, Gems Gallery, Alcazar Show, Safari and Marine Park with lunch, and a full Coral Island speedboat tour with Tawaen Beach.',
     priceNote: 'Price on enquiry — share your travel dates and group size for an official quote.',
     accommodationSummary: '2 Nights Bangkok + 2 Nights Pattaya',
-    heroImage: '/assets/aistudio/image_b5d4f150.png',
+    heroImage: '/assets/aistudio/image_4bcf7cf3.png',
     scenicTheme: 'tropical-lagoon',
     paletteSeed: 8,
     highlights: [
@@ -3529,7 +3814,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'As per hotel confirmation',
         overnight: 'Bangkok',
         theme: 'city-skyline',
-        image: '/assets/aistudio/image_bfe0f117.png',
+        image: '/assets/aistudio/image_3025a5cb.png',
       },
       {
         day: 2,
@@ -3548,7 +3833,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Daily buffet continental breakfast',
         overnight: 'Bangkok',
         theme: 'temple-gopuram',
-        image: '/assets/aistudio/image_18670579.png',
+        image: '/assets/aistudio/image_27cd4255.png',
       },
       {
         day: 3,
@@ -3566,7 +3851,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Daily buffet continental breakfast',
         overnight: 'Pattaya',
         theme: 'coastal-palm',
-        image: '/assets/aistudio/image_89872889.png',
+        image: '/assets/aistudio/image_3025a5cb.png',
       },
       {
         day: 4,
@@ -3602,7 +3887,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Daily buffet continental breakfast',
         overnight: 'Departure',
         theme: 'city-skyline',
-        image: '/assets/aistudio/image_61923da2.png',
+        image: '/assets/aistudio/image_4bcf7cf3.png',
       },
     ],
   },

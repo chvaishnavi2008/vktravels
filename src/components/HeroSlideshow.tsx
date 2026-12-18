@@ -16,6 +16,7 @@ interface HeroSlide {
   packagesUrl: string;
   destinationUrl: string;
   imageSrc: string;
+  imagePositionClass?: string;
   alt: string;
   theme: ScenicTheme;
   seed: number;
@@ -32,8 +33,9 @@ const HERO_SLIDES: HeroSlide[] = [
       'Discover sacred temple hills, tranquil lakes, and thoughtfully paced family journeys crafted from our Tirupati base.',
     packagesUrl: '/packages?scope=domestic&q=Tirupati',
     destinationUrl: '/destinations/tirupati',
-    imageSrc: '/src/assets/images/hero_tirupati_bright_1797179002209.jpg',
-    alt: 'Vibrant sunlit South Indian hills near Tirupati with a crystal-blue reflective lake and carved temple gopuram under a clear blue sky',
+    imageSrc: '/src/assets/images/hero_tirumala_temple.png',
+    imagePositionClass: 'object-[74%_42%] md:object-[64%_42%] lg:object-[center_42%]',
+    alt: 'Tirumala Sri Venkateswara Temple white carved gopuram and golden vimana dome against lush green Tirumala hills under a clear blue sky',
     theme: 'temple-gopuram',
     seed: 1,
   },
@@ -207,7 +209,9 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({ onPlanJourney }) =
                   onError={() =>
                     setFailedImages((prev) => ({ ...prev, [slide.id]: true }))
                   }
-                  className={`h-full w-full object-cover saturate-[1.06] contrast-[1.03] brightness-[1.02] transition-transform ease-out ${
+                  className={`h-full w-full object-cover ${
+                    slide.imagePositionClass ?? 'object-center'
+                  } saturate-[1.06] contrast-[1.03] brightness-[1.02] transition-transform ease-out ${
                     isActive
                       ? 'scale-[1.04] duration-[5500ms]'
                       : 'scale-100 duration-1000'

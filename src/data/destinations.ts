@@ -21,6 +21,12 @@ import baliUluwatuSunsetImg from '../assets/images/bali_uluwatu_temple_sunset_17
 import baliTanahLotSunsetImg from '../assets/images/bali_tanah_lot_sunset_1797526002651.jpg';
 import bali3n4dRiceTerracesImg from '../assets/images/bali_pdf_3n4d_rice_terraces.jpg';
 import bali5n6dKelingkingBeachImg from '../assets/images/bali_pdf_5n6d_kelingking_beach.jpg';
+import sgGardensSupertreesImg from '../assets/images/singapore_gardens_supertrees_1797572201896.jpg';
+import sgUniversalStudiosImg from '../assets/images/singapore_universal_studios_1797572201408.jpg';
+import sgJewelChangiImg from '../assets/images/singapore_jewel_changi_1797572201607.jpg';
+import sgMerlionParkImg from '../assets/images/singapore_merlion_park_1797581072511.jpg';
+import sgNightSafariImg from '../assets/images/singapore_night_safari_1797581071728.jpg';
+import sgCableCarImg from '../assets/images/singapore_cable_car_1797581074011.jpg';
 
 export interface StateDirectoryGroup {
   state: string;
@@ -708,10 +714,10 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     indicativeBudgetInr: '₹42,000 – ₹78,000 per person excluding flights (indicative estimate, subject to confirmation)',
     categories: ['Family Holidays', 'Honeymoon', 'Cultural Experiences', 'Cruise Holidays'],
     attractions: [
-      { name: 'Gardens by the Bay', location: 'Marina Bay', description: 'Iconic Supertree Grove, misty Cloud Forest waterfall dome, and seasonal Flower Dome displays.', theme: 'city-skyline' },
-      { name: 'Sentosa Island & Universal Studios', location: 'Sentosa', description: 'Cable car crossings, themed movie zones, S.E.A. Aquarium, and Wings of Time evening show.', theme: 'tropical-lagoon' },
-      { name: 'Singapore Night Safari', location: 'Mandai Wildlife Reserve', description: 'Open-air nocturnal wildlife tram journey through naturalistic Asian and African habitats.', theme: 'eastern-ghats' },
-      { name: 'Marina Bay Sands SkyPark & River', location: 'Marina Bay', description: 'Panoramic city-wide observation deck and evening Spectra light-and-water symphony.', theme: 'city-skyline' },
+      { name: 'Gardens by the Bay', location: 'Marina Bay', description: 'Iconic Supertree Grove, misty Cloud Forest waterfall dome, and seasonal Flower Dome displays.', theme: 'city-skyline', image: sgGardensSupertreesImg },
+      { name: 'Sentosa Island & Universal Studios', location: 'Sentosa', description: 'Cable car crossings, themed movie zones, S.E.A. Aquarium, and Wings of Time evening show.', theme: 'tropical-lagoon', image: sgUniversalStudiosImg },
+      { name: 'Singapore Night Safari', location: 'Mandai Wildlife Reserve', description: 'Open-air nocturnal wildlife tram journey through naturalistic Asian and African habitats.', theme: 'eastern-ghats', image: sgNightSafariImg },
+      { name: 'Marina Bay Sands SkyPark & River', location: 'Marina Bay', description: 'Panoramic city-wide observation deck and evening Spectra light-and-water symphony.', theme: 'city-skyline', image: sgMerlionParkImg },
     ],
     thingsToDo: [
       { title: 'Sentosa Cable Car & Beach Walk', category: 'Family Holidays', detail: 'Glide high above Keppel Harbour into Sentosa’s resorts and beaches.' },
@@ -742,6 +748,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Confirmed per package selection',
           overnight: 'Singapore',
           theme: 'city-skyline',
+          image: sgNightSafariImg,
         },
         {
           day: 2,
@@ -755,6 +762,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Breakfast included if hotel-inclusive plan chosen',
           overnight: 'Singapore',
           theme: 'tropical-lagoon',
+          image: sgCableCarImg,
         },
         {
           day: 3,
@@ -768,6 +776,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Breakfast included if hotel-inclusive plan chosen',
           overnight: 'Singapore',
           theme: 'city-skyline',
+          image: sgGardensSupertreesImg,
         },
         {
           day: 4,
@@ -781,6 +790,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Breakfast per hotel plan',
           overnight: 'Departure',
           theme: 'city-skyline',
+          image: sgJewelChangiImg,
         },
       ],
     },
@@ -900,7 +910,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     country: 'Thailand',
     scope: 'international',
     featured: true,
-    heroImage: '/assets/aistudio/image_d3527833.png',
+    heroImage: '/assets/aistudio/image_94da022e.png',
     scenicTheme: 'tropical-lagoon',
     paletteSeed: 8,
     tagline: 'Gilded Bangkok spires, Coral Island turquoise shallows, Krabi limestone karsts, and night markets.',
@@ -912,9 +922,9 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     categories: ['Beach Holidays', 'Family Holidays', 'Honeymoon', 'Cultural Experiences'],
     attractions: [
       { name: 'Coral Island (Koh Larn)', location: 'Off Pattaya', description: 'Speedboat getaway known for clear turquoise swimming coves and coral beaches.', theme: 'tropical-lagoon', image: '/assets/aistudio/image_c9525e66.png' },
-      { name: 'Phi Phi & Krabi Limestone Islands', location: 'Andaman Coast', description: 'Towering karst cliffs rising from emerald lagoons and soft white sandbars.', theme: 'island-cliff', image: '/assets/aistudio/image_99a8727f.png' },
-      { name: 'Bangkok Golden Temple Circuit', location: 'Bangkok', description: 'Wat Traimit Golden Buddha and Wat Pho reclining marble sanctuaries.', theme: 'temple-gopuram', image: '/assets/aistudio/image_18670579.png' },
-      { name: 'Chao Phraya River Dinner Cruise', location: 'Bangkok', description: 'Illuminated riverside landmarks viewed gently from an evening dining deck.', theme: 'city-skyline', image: '/assets/aistudio/image_bfe0f117.png' },
+      { name: 'Phi Phi & Krabi Limestone Islands', location: 'Andaman Coast', description: 'Towering karst cliffs rising from emerald lagoons and soft white sandbars.', theme: 'island-cliff', image: '/assets/aistudio/image_1dbf6045.png' },
+      { name: 'Bangkok Golden Temple Circuit', location: 'Bangkok', description: 'Wat Traimit Golden Buddha and Wat Pho reclining marble sanctuaries.', theme: 'temple-gopuram', image: '/assets/aistudio/image_27cd4255.png' },
+      { name: 'Chao Phraya River Dinner Cruise', location: 'Bangkok', description: 'Illuminated riverside landmarks viewed gently from an evening dining deck.', theme: 'city-skyline', image: '/assets/aistudio/image_4bcf7cf3.png' },
     ],
     thingsToDo: [
       { title: 'Coral Island Speedboat Excursion', category: 'Beach Holidays', detail: 'Morning boat ride from Pattaya pier for beach relaxation and water sports.' },
@@ -973,7 +983,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Breakfast per hotel plan',
           overnight: 'Bangkok',
           theme: 'temple-gopuram',
-          image: '/assets/aistudio/image_18670579.png',
+          image: '/assets/aistudio/image_27cd4255.png',
         },
         {
           day: 4,
@@ -987,7 +997,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Breakfast + park lunch if selected',
           overnight: 'Bangkok',
           theme: 'city-skyline',
-          image: '/assets/aistudio/image_89872889.png',
+          image: '/assets/aistudio/image_c5737116.png',
         },
         {
           day: 5,
@@ -1000,7 +1010,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Breakfast per hotel plan',
           overnight: 'Departure',
           theme: 'city-skyline',
-          image: '/assets/aistudio/image_61923da2.png',
+          image: '/assets/aistudio/image_4bcf7cf3.png',
         },
       ],
     },
