@@ -489,29 +489,24 @@ export const HomePage: React.FC = () => {
           </div>
 
           <div className="lg:col-span-7">
-            <div className="flex items-end justify-between gap-4">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
-                  Travel Styles
-                </p>
-                <h2 className="mt-1 font-display text-3xl font-semibold text-[#35245F]">
-                  Popular Travel Experiences
-                </h2>
-              </div>
-              <Link
-                to="/experiences"
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#35245F] hover:text-[#087EAA] whitespace-nowrap shrink-0"
-              >
-                <span>All 12 experiences</span>
-                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </Link>
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
+                Travel Styles
+              </p>
+              <h2 className="mt-1 font-display text-3xl font-semibold text-[#35245F]">
+                Popular Travel Experiences
+              </h2>
             </div>
 
             <div className="mt-5 grid gap-4 sm:grid-cols-2">
               {featuredExperiences.map((exp) => (
                 <Link
                   key={exp.slug}
-                  to={`/experiences#${exp.slug}`}
+                  to={
+                    exp.categoryFilter
+                      ? `/packages?category=${encodeURIComponent(exp.categoryFilter)}`
+                      : '/packages'
+                  }
                   className="group flex items-center gap-4 rounded-xl border border-[#35245F]/12 bg-white p-3.5 transition-colors hover:border-[#087EAA]/45"
                 >
                   <div className="h-20 w-24 shrink-0 overflow-hidden rounded-lg">

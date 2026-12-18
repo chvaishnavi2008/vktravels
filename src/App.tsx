@@ -10,7 +10,6 @@ import { PackagesPage } from './pages/PackagesPage';
 import { PackageDetailPage } from './pages/PackageDetailPage';
 import { CarRentalsPage } from './pages/CarRentalsPage';
 import { HotelsPage } from './pages/HotelsPage';
-import { ExperiencesPage } from './pages/ExperiencesPage';
 import { GalleryPage } from './pages/GalleryPage';
 import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
@@ -48,7 +47,6 @@ export default function App() {
             <Route path="/packages/:slug" element={<PackageDetailPage />} />
             <Route path="/car-rentals" element={<CarRentalsPage />} />
             <Route path="/hotels" element={<HotelsPage />} />
-            <Route path="/experiences" element={<ExperiencesPage />} />
             <Route path="/gallery" element={<GalleryPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/contact" element={<ContactPage />} />

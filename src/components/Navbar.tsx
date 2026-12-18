@@ -9,7 +9,6 @@ const NAV_ITEMS = [
   { to: '/packages', label: 'Packages' },
   { to: '/car-rentals', label: 'Car Rentals' },
   { to: '/hotels', label: 'Hotels' },
-  { to: '/experiences', label: 'Experiences' },
   { to: '/about', label: 'About' },
   { to: '/contact', label: 'Contact' },
 ];
