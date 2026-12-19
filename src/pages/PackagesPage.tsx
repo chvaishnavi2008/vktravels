@@ -91,6 +91,12 @@ export const PackagesPage: React.FC = () => {
   const europePackages = internationalPackages.filter(
     (p) => p.destinationSlug === 'europe'
   );
+  const nepalPackages = internationalPackages.filter(
+    (p) => p.destinationSlug === 'nepal'
+  );
+  const sriLankaPackages = internationalPackages.filter(
+    (p) => p.destinationSlug === 'sri-lanka'
+  );
   const otherInternationalPackages = internationalPackages.filter(
     (p) =>
       p.destinationSlug !== 'dubai' &&
@@ -98,7 +104,9 @@ export const PackagesPage: React.FC = () => {
       p.destinationSlug !== 'malaysia' &&
       p.destinationSlug !== 'bali' &&
       p.destinationSlug !== 'vietnam' &&
-      p.destinationSlug !== 'europe'
+      p.destinationSlug !== 'europe' &&
+      p.destinationSlug !== 'nepal' &&
+      p.destinationSlug !== 'sri-lanka'
   );
   const filteredInternationalDestinations = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -590,6 +598,52 @@ export const PackagesPage: React.FC = () => {
                 </div>
                 <div className="grid gap-6 p-6 md:grid-cols-2 lg:grid-cols-3 sm:p-7">
                   {europePackages.map(renderPackageCard)}
+                </div>
+              </div>
+            )}
+
+            {/* Nepal Section under International Packages */}
+            {nepalPackages.length > 0 && (
+              <div
+                id="nepal-international-packages"
+                className="mt-8 overflow-hidden rounded-2xl border border-[#35245F]/15 bg-white shadow-[0_14px_38px_rgba(53,36,95,0.08)]"
+              >
+                <div className="bg-gradient-to-r from-[#241843] via-[#35245F] to-[#066287] px-6 py-7 sm:px-8">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#E8D9A8]">
+                    Himalayas · Nepal Collection
+                  </p>
+                  <h4 className="hero-text-shadow mt-1.5 font-display text-3xl font-semibold text-white sm:text-4xl">
+                    <span className="hero-gold-accent">Nepal</span> Holiday Packages ({nepalPackages.length})
+                  </h4>
+                  <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/88">
+                    Explore sacred Pashupatinath and Muktinath Temple pilgrimages alongside Kathmandu Valley heritage, Manakamana Temple, Jomsom mountain flights, and Pokhara’s Annapurna lakeside vistas.
+                  </p>
+                </div>
+                <div className="grid gap-6 p-6 md:grid-cols-2 lg:grid-cols-3 sm:p-7">
+                  {nepalPackages.map(renderPackageCard)}
+                </div>
+              </div>
+            )}
+
+            {/* Sri Lanka Section under International Packages */}
+            {sriLankaPackages.length > 0 && (
+              <div
+                id="sri-lanka-international-packages"
+                className="mt-8 overflow-hidden rounded-2xl border border-[#35245F]/15 bg-white shadow-[0_14px_38px_rgba(53,36,95,0.08)]"
+              >
+                <div className="bg-gradient-to-r from-[#241843] via-[#35245F] to-[#066287] px-6 py-7 sm:px-8">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#E8D9A8]">
+                    South Asia · Sri Lanka Collection
+                  </p>
+                  <h4 className="hero-text-shadow mt-1.5 font-display text-3xl font-semibold text-white sm:text-4xl">
+                    <span className="hero-gold-accent">Sri Lanka</span> Holiday Packages ({sriLankaPackages.length})
+                  </h4>
+                  <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/88">
+                    Walk the sacred Ramayana heritage trail across Munneswaram, Sigiriya, Trincomalee Koneswaram Temple, Kandy Temple of the Tooth, Seetha Amman Temple, and Nuwara Eliya’s misty tea highlands.
+                  </p>
+                </div>
+                <div className="grid gap-6 p-6 md:grid-cols-2 lg:grid-cols-3 sm:p-7">
+                  {sriLankaPackages.map(renderPackageCard)}
                 </div>
               </div>
             )}

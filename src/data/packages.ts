@@ -143,6 +143,97 @@ const europeMtTitlisImg = '/assets/aistudio/image_0b1ceebb.png';
 const europeCologneCathedralImg = '/assets/aistudio/image_42f76fc4.png';
 const europeRomeColosseumImg = '/assets/aistudio/image_2646ad92.png';
 const europeHeroPanoramaAlpsImg = '/assets/aistudio/image_da4c2018.png';
+const nepalDestinationHeroImg = '/assets/aistudio/image_86dc46e2.png';
+const nepalMuktinathImg = '/assets/aistudio/image_049ccbd8.png';
+const nepalPashupatinathImg = '/assets/aistudio/image_dc8cd2e8.png';
+const nepalManakamanaImg = '/assets/aistudio/image_fcb4a15a.png';
+const nepalPokharaPhewaLakeImg = '/assets/aistudio/image_6c250586.png';
+const nepalJomsomImg = '/assets/aistudio/image_72feff65.png';
+const nepalDurbarSquareImg = '/assets/aistudio/image_8d21a2b4.png';
+const nepalSwayambhunathImg = '/assets/aistudio/image_0b2911a5.png';
+
+const NEPAL_PHOTO_GALLERY = [
+  {
+    imageSrc: nepalDestinationHeroImg,
+    title: 'Annapurna & Pokhara Valley Panorama',
+    caption: 'Golden-hour Himalayan vista overlooking Machhapuchhre and the Pokhara valley.',
+  },
+  {
+    imageSrc: nepalMuktinathImg,
+    title: 'Muktinath Temple & 108 Sacred Water Spouts',
+    caption: 'Sacred mountain pilgrimage shrine framed by snow-capped Himalayan peaks.',
+  },
+  {
+    imageSrc: nepalPashupatinathImg,
+    title: 'Pashupatinath Temple, Kathmandu',
+    caption: 'Golden-roofed temple complex and ghats along the sacred Bagmati River.',
+  },
+  {
+    imageSrc: nepalManakamanaImg,
+    title: 'Manakamana Cable Car & Trishuli Valley',
+    caption: 'Scenic hillside cable car crossing lush valleys en route to Pokhara.',
+  },
+  {
+    imageSrc: nepalPokharaPhewaLakeImg,
+    title: 'Phewa Lake & Annapurna Reflections, Pokhara',
+    caption: 'Wooden boats moored beside calm waters reflecting the Annapurna range.',
+  },
+  {
+    imageSrc: nepalJomsomImg,
+    title: 'Jomsom & Mustang Himalayan Valley',
+    caption: 'Dramatic Kali Gandaki mountain valley en route to Muktinath.',
+  },
+  {
+    imageSrc: nepalDurbarSquareImg,
+    title: 'Kathmandu Durbar Square',
+    caption: 'Historic pagoda temples and intricate Newari courtyard architecture.',
+  },
+  {
+    imageSrc: nepalSwayambhunathImg,
+    title: 'Swayambhunath Stupa (Monkey Temple)',
+    caption: 'Hilltop stupa adorned with prayer flags overlooking Kathmandu Valley.',
+  },
+];
+
+const srilankaDestinationHeroImg = '/assets/aistudio/image_d3ec8120.png';
+const srilankaSigiriyaRockImg = '/assets/aistudio/image_668d5d43.png';
+const srilankaDambullaCaveImg = '/assets/aistudio/image_5cff85c3.png';
+const srilankaKoneswaramImg = '/assets/aistudio/image_47291796.png';
+const srilankaKandyToothImg = '/assets/aistudio/image_98e2890e.png';
+const srilankaSeethaAmmanImg = '/assets/aistudio/image_9aaf051b.png';
+
+const SRI_LANKA_PHOTO_GALLERY = [
+  {
+    imageSrc: srilankaDestinationHeroImg,
+    title: 'Sigiriya Lion Rock Fortress Panorama',
+    caption: 'Golden-hour aerial view of the ancient rock citadel rising above emerald forests.',
+  },
+  {
+    imageSrc: srilankaSigiriyaRockImg,
+    title: 'Sigiriya Lion’s Paw Entrance',
+    caption: 'Iconic carved rock staircase leading to the summit palace ruins.',
+  },
+  {
+    imageSrc: srilankaDambullaCaveImg,
+    title: 'Dambulla Cave Temple',
+    caption: 'Historic white colonnaded sanctuary beneath the rock overhang housing gilded Buddha statues.',
+  },
+  {
+    imageSrc: srilankaKoneswaramImg,
+    title: 'Koneswaram Temple, Trincomalee',
+    caption: 'Cliffside sacred temple and golden Shiva statue overlooking the Indian Ocean.',
+  },
+  {
+    imageSrc: srilankaKandyToothImg,
+    title: 'Temple of the Sacred Tooth Relic, Kandy',
+    caption: 'Royal Kandyan temple complex reflected across the tranquil waters of Kandy Lake.',
+  },
+  {
+    imageSrc: srilankaSeethaAmmanImg,
+    title: 'Seetha Amman Temple, Ashok Vatika',
+    caption: 'Vibrant Ramayana shrine set beside the forest stream in the central highlands.',
+  },
+];
 
 const BALI_PDF_BASE_INCLUSIONS = [
   'Private AC Vehicle for pickup and drop at all destinations.',
@@ -6040,8 +6131,11 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     overview:
       'A deeply rewarding Himalayan journey blending sacred heritage sites in Kathmandu Valley with tranquil mountain lakes and waterfalls in Pokhara.',
     priceNote: 'Price on enquiry — private cab & hotel grade customizable',
+    heroImage: nepalPokharaPhewaLakeImg,
+    cardImage: nepalPokharaPhewaLakeImg,
     scenicTheme: 'himalayan-peaks',
     paletteSeed: 12,
+    gallery: NEPAL_PHOTO_GALLERY,
     highlights: [
       'Pashupatinath Temple, Boudhanath & Swayambhunath',
       'Sarangkot Annapurna sunrise & Phewa Lake boating',
@@ -6055,12 +6149,12 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
     cancellationPolicy: 'Shared prior to confirmation.',
     days: [
-      { day: 1, title: 'Arrival in Kathmandu', placesCovered: 'Tribhuvan Airport · Thamel / Pashupatinath', activities: ['Airport greeting & evening Pashupatinath aarti visit'], travelInfo: 'Private transfer', meals: 'As confirmed', overnight: 'Kathmandu', theme: 'temple-gopuram' },
-      { day: 2, title: 'Drive to Pokhara via Manakamana', placesCovered: 'Trishuli Gorge · Manakamana · Pokhara', activities: ['Scenic river valley drive with optional cable car halt'], travelInfo: 'Approx. 205 km mountain road', meals: 'Breakfast', overnight: 'Pokhara', theme: 'himalayan-peaks' },
-      { day: 3, title: 'Sarangkot Sunrise & Pokhara Valley', placesCovered: 'Sarangkot · Davis Falls · Gupteshwor · Phewa Lake', activities: ['Annapurna dawn viewpoint, limestone falls & evening lake row'], travelInfo: 'Local Pokhara circuit', meals: 'Breakfast', overnight: 'Pokhara', theme: 'alpine-lake' },
-      { day: 4, title: 'Return to Kathmandu', placesCovered: 'Pokhara · Kathmandu', activities: ['Morning return journey and afternoon handicraft market stroll'], travelInfo: 'Approx. 205 km', meals: 'Breakfast', overnight: 'Kathmandu', theme: 'eastern-ghats' },
-      { day: 5, title: 'Kathmandu Valley Heritage', placesCovered: 'Boudhanath · Patan Durbar · Swayambhunath', activities: ['Explore Newari squares & monumental stupas'], travelInfo: 'Private city tour', meals: 'Breakfast', overnight: 'Kathmandu', theme: 'heritage-ruins' },
-      { day: 6, title: 'Kathmandu Departure', placesCovered: 'Tribhuvan Airport', activities: ['Scheduled transfer for return flight'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'himalayan-peaks' },
+      { day: 1, title: 'Arrival in Kathmandu', placesCovered: 'Tribhuvan Airport · Thamel / Pashupatinath', activities: ['Airport greeting & evening Pashupatinath aarti visit'], travelInfo: 'Private transfer', meals: 'As confirmed', overnight: 'Kathmandu', theme: 'temple-gopuram', image: nepalPashupatinathImg },
+      { day: 2, title: 'Drive to Pokhara via Manakamana', placesCovered: 'Trishuli Gorge · Manakamana · Pokhara', activities: ['Scenic river valley drive with optional cable car halt'], travelInfo: 'Approx. 205 km mountain road', meals: 'Breakfast', overnight: 'Pokhara', theme: 'himalayan-peaks', image: nepalManakamanaImg },
+      { day: 3, title: 'Sarangkot Sunrise & Pokhara Valley', placesCovered: 'Sarangkot · Davis Falls · Gupteshwor · Phewa Lake', activities: ['Annapurna dawn viewpoint, limestone falls & evening lake row'], travelInfo: 'Local Pokhara circuit', meals: 'Breakfast', overnight: 'Pokhara', theme: 'alpine-lake', image: nepalPokharaPhewaLakeImg },
+      { day: 4, title: 'Return to Kathmandu', placesCovered: 'Pokhara · Kathmandu', activities: ['Morning return journey and afternoon handicraft market stroll'], travelInfo: 'Approx. 205 km', meals: 'Breakfast', overnight: 'Kathmandu', theme: 'eastern-ghats', image: nepalDurbarSquareImg },
+      { day: 5, title: 'Kathmandu Valley Heritage', placesCovered: 'Boudhanath · Patan Durbar · Swayambhunath', activities: ['Explore Newari squares & monumental stupas'], travelInfo: 'Private city tour', meals: 'Breakfast', overnight: 'Kathmandu', theme: 'heritage-ruins', image: nepalSwayambhunathImg },
+      { day: 6, title: 'Kathmandu Departure', placesCovered: 'Tribhuvan Airport', activities: ['Scheduled transfer for return flight'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'himalayan-peaks', image: nepalDestinationHeroImg },
     ],
   },
   {
@@ -6080,6 +6174,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Explore Sri Lanka’s rich Ramayana trail, misty tea highlands, and golden western beaches with a dedicated chauffeur-guide.',
     priceNote: 'Price on enquiry — flights & ETA visa confirmed at booking',
     scenicTheme: 'tea-gardens',
+    gallery: SRI_LANKA_PHOTO_GALLERY,
     paletteSeed: 13,
     highlights: [
       'Pinnawala & Kandy Temple of the Tooth',
@@ -6094,9 +6189,9 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
     cancellationPolicy: 'Shared prior to confirmation.',
     days: [
-      { day: 1, title: 'Colombo Arrival to Kandy', placesCovered: 'Katunayake · Pinnawala · Kandy', activities: ['Drive inland to historic Kandy & evening cultural show'], travelInfo: 'Approx. 115 km', meals: 'As confirmed', overnight: 'Kandy', theme: 'temple-gopuram' },
+      { day: 1, title: 'Colombo Arrival to Kandy', placesCovered: 'Katunayake · Pinnawala · Kandy', activities: ['Drive inland to historic Kandy & evening cultural show'], travelInfo: 'Approx. 115 km', meals: 'As confirmed', overnight: 'Kandy', theme: 'temple-gopuram', image: srilankaKandyToothImg },
       { day: 2, title: 'Kandy to Nuwara Eliya Tea Hills', placesCovered: 'Peradeniya · Ramboda Falls · Nuwara Eliya', activities: ['Tea factory visit & cool mountain estate tour'], travelInfo: 'Approx. 80 km', meals: 'Breakfast', overnight: 'Nuwara Eliya', theme: 'tea-gardens' },
-      { day: 3, title: 'Nuwara Eliya & Seetha Amman Temple', placesCovered: 'Gregory Lake · Hakgala · Seetha Amman', activities: ['Ramayana trail temples & botanical gardens'], travelInfo: 'Local circuit', meals: 'Breakfast', overnight: 'Nuwara Eliya', theme: 'eastern-ghats' },
+      { day: 3, title: 'Nuwara Eliya & Seetha Amman Temple', placesCovered: 'Gregory Lake · Hakgala · Seetha Amman', activities: ['Ramayana trail temples & botanical gardens'], travelInfo: 'Local circuit', meals: 'Breakfast', overnight: 'Nuwara Eliya', theme: 'eastern-ghats', image: srilankaSeethaAmmanImg },
       { day: 4, title: 'Descend to Bentota Coast', placesCovered: 'Kitulgala · Bentota Beach', activities: ['Scenic descent to Madu River & sandy coast'], travelInfo: 'Approx. 210 km', meals: 'Breakfast', overnight: 'Bentota', theme: 'coastal-palm' },
       { day: 5, title: 'Colombo City Orientation', placesCovered: 'Galle Face Green · Colombo', activities: ['Afternoon coastal drive to Colombo markets & landmarks'], travelInfo: 'Approx. 85 km', meals: 'Breakfast', overnight: 'Colombo', theme: 'city-skyline' },
       { day: 6, title: 'Colombo Departure', placesCovered: 'Bandaranaike Airport', activities: ['Transfer for return flight'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'coastal-palm' },
@@ -6991,6 +7086,340 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         overnight: 'Departure',
         theme: 'heritage-ruins',
         image: europePisaTowerImg,
+      },
+    ],
+  },
+  {
+    slug: 'nepal-muktinath-temple-tour-4n-5d',
+    title: 'Nepal – Muktinath Temple Tour',
+    destinationName: 'Nepal',
+    destinationSlug: 'nepal',
+    scope: 'international',
+    regionLabel: 'Nepal · Kathmandu, Pokhara & Jomsom',
+    durationLabel: '4 Nights / 5 Days',
+    nights: 4,
+    daysCount: 5,
+    categories: ['Temple Tours', 'Cultural Experiences', 'Hill Stations'],
+    shortDescription:
+      'Sacred Muktinath Temple darshan in Jomsom by mountain flight and sharing jeep, paired with Pashupatinath Temple, Manakamana Temple en route to Pokhara, Kathmandu Durbar Square, and Swayambhunath Stupa.',
+    overview:
+      'A 4 Nights / 5 Days pilgrimage and sightseeing journey across Kathmandu, Pokhara, Jomsom, and the sacred Muktinath Temple. Experience Pashupatinath Temple (and Budhanilkantha Temple if time allows), a scenic drive to Pokhara via Manakamana Temple (cable car at additional cost) with Annapurna views by the lakeside, a morning flight from Pokhara to Jomsom followed by a sharing-jeep darshan to Muktinath Temple, and Kathmandu heritage highlights including Kathmandu Durbar Square and Swayambhunath Stupa (Monkey Temple). Note: The supplied 3-page sample PDF contains conflicting Day 01 descriptions and lists 5 total hotel nights against a 4N/5D title—see Confirmation Notes below.',
+    priceNote:
+      'Package price is not published in the supplied PDF. Contact VK Travels for current tariff, travel dates, and final confirmed itinerary/night count.',
+    heroImage: nepalDestinationHeroImg,
+    cardImage: nepalMuktinathImg,
+    scenicTheme: 'himalayan-peaks',
+    paletteSeed: 1205,
+    showHighlightsOnCard: true,
+    featured: true,
+    gallery: NEPAL_PHOTO_GALLERY,
+    highlights: [
+      'Sacred Muktinath Temple darshan & religious rituals via Jomsom sharing jeep',
+      'Pokhara – Jomsom – Pokhara mountain flight tickets included',
+      'Muktinath permit included in package',
+      'Pashupatinath Temple & optional Budhanilkantha Temple (reclining Lord Vishnu, if time allows)',
+      'Manakamana Temple visit en route to Pokhara (cable car at additional cost)',
+      'Pokhara lakeside evening with Annapurna range views',
+      'Kathmandu Durbar Square & Swayambhunath Stupa (Monkey Temple) panoramic view',
+      'Private A/C vehicle for airport transfers & sightseeing + Breakfast & Dinner plan',
+    ],
+    accommodationSummary:
+      'PDF lists 3N Kathmandu + 1N Pokhara + 1N Jomsom (5 nights total — verify vs 4N/5D title)',
+    accommodationDetails: [
+      'Kathmandu: 3 nights accommodation with breakfast & dinner (listed verbatim in PDF Inclusions; itinerary shows 2 overnights — confirm with VK Travels)',
+      'Pokhara: 1 night accommodation with breakfast & dinner',
+      'Jomsom: 1 night accommodation with breakfast & dinner',
+      'Note: Specific hotel names/categories are not listed in the supplied PDF.',
+    ],
+    mealsAndStayNote:
+      'Meal plan per PDF Inclusions covers Breakfast and Dinner at all listed accommodations (3 nights Kathmandu, 1 night Pokhara, 1 night Jomsom — total 5 nights stated vs 4N/5D title; daily lunch is excluded). Confirm final hotel names and exact night count with VK Travels before booking.',
+    inclusions: [
+      '3 nights accommodation at Kathmandu with breakfast & dinner (as stated verbatim in PDF — confirm vs 4N/5D title)',
+      '1 night accommodation in Pokhara with breakfast & dinner',
+      '1 night accommodation at Jomsom with breakfast & dinner',
+      'Pokhara – Jomsom – Pokhara flight ticket',
+      'Jomsom – Muktinath – Jomsom sharing jeep',
+      'Muktinath permit',
+      'All airport transfers and sightseeing by private A/C vehicle',
+      'All applicable taxes',
+    ],
+    exclusions: [
+      'Airfare (international / mainline flights; Pokhara–Jomsom–Pokhara sector is listed under Inclusions)',
+      'Daily lunch',
+      'Entry tickets of temple / monastery',
+      'Manakamana cable car ticket (accessible at additional cost)',
+      'Any charges arising because of flight delay / cancellation etc.',
+    ],
+    visaInfo:
+      'Document-Provided Reference Information (Verify Current Official Entry & Immigration Rules Before Departure): The supplied PDF notes — (1) Travel Documents / Passports: Citizens of all countries except India require a valid passport to enter Nepal. Indian nationals must carry a Valid Passport, Election Commission Voter ID with photo, or Identity Card issued by the Embassy of India in Kathmandu (for flights to Kathmandu); the PDF also mentions Indian Government-issued ID for road/train entry. For Indian children below 18 years, the PDF lists school ID, birth certificate, or college ID clearly showing photo, school/college name, date of birth, and class. (2) Visas: Indian nationals do not require a visa to enter Nepal. Most other nationalities may obtain a visa on arrival; however, nationals of Nigeria, Ghana, Zimbabwe, Swaziland (Eswatini), Cameroon, Somalia, Liberia, Ethiopia, Iraq, Palestine, and Afghanistan are listed in the PDF as needing a visa obtained prior to travel. (3) Visa on Arrival Validity & Reference Fees (per PDF): Requires a landing card, passport photograph (carry in hand luggage), and fee payment — US$ 25 (or equivalent convertible currency) multiple entries for 15 days; US$ 40 multiple entries for 30 days; US$ 100 multiple entries for 90 days. Maximum stay noted as 150 days in a visa year. IMPORTANT: Entry rules, acceptable Indian IDs (especially for minors/road vs air), eligible visa-on-arrival nationalities, and fee slabs can change—always verify live guidelines on the official Nepal Department of Immigration website and with your airline/VK Travels before departure.',
+    importantInfo: [
+      'Manakamana Temple Cable Car (Day 02): Accessible by cable car at additional cost (ticket excluded from package).',
+      'Optional Temple Timing: Budhanilkantha Temple (reclining statue of Lord Vishnu) is covered only if time allows.',
+      'Pokhara – Jomsom Flights (Days 03–04): Mountain flights are subject to Himalayan weather; charges arising from flight delays or cancellations are excluded per the PDF.',
+      'Day 05 Drop Timing: Evening 7:00 pm drop at Kathmandu Airport for return journey as listed in the PDF.',
+      'Confirm Hotel Names & Final Transfers: The sample PDF does not list hotel names, tariff, or whether Day 04 Pokhara-to-Kathmandu transfer is by flight or road.',
+    ],
+    paymentPolicy:
+      'Specific payment schedule and deposit slabs are not included in the supplied 3-page sample PDF; confirm directly on your official VK Travels quotation and booking form.',
+    cancellationPolicy:
+      'Specific cancellation and refund terms are not included in the supplied 3-page sample PDF; confirm directly on your official VK Travels quotation and booking form.',
+    verificationNotes: [
+      'Source Contradiction — Two Versions of Day 01: Page 1 of the PDF prints two different Day 01 headings — Version A lists arrival, hotel check-in, and overnight in Kathmandu only; Version B additionally includes visiting Pashupatinath Temple and optional Budhanilkantha Temple (which are also repeated under Day 05). Confirm with VK Travels which Day 01 schedule applies before final booking.',
+      'Source Contradiction — 5 Total Nights Listed vs 4N/5D Title: The package title and itinerary state 4 Nights / 5 Days (4 overnights: Kathmandu, Pokhara, Jomsom, Kathmandu), whereas Package Includes lists 3 nights Kathmandu + 1 night Pokhara + 1 night Jomsom = 5 nights total. Confirm exact Kathmandu night count with VK Travels prior to confirmation.',
+      'Day 04 Transfer Mode & Airfare Scope: Day 04 states “Upon arrival at airport, transfer to Kathmandu hotel check in” without specifying whether Pokhara → Kathmandu is by road or domestic flight. Confirm exact transport mode and mainline airfare exclusions on your official quotation.',
+      'Visa & ID Reference Notice: Page 3 visa-on-arrival fees, nationality lists (using legacy name “Swaziland”), and child/Indian ID rules come from the sample PDF and must be reconfirmed with the Nepal Department of Immigration and your airline before travel.',
+    ],
+    seoTitle: 'Nepal – Muktinath Temple Tour (4 Nights / 5 Days) | VK Travels',
+    seoDescription:
+      '4 Nights / 5 Days Nepal – Muktinath Temple Tour covering Kathmandu, Pashupatinath, Manakamana Temple, Pokhara, Jomsom flight, and Muktinath darshan with breakfast & dinner.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Nepal – Muktinath Temple Tour (4 Nights / 5 Days). Please confirm the final Day 1 schedule, exact Kathmandu night count (2N vs 3N), Day 4 Pokhara–Kathmandu transfer, hotels, and official quotation.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrival in Kathmandu & Pashupatinath Temple Visit (Two PDF Versions)',
+        placesCovered: 'Kathmandu International Airport · Hotel · Pashupatinath Temple · Budhanilkantha Temple (if time allows)',
+        activities: [
+          'PDF Version A (Arrival Only): Upon arrival at Kathmandu International Airport, be warmly received by our representative, transfer to your hotel, complete check-in, and stay overnight in Kathmandu.',
+          'PDF Version B (Arrival & Temple Visit): Upon arrival at Kathmandu International Airport, meet our representative, transfer to your hotel, and complete check-in.',
+          'After a short rest (Version B), visit the sacred Pashupatinath Temple, a significant Hindu pilgrimage site dedicated to Lord Shiva.',
+          'If time allows (Version B), visit the Budhanilkantha Temple (listed as “Budhani lakantha Temple” in PDF) featuring a reclining statue of Lord Vishnu.',
+          'Overnight stay at hotel in Kathmandu. (Note: Confirm Version A vs Version B with VK Travels before booking.)',
+        ],
+        travelInfo: 'Kathmandu International Airport pickup & private A/C vehicle transfers',
+        meals: 'Dinner (Breakfast & Dinner plan listed in PDF inclusions — confirm arrival-day meal)',
+        overnight: 'Kathmandu',
+        theme: 'temple-gopuram',
+        image: nepalPashupatinathImg,
+      },
+      {
+        day: 2,
+        title: 'Kathmandu to Pokhara via Manakamana Temple',
+        placesCovered: 'Kathmandu · Manakamana Temple (Cable Car — additional cost) · Pokhara Lakeside · Annapurna Views',
+        activities: [
+          'After breakfast, check out from the hotel and drive to Pokhara.',
+          'En route, visit the Manakamana Temple, accessible by cable car (additional cost / ticket excluded). Seek blessings at the temple and enjoy the scenic views.',
+          'Continue the journey to Pokhara and check in at your hotel.',
+          'Enjoy the evening free to explore the lakeside area and take in breathtaking views of the Annapurna range before overnight stay.',
+        ],
+        travelInfo: 'Private A/C vehicle drive: Kathmandu → Manakamana → Pokhara',
+        meals: 'Breakfast & Dinner (Lunch excluded)',
+        overnight: 'Pokhara',
+        theme: 'himalayan-peaks',
+        image: nepalManakamanaImg,
+      },
+      {
+        day: 3,
+        title: 'Fly to Jomsom & Muktinath Temple Visit',
+        placesCovered: 'Pokhara Airport · Jomsom · Muktinath Temple (Sharing Jeep)',
+        activities: [
+          'Early morning, transfer to the airport for your flight from Pokhara to Jomsom (included).',
+          'From Jomsom, proceed to Muktinath Temple by sharing jeep (included) for a spiritual darshan.',
+          'Explore the sacred Muktinath Temple (Muktinath permit included) and take part in religious rituals.',
+          'After the visit, drive back to Jomsom and spend the evening at leisure before overnight stay in Jomsom.',
+        ],
+        travelInfo: 'Pokhara–Jomsom flight & Jomsom–Muktinath–Jomsom sharing jeep',
+        meals: 'Breakfast & Dinner (Lunch excluded)',
+        overnight: 'Jomsom',
+        theme: 'himalayan-peaks',
+        image: nepalMuktinathImg,
+        secondaryImage: nepalJomsomImg,
+        secondaryImageAlt: 'Jomsom village and Kali Gandaki valley framed by Mustang Himalayan peaks',
+      },
+      {
+        day: 4,
+        title: 'Fly to Pokhara & Kathmandu Transfer',
+        placesCovered: 'Jomsom Airport · Pokhara · Kathmandu',
+        activities: [
+          'Early morning, fly back to Pokhara from Jomsom (included).',
+          'Upon arrival at the airport, transfer to Kathmandu and complete hotel check-in (confirm with VK Travels whether Pokhara–Kathmandu transfer is by road or domestic flight).',
+          'Overnight stay at hotel in Kathmandu.',
+        ],
+        travelInfo: 'Jomsom–Pokhara flight & transfer to Kathmandu (mode to be confirmed)',
+        meals: 'Breakfast & Dinner (Lunch excluded)',
+        overnight: 'Kathmandu',
+        theme: 'alpine-lake',
+        image: nepalPokharaPhewaLakeImg,
+        secondaryImage: nepalJomsomImg,
+        secondaryImageAlt: 'Morning departure from Jomsom amidst the Mustang Himalayas',
+      },
+      {
+        day: 5,
+        title: 'Kathmandu Local Sightseeing & Kathmandu Airport Drop',
+        placesCovered: 'Pashupatinath Temple · Budhanilkantha Temple (if time allows) · Kathmandu Durbar Square · Swayambhunath Stupa (Monkey Temple) · Kathmandu Airport',
+        activities: [
+          'Early after breakfast, check out from the hotel and proceed for Kathmandu local sightseeing.',
+          'Visit the sacred Pashupatinath Temple, a significant Hindu pilgrimage site dedicated to Lord Shiva (confirm repeat visit vs Day 01 Version B).',
+          'If time allows, visit the Budhanilkantha Temple featuring a reclining statue of Lord Vishnu.',
+          'Visit Kathmandu Durbar Square, a historical palace complex with impressive architecture and rich cultural heritage.',
+          'Continue to Swayambhunath Stupa (Monkey Temple) to experience panoramic views of the city.',
+          'Evening 7:00 pm drop at Kathmandu Airport for your return journey. Services conclude with VK Travels.',
+        ],
+        travelInfo: 'Private A/C vehicle sightseeing & 7:00 pm Kathmandu Airport drop',
+        meals: 'Breakfast (Dinner/Lunch not included post check-out — confirm)',
+        overnight: 'Departure',
+        theme: 'heritage-ruins',
+        image: nepalDurbarSquareImg,
+        secondaryImage: nepalSwayambhunathImg,
+        secondaryImageAlt: 'Swayambhunath Stupa (Monkey Temple) overlooking Kathmandu Valley',
+      },
+    ],
+  },
+  {
+    slug: 'sri-lanka-ramayana-tour-3n-4d',
+    title: 'Sri Lanka – Ramayana Tour',
+    destinationName: 'Sri Lanka',
+    destinationSlug: 'sri-lanka',
+    scope: 'international',
+    regionLabel: 'Sri Lanka · Dambulla, Trincomalee, Kandy & Nuwara Eliya',
+    durationLabel: '3 Nights / 4 Days',
+    nights: 3,
+    daysCount: 4,
+    categories: ['Temple Tours', 'Cultural Experiences', 'Family Holidays'],
+    shortDescription:
+      'Sacred 3N/4D Sri Lanka Ramayana pilgrimage covering Munneswaram, Manavari, Dambulla Cave Temple, Sigiriya (Ravan Palace), Trincomalee Koneswaram Temple & Sakti Peetam, Sri Baktha Hanuman, Seetha Amman Temple, Ashok Vatika & Temple of the Tooth with Full Board meals.',
+    overview:
+      'A dedicated 3 Nights / 4 Days Ramayana heritage and temple pilgrimage across Sri Lanka’s sacred heartland. Travel by private vehicle from Bandaranaike International Airport through Munneswaram and Manavari Temples, Dambulla Cave Temple, and Sigiriya (Ravan Palace), followed by a full-day Trincomalee excursion visiting Fort Fredrick, Koneswaram Temple, Lover’s Leap, Sakti Peetam, and Hot Water Wells. Journey via Kandy to Nuwara Eliya covering Seetha Kotuwa, Dunuwila, Laggala, Weragantota, Sri Baktha Hanuman Temple, Seetha Amman Temple, Ashok Vatika (Ashoka Vanam), Hakgala Botanical Gardens, Gregory Lake, and the Temple of the Tooth, with Full Board meals (all 3 meals) per the itinerary.',
+    priceNote:
+      'Package price is not published in the supplied PDF. Contact VK Travels for current tariff, travel dates, confirmed hotels, and official booking quotation.',
+    scenicTheme: 'tea-gardens',
+    heroImage: srilankaDestinationHeroImg,
+    cardImage: srilankaSigiriyaRockImg,
+    gallery: SRI_LANKA_PHOTO_GALLERY,
+    paletteSeed: 1304,
+    showHighlightsOnCard: true,
+    featured: true,
+    highlights: [
+      'Munneswaram Temple, Manavari Temple, Dambulla Cave Temple & Sigiriya (Ravan Palace)',
+      'Trincomalee Day Excursion: Fort Fredrick, Koneswaram Temple, Lover’s Leap, Sakti Peetam & Hot Water Wells',
+      'Kandy & Nuwara Eliya Ramayana trail: Seetha Kotuwa, Dunuwila, Laggala, Weragantota & Sri Baktha Hanuman Temple',
+      'Seetha Amman Temple, Ashok Vatika (Ashoka Vanam), Hakgala Botanical Gardens, Gregory Lake & Temple of the Tooth',
+      'Full Board Meal Plan — All 3 Meals included as per itinerary',
+      'All sightseeing by private vehicle (fuel, driver allowance, tollgates & parking included)',
+      '2 nights Dambulla (Goddess Garden Sigiriya / 3* similar) + 1 night Nuwara Eliya (Hotels Jojos / 3* similar)',
+    ],
+    accommodationSummary: '2N Dambulla + 1N Nuwara Eliya (Deluxe Room · 3*/Similar)',
+    accommodationDetails: [
+      'Dambulla (02 nights): Deluxe Room in 3*/Similar Hotel (PDF spells “Dumbulla”; itinerary names Goddess Garden Sigiriya)',
+      'Nuwara Eliya (01 night): Deluxe Room in 3*/Similar Hotel (itinerary names Hotels Jojos, Nuwara Eliya)',
+    ],
+    mealsAndStayNote:
+      'All meals are included as per the itinerary — Full Board Basis (all 3 meals) is listed for Day 01, Day 02, and Day 03. (PDF prints “Full Full Board Basis (All 3 Meals)”.) Confirm exact arrival-day meal slot on Day 01 and breakfast arrangement prior to the 7:00 AM checkout on Day 04 with VK Travels.',
+    inclusions: [
+      '2 Nights Accommodation in Deluxe Room in 3*/Similar Hotel in Dambulla (spelled “Dumbulla” in PDF; Goddess Garden Sigiriya named in itinerary)',
+      '1 Night Accommodation in Deluxe Room in 3*/Similar Hotel in Nuwara Eliya (Hotels Jojos named in itinerary)',
+      'All Meals as per the Itinerary (Full Board Basis — all 3 meals on Days 1–3)',
+      'All Sightseeing by Private vehicle',
+      'Vehicle Charges, Fuel Charges, Driver Allowance, Tollgates & Parking Charges',
+      'Service Charge',
+    ],
+    exclusions: [
+      'Air Fare',
+      'Visa Fare',
+      'Entry Tickets / Adventure Rides / Tickets',
+      'Any other Not Mentioned in Above Itinerary',
+    ],
+    visaInfo:
+      'Visa fare is excluded from the package. Travellers must verify current Sri Lanka ETA / visa requirements, fees, and passport validity with official Sri Lanka immigration or VK Travels prior to departure.',
+    importantInfo: [
+      'Day 01 Airport Pickup: 12:30 PM pickup from Bandaranaike International Airport (Colombo) and drive to Dambulla.',
+      'Day 02 Excursion Departure: Early 7:00 AM departure after breakfast for the full-day Trincomalee excursion.',
+      'Day 04 Departure Drop: 7:00 AM checkout from Nuwara Eliya and drive to Colombo for 12:00 PM drop at Bandaranaike International Airport.',
+      'Written Cancellation Notice: Per the PDF, any cancellation requires written notification or e-mail from the person who made the booking to VK Travels.',
+      'Entry Tickets Excluded: All temple, monument, garden, and attraction entry tickets as well as adventure rides are payable directly.',
+    ],
+    paymentPolicy:
+      '30 days or more before departure: 25% of total cost | 29–20 days before departure: 50% of total cost | 19 days or less before departure: 100% of total cost. Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure.',
+    paymentPolicyPoints: [
+      '30 days or more before date of departure: 25% of total cost.',
+      '29 – 20 days before date of departure: 50% of total cost.',
+      '19 days or less before date of departure: 100% of total cost.',
+      'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure.',
+    ],
+    cancellationPolicy:
+      'Written/e-mail notification required. Charges per person: 30 days or more before departure: 25% | 29–20 days before departure: 50% | Less than 19 days before departure: 100% (see Confirmation Notes regarding the 19-day boundary ambiguity).',
+    cancellationPolicyPoints: [
+      'You or any member of your party may cancel their travel arrangements at any time. Written notification or an e-mail to that effect from the person who made the booking must be received at our office.',
+      'Cancellation charges per person — 30 days or more before departure: 25% of total cost.',
+      'Cancellation charges per person — 29 – 20 days before departure: 50% of total cost.',
+      'Cancellation charges per person — Less than 19 days before departure: 100% of total cost.',
+    ],
+    verificationNotes: [
+      'Cancellation Policy Boundary Ambiguity (19–20 Days): The PDF lists 50% retention for “29 – 20 days before departure” and 100% retention for “Less than 19 days before departure” — leaving exactly 19 days prior unspecified (whereas the Payment Policy states “19 days or less”). Confirm the exact rule for cancellations 19 days before departure with VK Travels prior to booking.',
+      'Payment Policy Cutoff Clarification: The Advance Booking Fee schedule states 100% is due “19 days or less before date of departure”, while the Important notice states bookings are liable to be cancelled if 100% payment is not received “less than 20 days before date of departure”—confirm the exact due date on your official quotation.',
+      'Sightseeing Pace & Drive-Time Confirmation: Day 01 combines a 12:30 PM Colombo pickup with Munneswaram, Manavari, Dambulla Cave Temple, and Sigiriya; Day 03 combines 10 temple/heritage stops from Dambulla through Kandy to Nuwara Eliya; and Day 04 drives Nuwara Eliya (7:00 AM) to Colombo Airport (12:00 PM). Confirm realistic timing, order of visits, and Day 01/Day 04 meal slots directly with VK Travels.',
+      'PDF Spelling & Hotel Naming: Source PDF spells Dambulla as “Dumbulla”, Nuwara Eliya hotel as “Hotels Jojos”, and repeats “Full Full Board Basis”. Specific confirmed properties (3*/similar) should be verified at booking.',
+    ],
+    seoTitle: 'Sri Lanka – Ramayana Tour (3 Nights / 4 Days) | VK Travels',
+    seoDescription:
+      '3 Nights / 4 Days Sri Lanka Ramayana Tour covering Munneswaram, Manavari, Dambulla, Sigiriya (Ravan Palace), Trincomalee Koneswaram Temple, Kandy Temple of the Tooth, Seetha Amman Temple & Ashok Vatika.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Sri Lanka – Ramayana Tour (3 Nights / 4 Days). Please share current tariff, confirmed hotel names, exact 19-day cancellation policy clarification, and travel dates.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrival at Colombo & Dambulla (Munneswaram, Manavari, Dambulla Cave & Sigiriya)',
+        placesCovered: 'Bandaranaike International Airport · Munneswaram Temple · Manavari Temple · Dambulla Cave Temple · Sigiriya (Ravan Palace)',
+        activities: [
+          '12:30 PM pickup from Bandaranaike International Airport (Colombo) and drive toward Dambulla.',
+          'Visit Munneswaram Temple and Manavari Temple along the sacred Ramayana trail.',
+          'Proceed to Dambulla Cave Temple and Sigiriya (Ravan Palace), as named in the source PDF.',
+          'Check in for overnight stay at Goddess Garden Sigiriya (3*/similar in Dambulla).',
+        ],
+        travelInfo: 'Private vehicle pickup at 12:30 PM from Colombo Airport & drive to Dambulla / Sigiriya',
+        meals: 'Full Board Basis (All 3 Meals — confirm Day 1 arrival meal slot)',
+        overnight: 'Goddess Garden Sigiriya (Dambulla)',
+        theme: 'heritage-ruins',
+        image: srilankaSigiriyaRockImg,
+        secondaryImage: srilankaDambullaCaveImg,
+        secondaryImageAlt: 'Dambulla Cave Temple white colonnaded rock facade with gilded Buddha',
+      },
+      {
+        day: 2,
+        title: 'Trincomalee Day Excursion',
+        placesCovered: 'Fort Fredrick · Koneswaram Temple · Lover’s Leap · Sakti Peetam · Hot Water Wells',
+        activities: [
+          'Depart early at 7:00 AM after breakfast for a full-day excursion to coastal Trincomalee.',
+          'Visit Fort Fredrick, the cliffside sacred Koneswaram Temple, Lover’s Leap viewpoint, Sakti Peetam, and the Hot Water Wells.',
+          'Return to Goddess Garden Sigiriya for dinner and overnight stay.',
+        ],
+        travelInfo: 'Private vehicle full-day return excursion from Dambulla/Sigiriya to Trincomalee',
+        meals: 'Full Board Basis (All 3 Meals)',
+        overnight: 'Goddess Garden Sigiriya (Dambulla)',
+        theme: 'coastal-palm',
+        image: srilankaKoneswaramImg,
+      },
+      {
+        day: 3,
+        title: 'Nuwara Eliya via Kandy (Ramayana Trail & Temple of the Tooth)',
+        placesCovered: 'Seetha Kotuwa · Dunuwila · Laggala · Weragantota · Sri Baktha Hanuman Temple · Seetha Amman Temple · Ashok Vatika (Ashoka Vanam) · Hakgala Botanical Gardens · Gregory Lake · Temple of the Tooth',
+        activities: [
+          'Check out from the hotel after breakfast and proceed via Kandy toward the misty highlands of Nuwara Eliya.',
+          'Sightseeing sites listed in the PDF include Seetha Kotuwa, Dunuwila, Laggala, Weragantota, and Sri Baktha Hanuman Temple.',
+          'Continue to Seetha Amman Temple, Ashok Vatika (Ashoka Vanam), Hakgala Botanical Gardens, Gregory Lake, and the sacred Temple of the Tooth.',
+          'Check in for overnight stay at Hotels Jojos (Nuwara Eliya).',
+        ],
+        travelInfo: 'Private vehicle drive: Dambulla → Kandy → Nuwara Eliya sightseeing circuit',
+        meals: 'Full Board Basis (All 3 Meals)',
+        overnight: 'Hotels Jojos (Nuwara Eliya)',
+        theme: 'temple-gopuram',
+        image: srilankaKandyToothImg,
+        secondaryImage: srilankaSeethaAmmanImg,
+        secondaryImageAlt: 'Seetha Amman Temple beside the forest stream in Ashok Vatika',
+      },
+      {
+        day: 4,
+        title: 'Colombo Drop (Bandaranaike International Airport)',
+        placesCovered: 'Nuwara Eliya · Colombo · Bandaranaike International Airport',
+        activities: [
+          'Check out at 7:00 AM from Hotels Jojos, Nuwara Eliya, and drive down to Colombo.',
+          '12:00 PM drop at Bandaranaike International Airport (Colombo Airport).',
+          '“VK Travels service ends here” with sweet memories — thank you for choosing us.',
+        ],
+        travelInfo: 'Private vehicle drive: Nuwara Eliya (7:00 AM) → Colombo Airport (12:00 PM drop)',
+        meals: 'As per itinerary (confirm packed/early breakfast timing before 7:00 AM checkout)',
+        overnight: 'Departure',
+        theme: 'tea-gardens',
       },
     ],
   },

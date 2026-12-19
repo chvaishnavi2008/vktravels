@@ -29,6 +29,15 @@ import sgNightSafariImg from '../assets/images/singapore_night_safari_1797581071
 import sgCableCarImg from '../assets/images/singapore_cable_car_1797581074011.jpg';
 import dubai4n5dBurjKhalifaImg from '../assets/images/dubai_4n5d_burj_khalifa.jpg';
 
+const nepalDestinationHeroImg = '/assets/aistudio/image_86dc46e2.png';
+const nepalPashupatinathImg = '/assets/aistudio/image_dc8cd2e8.png';
+const nepalPokharaPhewaLakeImg = '/assets/aistudio/image_6c250586.png';
+const nepalDurbarSquareImg = '/assets/aistudio/image_8d21a2b4.png';
+const nepalSwayambhunathImg = '/assets/aistudio/image_0b2911a5.png';
+const srilankaDestinationHeroImg = '/assets/aistudio/image_d3ec8120.png';
+const srilankaSigiriyaRockImg = '/assets/aistudio/image_668d5d43.png';
+const srilankaKandyToothImg = '/assets/aistudio/image_98e2890e.png';
+
 export interface StateDirectoryGroup {
   state: string;
   region: 'South India' | 'West & Central India' | 'North & Himalayas' | 'East & North-East India' | 'Islands';
@@ -1229,6 +1238,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     country: 'Nepal',
     scope: 'international',
     featured: true,
+    heroImage: nepalDestinationHeroImg,
     scenicTheme: 'himalayan-peaks',
     paletteSeed: 12,
     tagline: 'Kathmandu Valley stupas, Phewa Lake Annapurna reflections, Pashupatinath, and Chitwan wildlife.',
@@ -1239,9 +1249,10 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     indicativeBudgetInr: '₹24,000 – ₹48,000 per person excluding flights (indicative estimate, subject to confirmation)',
     categories: ['Temple Tours', 'Hill Stations', 'Adventure', 'Cultural Experiences'],
     attractions: [
-      { name: 'Pashupatinath & Boudhanath', location: 'Kathmandu', description: 'Sacred Bagmati river temple complex and monumental Tibetan-style peace stupa.', theme: 'temple-gopuram' },
-      { name: 'Pokhara Phewa Lake & Sarangkot', location: 'Pokhara', description: 'Mirror-still alpine lake reflecting Machhapuchhre and dawn views across Annapurna.', theme: 'alpine-lake' },
-      { name: 'Patan & Bhaktapur Durbar Squares', location: 'Kathmandu Valley', description: 'Masterworks of carved timber balconies, pagoda roofs, and stone courtyards.', theme: 'heritage-ruins' },
+      { name: 'Pashupatinath & Boudhanath', location: 'Kathmandu', description: 'Sacred Bagmati river temple complex and monumental Tibetan-style peace stupa.', theme: 'temple-gopuram', image: nepalPashupatinathImg },
+      { name: 'Pokhara Phewa Lake & Sarangkot', location: 'Pokhara', description: 'Mirror-still alpine lake reflecting Machhapuchhre and dawn views across Annapurna.', theme: 'alpine-lake', image: nepalPokharaPhewaLakeImg },
+      { name: 'Patan & Bhaktapur Durbar Squares', location: 'Kathmandu Valley', description: 'Masterworks of carved timber balconies, pagoda roofs, and stone courtyards.', theme: 'heritage-ruins', image: nepalDurbarSquareImg },
+      { name: 'Swayambhunath Stupa (Monkey Temple)', location: 'Kathmandu', description: 'Hilltop golden-spired stupa draped in prayer flags with sweeping panoramic views across Kathmandu Valley.', theme: 'temple-gopuram', image: nepalSwayambhunathImg },
       { name: 'Chitwan National Park', location: 'Terai Plains', description: 'Lush sal forest reserve renowned for river canoeing and one-horned rhinos.', theme: 'waterfall-mist' },
     ],
     thingsToDo: [
@@ -1266,6 +1277,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     scope: 'international',
     featured: true,
     scenicTheme: 'tea-gardens',
+    heroImage: srilankaDestinationHeroImg,
     paletteSeed: 13,
     tagline: 'Ramayana heritage trails, misty Nuwara Eliya tea hills, ancient rock fortresses, and golden shores.',
     overview:
@@ -1275,9 +1287,9 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     indicativeBudgetInr: '₹34,000 – ₹64,000 per person excluding flights (indicative estimate, subject to confirmation)',
     categories: ['Cultural Experiences', 'Temple Tours', 'Hill Stations', 'Family Holidays'],
     attractions: [
-      { name: 'Temple of the Tooth & Kandy Lake', location: 'Kandy', description: 'Sacred hillside heritage city preserving centuries of royal Kandyan tradition.', theme: 'temple-gopuram' },
+      { name: 'Temple of the Tooth & Kandy Lake', location: 'Kandy', description: 'Sacred hillside heritage city preserving centuries of royal Kandyan tradition.', theme: 'temple-gopuram', image: srilankaKandyToothImg },
       { name: 'Nuwara Eliya & Nine Arch Bridge', location: 'Central Highlands', description: 'Cool tea-covered mountains, waterfalls, and iconic highland train viaducts.', theme: 'tea-gardens' },
-      { name: 'Sigiriya Lion Rock Fortress', location: 'Matale District', description: '5th-century sky citadel rising dramatically above surrounding emerald forests.', theme: 'heritage-ruins' },
+      { name: 'Sigiriya Lion Rock Fortress', location: 'Matale District', description: '5th-century sky citadel rising dramatically above surrounding emerald forests.', theme: 'heritage-ruins', image: srilankaSigiriyaRockImg },
       { name: 'Bentota & Galle Dutch Fort', location: 'Southern Coast', description: 'Historic ramparts overlooking coral bays and peaceful river lagoons.', theme: 'coastal-palm' },
     ],
     thingsToDo: [

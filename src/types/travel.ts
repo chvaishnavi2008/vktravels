@@ -53,6 +53,8 @@ export interface DayItineraryItem {
   overnight: string;
   theme: ScenicTheme;
   image?: string;
+  secondaryImage?: string;
+  secondaryImageAlt?: string;
 }
 
 export interface Destination {

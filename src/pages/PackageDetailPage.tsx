@@ -332,7 +332,7 @@ export const PackageDetailPage: React.FC = () => {
                               <p><strong className="text-[#35245F] block">Overnight</strong>{day.overnight}</p>
                             </div>
                           </div>
-                          <div className="md:col-span-4">
+                          <div className="md:col-span-4 space-y-3">
                             <ScenicVisual
                               imageSrc={day.image}
                               alt={`Day ${day.day}: ${day.title} — ${pkg.destinationName}`}
@@ -340,6 +340,15 @@ export const PackageDetailPage: React.FC = () => {
                               seed={pkg.paletteSeed + day.day}
                               className="aspect-[4/3] w-full rounded-lg"
                             />
+                            {day.secondaryImage && (
+                              <ScenicVisual
+                                imageSrc={day.secondaryImage}
+                                alt={day.secondaryImageAlt || `Day ${day.day}: ${day.placesCovered} — ${pkg.destinationName}`}
+                                theme={day.theme}
+                                seed={pkg.paletteSeed + day.day + 50}
+                                className="aspect-[4/3] w-full rounded-lg"
+                              />
+                            )}
                           </div>
                         </div>
                       )}
