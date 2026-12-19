@@ -100,6 +100,9 @@ import dubai5n6dFerrariWorldImg from '../assets/images/dubai_5n6d_ferrari_world.
 import vietnamHalongHeroImg from '../assets/images/vietnam_halong_hero_1797433250221.jpg';
 import vietnam3n4dLuonCaveJunkImg from '../assets/images/vietnam_3n4d_luon_cave_junk.jpg';
 import vietnam5n6dSungHungPagodaImg from '../assets/images/vietnam_5n6d_sung_hung_pagoda.jpg';
+import europeAlpsHeroImg from '../assets/images/europe_alps_hero_1797433249817.jpg';
+import europeParisCardImg from '../assets/images/europe_paris_card_1797433252597.jpg';
+import europeVeniceCardImg from '../assets/images/europe_venice_card_1797433251321.jpg';
 
 const dubaiHeroPanoramaImg = '/assets/aistudio/image_f49b3343.png';
 const dubaiMarinaDhowImg = '/assets/aistudio/image_cdcc049b.png';
@@ -120,6 +123,26 @@ const andamanCellularMemorialImg = '/assets/aistudio/image_b036881a.png';
 const andamanRadhanagarSunsetImg = '/assets/aistudio/image_a4f1f435.png';
 const andamanScubaCoralImg = '/assets/aistudio/image_2472a4b9.png';
 const andamanKalapatharDuskImg = '/assets/aistudio/image_a2b49107.png';
+const lakshadweepDestinationHeroImg = '/assets/aistudio/image_0abf62f2.png';
+const lakshadweepAgattiIslandImg = '/assets/aistudio/image_43111804.png';
+const lakshadweepBangaramImg = '/assets/aistudio/image_3ff576a0.png';
+const lakshadweepKalpittySunsetImg = '/assets/aistudio/image_1ae8e2f6.png';
+const lakshadweepCoralDivingImg = '/assets/aistudio/image_ec43f37e.png';
+const lakshadweepAgattiRunwayImg = '/assets/aistudio/image_08abb92a.png';
+const europeLondonLandmarksImg = '/assets/aistudio/image_2e355a05.png';
+const europeEurostarSeineImg = '/assets/aistudio/image_c0259869.png';
+const europeEuroDisneyImg = '/assets/aistudio/image_249a2f97.png';
+const europeBrusselsGrandPlaceImg = '/assets/aistudio/image_9b06276c.png';
+const europeAmsterdamCanalsImg = '/assets/aistudio/image_071f2e54.png';
+const europeRhineFallsImg = '/assets/aistudio/image_76b5cc76.png';
+const europeInnsbruckGoldenRoofImg = '/assets/aistudio/image_a7b47f6b.png';
+const europeFlorenceDuomoImg = '/assets/aistudio/image_e6559728.png';
+const europeVaticanStPetersImg = '/assets/aistudio/image_906bd211.png';
+const europePisaTowerImg = '/assets/aistudio/image_84808c3f.png';
+const europeMtTitlisImg = '/assets/aistudio/image_0b1ceebb.png';
+const europeCologneCathedralImg = '/assets/aistudio/image_42f76fc4.png';
+const europeRomeColosseumImg = '/assets/aistudio/image_2646ad92.png';
+const europeHeroPanoramaAlpsImg = '/assets/aistudio/image_da4c2018.png';
 
 const BALI_PDF_BASE_INCLUSIONS = [
   'Private AC Vehicle for pickup and drop at all destinations.',
@@ -2850,6 +2873,200 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Breakfast',
         overnight: 'Departure',
         theme: 'tropical-lagoon',
+      },
+    ],
+  },
+  {
+    slug: 'lakshadweep-trip-3n-4d',
+    title: 'Lakshadweep Trip – 3 Nights / 4 Days',
+    destinationName: 'Lakshadweep',
+    destinationSlug: 'lakshadweep',
+    scope: 'domestic',
+    regionLabel: 'Lakshadweep Islands, India',
+    durationLabel: '3 Nights / 4 Days',
+    nights: 3,
+    daysCount: 4,
+    categories: ['Beach Holidays', 'Honeymoon', 'Family Holidays', 'Adventure'],
+    shortDescription:
+      '4-day Agatti Island escape featuring Bangaram and Thinnakara island boat excursions, Kalpitty sunset sailing, STD A/C accommodation, entry permits, and all meals (APAI).',
+    overview:
+      'Literally meaning “a thousand islands”, Lakshadweep pairs remote turquoise lagoons and white coral beaches with quiet island culture away from crowded city life. Based on Agatti Island with entry permit and documentation assistance included, this 3 Nights / 4 Days itinerary explores Agatti, Bangaram, Thinnakara, and Kalpitty islands on the APAI meal plan (Breakfast, Lunch & Dinner).',
+    priceNote:
+      'Price on enquiry — contact VK Travels (8977675136) for live tariff, flight availability to Agatti, and permit processing.',
+    heroImage: lakshadweepDestinationHeroImg,
+    cardImage: lakshadweepAgattiIslandImg,
+    scenicTheme: 'tropical-lagoon',
+    paletteSeed: 4,
+    accommodationSummary: '3N Agatti Island (STD A/C Room) · APAI Plan (Breakfast, Lunch & Dinner)',
+    accommodationDetails: [
+      '3 nights accommodation at Agatti Island in a Standard (STD) A/C Room (specific property/villa name confirmed on quotation).',
+      'Meal Plan included: APAI Plan (Breakfast + Lunch + Dinner).',
+      'Entry permit, heritage fee, documentation and processing fee included in the package.',
+    ],
+    highlights: [
+      'Agatti Airport pick-up and drop with dedicated island assistance',
+      'Full-day Agatti Island town sightseeing, sandy beaches & coastal seafood experience',
+      '1.5-hour boat excursion across the Laccadive Sea to Bangaram Island (dolphin, turtle & reef-fish sightings)',
+      'Thinnakara Island white-sand shores, turquoise lagoon & beach tea at sunset',
+      '45-minute afternoon boat excursion to Kalpitty Island with sunset views & optional water sports',
+      'STD A/C Room stay, APAI full-board meals, entry permit & processing fee included',
+    ],
+    gallery: [
+      {
+        imageSrc: lakshadweepAgattiIslandImg,
+        title: 'Agatti Island Lagoon & Cottages',
+        caption: 'Palm-lined white coral sands, lagoon boats, and beachside villas on Agatti Island.',
+      },
+      {
+        imageSrc: lakshadweepBangaramImg,
+        title: 'Bangaram & Thinnakara Sandbanks',
+        caption: 'Sweeping white sandbar and crystal-clear turquoise coral flats in the Laccadive Sea.',
+      },
+      {
+        imageSrc: lakshadweepKalpittySunsetImg,
+        title: 'Kalpitty Island Sunset',
+        caption: 'Warm orange-and-pink twilight horizon with calm turquoise shallows and local boats.',
+      },
+      {
+        imageSrc: lakshadweepCoralDivingImg,
+        title: 'Coral Reefs & Sea Turtles',
+        caption: 'Optional scuba diving and snorkelling amid vibrant coral gardens and green sea turtles.',
+      },
+      {
+        imageSrc: lakshadweepAgattiRunwayImg,
+        title: 'Agatti Island Airstrip & Lagoon',
+        caption: 'Scenic arrival and departure vista bordered by clear coral lagoons on both sides.',
+      },
+    ],
+    optionalActivities: {
+      title: 'Optional Water Sports (At Own Cost)',
+      subtitle: 'Available during the morning of Day 3 at Agatti Island — not included in base package.',
+      imageSrc: lakshadweepCoralDivingImg,
+      note: 'Subject to island operator availability, sea/weather conditions, and fitness. Specific prices are not listed in the supplied PDF.',
+      items: [
+        { name: 'Scuba diving at Agatti Island' },
+        { name: 'Motor boating & wave activities' },
+      ],
+    },
+    mealsAndStayNote:
+      'Includes STD A/C Room accommodation on Agatti Island for 3 nights on APAI Plan (Breakfast + Lunch + Dinner), plus afternoon tea on Thinnakara Beach on Day 2. Confirm exact villa/hotel name and arrival-day breakfast policy with VK Travels.',
+    inclusions: [
+      'Pick-up and Drop at Agatti Airport.',
+      'Agatti Island sight-seeing.',
+      'STD A/C Room.',
+      'APAI PLAN (B/fast + Lunch & Dinner).',
+      'Entry permit and heritage fee.',
+      'Documentation and processing fee.',
+      'Our personal assistance in the Island.',
+    ],
+    exclusions: [
+      'Entry Tickets.',
+      'Game/ Show Tickets.',
+      'Any Others Which is Not Mentioned in Itinerary.',
+      'Optional Day 3 water sports (scuba diving, motor boating, etc. — payable at own cost).',
+      'Airfare to/from Agatti Airport is not specified in inclusions (confirm separately with VK Travels).',
+    ],
+    paymentPolicy:
+      'Advance Booking Fee: 30 days or more before departure: 60% of total cost; 29–20 days before departure: 80% of total cost; 15 days or less before departure: 100% of total cost. Booking stands liable to be cancelled if 100% payment is not received less than 20 days before departure.',
+    paymentPolicyPoints: [
+      '30 days or more before date of departure: 60% of total cost.',
+      '29 – 20 days before date of departure: 80% of total cost.',
+      '15 days or less before date of departure: 100% of total cost.',
+      'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure.',
+    ],
+    cancellationPolicy:
+      '5% retention upon confirmation; tiered cancellation charges (10% before 30 days, 50% between 15–30 days, 75% between 10–15 days, 100% within 10 days); no refund on Dec 15–Jan 15 bookings; supplier policies apply; refunds processed within (not limited to) 30 days.',
+    cancellationPolicyPoints: [
+      '5% retention will be charged if booking is cancelled any time after confirming the package.',
+      '10% of retention will be applicable if any Reservation is cancelled before 30 days.',
+      'Any Reservation cancelled between 15 days to 30 days of arrival: 50% retention will be charged.',
+      'Any Reservation cancelled between 10 days to 15 days of arrival: 75% retention will be charged.',
+      'Reservation cancelled within 10 days of arrival: 100% retention will be charged.',
+      'No refund for cancellation received on bookings from 15th Dec to 15th Jan.',
+      'VK Travels is not responsible for cancellation of services due to climatic change or any reason (Hotels, ferries, cruise, vehicles, shows, etc.).',
+      'In addition to the above cancellation charges, supplier/vendor cancellation policies may apply.',
+      'All refunds will be processed within, but not limited to, 30 days of cancellation by whatever means feasible to VK Tours and Travels.',
+      'Customers must provide accurate details; issues or extra expenses caused by wrong information will be borne by the client.',
+    ],
+    verificationNotes: [
+      'PDF imagery accuracy note: the supplied PDF placed a TravelUR-watermarked Bora Bora overwater bungalow image on Day 1 and a corner-watermarked rocky island photo (Fiji/Mamanuca) on Day 2; both were excluded to preserve destination accuracy, keeping the unwatermarked coral lagoon photo from Page 2 alongside vector coastal visuals.',
+      'Supplied PDF boilerplate notes: Pages 3–4 of the supplied PDF contain standard Andaman-specific general notes (e.g., North Bay, Ross Island, Baratang Limestone Cave, Havelock, Neil Island, and Wandoor rules) and two overview mentions of “TravelTriangle” — confirm Lakshadweep-specific permit, flight, and boat timings directly with VK Travels.',
+      'Meal & policy overlaps to confirm: Inclusions list APAI Plan (Breakfast + Lunch & Dinner) while the generic terms state arrival-day breakfast is extra; Payment Policy lists 100% within 15 days alongside <20 days full-payment notice; cancellation tiers overlap at 30, 15, and 10 days.',
+    ],
+    importantInfo: [
+      'Restricted Lakshadweep islands require entry permits (assistance, permit & processing fee included).',
+      'The itinerary is tentative; island boat schedules and day timings may vary depending on sea conditions and boat availability.',
+      'All guests travelling on island and boat excursions must carry valid government photo ID proofs.',
+      'Breakfast on the day of arrival is not included per standard general notes; check meal timings with the hotel around excursions.',
+      'Any vehicle usage beyond scheduled pickup, drop, and itinerary transfers is chargeable extra.',
+      'Lakshadweep islands have limited remote facilities compared to mainland cities; follow allotted timings closely.',
+    ],
+    seoTitle: 'Lakshadweep Trip – 3 Nights / 4 Days | VK Travels',
+    seoDescription:
+      'Explore Agatti, Bangaram, Thinnakara, and Kalpitty Islands with the 3 Nights / 4 Days Lakshadweep package by VK Travels — STD A/C room, APAI meals, airport transfers & entry permits included.',
+    whatsappMessage:
+      'Hello VK Travels, I am interested in the Lakshadweep Trip – 3 Nights / 4 Days package. Please share current rates, flight options, and permit details.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrival in Agatti and Sightseeing',
+        placesCovered: 'Agatti Airport · Agatti Villa · Agatti Island',
+        activities: [
+          'Arrive at Agatti Airport where our team will greet you and drive you over to the villa.',
+          'Enjoy a sumptuous lunch at the villa before heading out for a full day of Agatti Island sightseeing.',
+          'Explore the small island town, pure sandy beaches, local island culture, and fresh coastal seafood.',
+          'Overnight stay on Agatti Island.',
+        ],
+        travelInfo: 'Agatti Airport pickup & island sightseeing transfer',
+        meals: 'Lunch & Dinner (APAI Plan; arrival-day breakfast extra per general notes)',
+        overnight: 'Agatti Island',
+        theme: 'coastal-palm',
+        image: lakshadweepAgattiIslandImg,
+      },
+      {
+        day: 2,
+        title: 'Agatti and Sightseeing (Bangaram & Thinnakara Islands)',
+        placesCovered: 'Agatti · Laccadive Sea · Bangaram Island · Thinnakara Island',
+        activities: [
+          'Have breakfast at the hotel before boarding a boat across the Laccadive Sea to Bangaram Island (~1½ hours).',
+          'Keep watch along the way for dolphins, green turtles, and colourful fish beneath the bright blue surface.',
+          'Continue by boat to Thinnakara Island to enjoy pure white sandy beaches, turquoise waters, sunset views, and evening tea on the beach.',
+          'Return to Agatti Island for overnight stay.',
+        ],
+        travelInfo: 'Island boat excursion (~1.5 hrs across the Laccadive Sea)',
+        meals: 'Breakfast, Lunch & Dinner (APAI Plan) + beach tea',
+        overnight: 'Agatti Island',
+        theme: 'tropical-lagoon',
+        image: lakshadweepBangaramImg,
+      },
+      {
+        day: 3,
+        title: 'Excursion to Kalpitty Island',
+        placesCovered: 'Agatti Island · Kalpitty Island',
+        activities: [
+          'Spend the morning at leisure or enjoy optional water sports on Agatti Island at your own cost (scuba diving, motor boating, and wave activities).',
+          'After lunch, depart by boat to Kalpitty Island (~45 minutes cruising across clear ocean waters).',
+          'Relax in the serenity of Kalpitty Island and watch an orange-and-pink sunset before returning to Agatti Island for overnight stay.',
+        ],
+        travelInfo: 'Afternoon boat excursion (~45 minutes each way)',
+        meals: 'Breakfast, Lunch & Dinner (APAI Plan)',
+        overnight: 'Agatti Island',
+        theme: 'tropical-lagoon',
+        image: lakshadweepKalpittySunsetImg,
+      },
+      {
+        day: 4,
+        title: 'Departure from Agatti',
+        placesCovered: 'Agatti Island · Agatti Airport',
+        activities: [
+          'Have breakfast at the hotel.',
+          'Transfer to Agatti Airport to board your return flight home with unforgettable island memories.',
+        ],
+        travelInfo: 'Agatti Airport drop transfer',
+        meals: 'Breakfast (APAI Plan)',
+        overnight: 'Departure',
+        theme: 'coastal-palm',
+        image: lakshadweepAgattiRunwayImg,
       },
     ],
   },
@@ -6355,6 +6572,425 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         overnight: 'Departure',
         theme: 'coastal-palm',
         image: vietnamPhuQuocBeachImg,
+      },
+    ],
+  },
+  {
+    slug: 'europe-uk-9-countries-14n-15d',
+    title: 'Europe & UK – 9 Countries Tour',
+    destinationName: 'Europe',
+    destinationSlug: 'europe',
+    scope: 'international',
+    regionLabel: 'The Great Wonders of Europe · 9 Countries',
+    durationLabel: '14 Nights / 15 Days',
+    nights: 14,
+    daysCount: 15,
+    categories: ['Family Holidays', 'Cultural Experiences', 'Hill Stations'],
+    shortDescription:
+      'The Great Wonders of Europe across 9 countries in 15 days: UK, France, The Netherlands, Belgium, Germany, Switzerland, Austria, Vatican City & Italy with Eurostar, Jungfraujoch, Mt. Titlis, Euro Disney, Venice Gondola & Indian meals.',
+    overview:
+      'Experience “The Great wonders of Europe” across 9 countries in 15 days—visiting the United Kingdom, France, The Netherlands, Belgium, Germany, Switzerland, Austria, Vatican City, and Italy. Travel between London St. Pancras and Paris Gare du Nord on the high-speed Eurostar train and journey across continental Europe in a luxury air-conditioned coach with a professional, multilingual Tour Manager. Highlights include Madame Tussauds & London Eye, Eiffel Tower 3rd Level, Euro Disney, Keukenhof Gardens or Madurodam, Cologne Cathedral, Black Forest & Rhine Falls, Jungfraujoch – Top of Europe, Mt. Titlis Rotair & Lucerne, Innsbruck & Swarovski Crystal World, Venice St. Mark’s Square & Gondola ride, Florence, Rome, Vatican City, and the Leaning Tower of Pisa, paired with daily Continental buffet breakfast, Indian Jain/Vegetarian/Non-Vegetarian meals, signature European delicacies, and mandatory coach drivers’ tips included.',
+    priceNote:
+      'Package price is not published in the supplied brochure. Contact VK Travels for departure dates, group availability (minimum 25 full-paying passengers), Euro BTQ foreign exchange component, and your official booking quotation.',
+    heroImage: europeHeroPanoramaAlpsImg,
+    cardImage: europeParisCardImg,
+    scenicTheme: 'alpine-lake',
+    paletteSeed: 915,
+    showHighlightsOnCard: true,
+    featured: true,
+    highlights: [
+      'Visit 09 countries in 15 days: UK, France, The Netherlands, Belgium, Germany, Switzerland, Austria, Vatican City & Italy',
+      'High-speed Eurostar train service between London (St. Pancras) and Paris (Gare du Nord) (~2 hrs)',
+      'London guided city tour, Changing of the Guards (subject to operational), Madame Tussauds Wax Museum & 135m London Eye',
+      'Paris guided city tour, Eiffel Tower 3rd (Top) Level, Romantic River Seine Cruise & Euro Disney (Disney Park or Disney Studios)',
+      'Brussels Grand Place & Mannekin Pis (with Atomium photo stop per sightseeing summary); Cologne Cathedral (515 ft twin spires)',
+      'Keukenhof Gardens (till 19th May) OR Madurodam 1:25 miniature park (from 20th May) + Amsterdam Canal Cruise across 1,000 bridges',
+      'Heart of Black Forest cuckoo clock demonstration at Drubba & Schaffhausen Rhine Falls',
+      'Jungfraujoch – Top of Europe cogwheel excursion (11,333 ft, Ice Palace, Sphinx Observation Terrace & Aletsch Glacier) + Interlaken',
+      'Mt. Titlis in Rotair revolving cable car (10,000 ft), Titlis Cliff Walk suspension bridge, Lucerne & Lake Lucerne Cruise',
+      'Innsbruck Golden Roof & Maria Theresien Strasse + Wattens Swarovski Crystal Museum & shop',
+      'Venice St. Mark’s Square by private boat, Venetian Gondola ride & Murano Glass demo; Florence, Rome, Vatican City & Pisa',
+      'Luxury AC coach throughout, mandatory drivers’ tips included, Tour Manager & Indian Jain/Veg/Non-Veg meals plus Pizza & Pasta, Rosti & Black Forest cake',
+    ],
+    accommodationSummary: '14 Nights Hotel Stay (Double Sharing · UK & Mainland Europe)',
+    accommodationDetails: [
+      'London (02 nights): Hotel Hyatt Place / Hilton / Holiday Inn or similar',
+      'Paris (03 nights): Hotel Novotel / Best Western / Residhome or similar',
+      'The Netherlands (01 night): Hotel Van der Valk / NH / Golden Tulip or similar',
+      'Germany — Heppenheim / Mannheim / Frankfurt (01 night): Hotel NH / Rilano / Holiday Inn or similar',
+      'Central Switzerland (03 nights): Hotel Du Parc / Swissotel / Seedamm Plaza or similar',
+      'Austria — Seefeld / Innsbruck (01 night): Hotel Kronen / Alpenkroning / Alp Hotel or similar',
+      'Italy — Padova / Occhiobello (01 night): Hotel Unaway / Four Points Sheraton / Schio or similar',
+      'Rome (01 night): Hotel Selene / Meditur or similar',
+      'Tuscany (01 night): Hotel A Point / West Florence or similar',
+    ],
+    gallery: [
+      {
+        imageSrc: europeLondonLandmarksImg,
+        title: 'London Landmarks — Big Ben, Thames & London Eye',
+        caption: 'Days 01–02 · Guided London city tour, River Thames & 135m London Eye.',
+      },
+      {
+        imageSrc: europeEurostarSeineImg,
+        title: 'River Seine Cruise, Paris',
+        caption: 'Day 03 · High-speed Eurostar arrival from London & romantic Seine cruise.',
+      },
+      {
+        imageSrc: europeParisCardImg,
+        title: 'Paris, Eiffel Tower & River Seine',
+        caption: 'Days 03–05 · Eurostar arrival, Eiffel Tower 3rd Level, River Seine cruise & Euro Disney.',
+      },
+      {
+        imageSrc: europeBrusselsGrandPlaceImg,
+        title: 'Grand Place, Brussels',
+        caption: 'Day 06 · Brussels Grand Place, medieval Town Hall & Mannekin Pis stop.',
+      },
+      {
+        imageSrc: europeAmsterdamCanalsImg,
+        title: 'Amsterdam Canal Cruise',
+        caption: 'Day 07 · Glass-topped canal cruise through Amsterdam’s historic waterways.',
+      },
+      {
+        imageSrc: europeCologneCathedralImg,
+        title: 'Cologne Cathedral, Germany',
+        caption: 'Day 07 · Twin Gothic spires of the UNESCO-listed Cologne Cathedral.',
+      },
+      {
+        imageSrc: europeRhineFallsImg,
+        title: 'Rhine Falls, Schaffhausen',
+        caption: 'Day 08 · Black Forest drive & Schaffhausen’s roaring Rhine Falls.',
+      },
+      {
+        imageSrc: europeAlpsHeroImg,
+        title: 'Swiss Alps — Jungfraujoch, Mt. Titlis & Lucerne',
+        caption: 'Days 08–10 · Rhine Falls, Jungfraujoch Top of Europe, Interlaken, Rotair cable car & Lake Lucerne.',
+      },
+      {
+        imageSrc: europeInnsbruckGoldenRoofImg,
+        title: 'Golden Roof, Innsbruck',
+        caption: 'Day 11 · Innsbruck Old Town, Maria Theresien Strasse & Swarovski Crystal World.',
+      },
+      {
+        imageSrc: europeVeniceCardImg,
+        title: 'Venice Lagoons, Gondola & Italian Wonders',
+        caption: 'Days 12–15 · St. Mark’s Square, Venetian Gondola ride, Murano Glass, Florence, Rome, Vatican City & Pisa.',
+      },
+      {
+        imageSrc: europeFlorenceDuomoImg,
+        title: 'Florence Duomo & Renaissance Skyline',
+        caption: 'Day 13 · Guided walking tour of Florence’s Duomo, Campanile & historic centre.',
+      },
+      {
+        imageSrc: europeRomeColosseumImg,
+        title: 'The Colosseum, Rome',
+        caption: 'Day 13 · Rome orientation tour featuring the Colosseum & Trevi Fountain.',
+      },
+      {
+        imageSrc: europeVaticanStPetersImg,
+        title: 'St. Peter’s Basilica, Vatican City',
+        caption: 'Day 14 · Vatican Museum, Sistine Chapel & St. Peter’s Square.',
+      },
+      {
+        imageSrc: europePisaTowerImg,
+        title: 'Leaning Tower of Pisa',
+        caption: 'Day 15 · Square of Miracles photo stop before Milan departure.',
+      },
+    ],
+    mealsAndStayNote:
+      'Includes Daily Water Bottle (500ml), Daily Continental Buffet Breakfast, 13 Indian Jain/Vegetarian Lunches (pre-set), and 14 Indian Jain/Vegetarian/Non-Vegetarian Dinners (pre-set; served inside hotel in selected cities). Also features local delicacies in selected cities: Pizza & Pasta in Italy, Rosti in Switzerland, and Black Forest cake in Germany. Meals are pre-set and choice of a-la-carte menu is not available. Note: Third person in a Triple room will not be provided with an extra bed or cot.',
+    inclusions: [
+      '14 nights hotel accommodation across UK & Mainland Europe (listed properties or similar)',
+      'Travel in a luxury air-conditioned coach throughout the continental tour',
+      'High-speed Eurostar train service from London St. Pancras to Paris Gare du Nord',
+      'Mandatory coach drivers’ tips included for the duration of the tour',
+      'Services of a Professional, Multilingual & Knowledgeable Tour Manager or local representatives while on tour',
+      'Daily Continental Buffet Breakfast, 13 Indian Jain/Vegetarian Lunches, 14 Indian Jain/Vegetarian/Non-Vegetarian Dinners & Daily 500ml Water Bottle',
+      'Local delicacies included in selected cities: Pizza & Pasta in Italy, Rosti in Switzerland & Black Forest cake in Germany',
+      'UNITED KINGDOM (London): Guided city tour with local guide, Changing of the Guards at Buckingham Palace (subject to operational), Entrance to Madame Tussauds Wax Museum, and 30-minute ride on London Eye (135m)',
+      'FRANCE (Paris): Guided city tour with local guide, Visit to Eiffel Tower 3rd (Top) Level, Romantic Cruise on the River Seine, and Full-day trip to Euro Disney (choice of Disney Park or Disney Studios)',
+      'BELGIUM (Brussels): Visit to Grand Place (Town Hall), Photo stop at Mannekin Pis statue, drive past St. Michael’s Church, and Photo stop at the Atomium (per sightseeing summary)',
+      'THE NETHERLANDS (Lisse / The Hague / Amsterdam): Seasonal floral walk at Keukenhof Gardens (till 19th May) OR Madurodam miniature park (from 20th May), plus Amsterdam Canal Cruise on glass-topped boat',
+      'GERMANY (Cologne & Black Forest): Visit to Cologne Cathedral (515 ft twin towers), Heart of Black Forest scenic drive & demonstration of cuckoo clock making at Drubba',
+      'SWITZERLAND: Schaffhausen Rhine Falls halt, Cogwheel train excursion to Jungfraujoch – Top of Europe (Ice Palace, Sphinx Terrace & Aletsch Glacier), Interlaken visit, Mt. Titlis in Rotair revolving cable car & Titlis Cliff Walk, Lucerne orientation tour & Lake Lucerne cruise',
+      'AUSTRIA (Innsbruck & Wattens): Orientation tour of Innsbruck (Golden Roof & Maria Theresien Strasse) and visit to Swarovski Crystal Museum & shop in Wattens',
+      'ITALY (Venice, Florence, Pisa & Rome): Venice private boat over Giudecca Canal to St. Mark’s Square, classic Venetian Gondola ride & Murano Glass showroom demo; Florence guided city tour; Rome orientation & guided city tour (Colosseum view & Trevi Fountain); Pisa Square of Miracles & Leaning Tower photo stop',
+      'VATICAN CITY: Visit to Vatican Museum, Sistine Chapel (The Last Judgement), and St. Peter’s Basilica',
+    ],
+    exclusions: [
+      'Cost of Passport, POE (Port of Entry) charges, and visa fees (unless expressly stated otherwise)',
+      'Any expenses of personal nature such as porterage, laundry, wines, mineral/bottled water outside provided regular menus, food & drink not in regular menus, mini bar, and telephone calls',
+      'Any extra meals not included in the itinerary (included meals are pre-set and choice of menu is not available)',
+      'Cost of excursions, city sightseeing, entrance fees, and local guides availed by passengers other than those mentioned in “What your tour price includes”',
+      'Government Service Taxes and other taxes as applicable (land surcharges apply on certain departure dates; any airline fuel/tax increases post fare baseline are borne by the passenger)',
+      'International / Ex-India airfare & hub-city transfers for Joining Direct or deviating passengers (except when deviating passengers share the exact group flight)',
+    ],
+    visaInfo:
+      'Document-Provided Reference Checklist (Historical / Unverified — Confirm Current Consulate, VFS & UK Visa Rules Before Booking): The supplied tour brochure lists the following reference checklist for France Schengen Visa submission via https://france-visas.gouv.fr/ addressed to The Consulate General of France, Mumbai — (1) Passport: Original passport valid minimum 3 months (verify current 3–6 month rules) with minimum 2 blank pages; passports issued >10 years ago or handwritten passports are not accepted; manual observations require observation page copies; attach all old passports. (2) Application Form: Completed online at france-visas.gouv.fr, printed & signed with applicant mobile number listed. (3) Photos: Two recent semi-matt colour photos (35mm x 45mm, white background, no border, 70–80% face coverage, <3 months old, unused in prior visas, not scanned/stapled). (4) Covering Letter: Business letterhead (Self-Employed) or plain paper (Employed) with name, designation, passport number, brief purpose/duration, signed with company stamp (if applicable), plus full return dispatch address (PDF notes Rs. 300 VFS passport courier fee). (5) Financials: 3 years Personal ITR, 3 months Personal Bank Statement, and 3 months Salary Slips. (6) Proof of Occupation: Self-Employed (Company Registration/Incorporation Certificate & brief company profile), Employed (Appointment Letter / Leave Sanction Letter & NOC from employer), Student (School Certificate / ID card), Minor (affidavit NOC from non-travelling parent(s)). (7) Bookings & Insurance: Confirmed prepaid hotel reservations (or attested attestation d’accueil stating maximum stay in France), Airline ticket itinerary dated 12–15 days post-submission, and Original + copy of Medical Travel Insurance for EUR 30,000 valid 10–15 days beyond return date from authorized insurers. IMPORTANT: Because this itinerary starts with 2 nights in London (UK) and has 3 nights each in Paris (France) and Central Switzerland, travellers MUST reconfirm live UK visa requirements, Schengen consulate jurisdiction, current fees, and passport validity with VK Travels prior to booking.',
+    importantInfo: [
+      'Minimum Group Size: Tour operates subject to a minimum of 25 full-paying passengers travelling together; if fewer than 25 passengers book, guests will be offered another departure date (or group joining arrangements).',
+      'Child & Infant Policy: A person below 12 years of age on the return flight date is considered a child; a baby below 24 months on the return flight date is considered an infant.',
+      'Triple Room Bedding: Third person in a Triple room will not be provided with an extra bed or cot.',
+      'London Arrival Check-in (Day 01): Standard hotel check-in is 15:00 hrs; joining direct passengers check in on their own. Packed dinner is provided for late flight arrivals or long immigration queues.',
+      'Netherlands Seasonal Attraction: Keukenhof Gardens operates till 19th May; from 20th May onwards, guests visit Madurodam miniature park in The Hague instead.',
+      'Vatican City Dress Code (Day 14): Shorts or sleeveless vests are strictly not allowed inside Vatican City.',
+      'Tour Manager & Assistance: Services of a Tour Manager or local representatives are provided on tour; a local representative or coach driver may assist during the initial part of the tour.',
+      'Routing & Holidays: Public holidays may restrict certain sightseeing/excursions. Tour routing could change or operate in reverse order on certain departure dates without omitting advertised sightseeing.',
+    ],
+    paymentPolicy:
+      'Specific advance deposit percentages and due dates are not published in the supplied 8-page brochure PDF; refer to the official VK Travels quotation and booking form. Note that part of the tour cost is payable in EURO out of your BTQ (Basic Travel Quota) at the prevailing day exchange rate on the date of foreign exchange payment.',
+    paymentPolicyPoints: [
+      'Brochure Notice: Please refer to the official VK Travels booking form and quotation for exact deposit slabs and payment schedule.',
+      'Advance Booking Recommendation: Advisable to book more than 45 days prior to departure as internal air/rail/ticket tariffs may increase closer to travel.',
+      'BTQ Foreign Exchange Component: Operated under RBI/GOI regulations; the EURO portion of the tour cost is payable in foreign exchange out of BTQ at the prevailing day rate on payment date.',
+      'Airfare & Tax Adjustments: Any further increase in airfare due to fuel price hikes, government regulation changes, or ticket taxes charged by airlines is borne by the passenger (PDF fare baseline references 15th November 2018).',
+    ],
+    cancellationPolicy:
+      'Specific cancellation retention slabs and refund timelines are not published in the supplied 8-page brochure PDF; refer to the official VK Travels booking form for detailed Terms & Conditions. Note date-change fees and Ex-India ticket one-way forfeiture rules.',
+    cancellationPolicyPoints: [
+      'Booking Form Terms: Exact cancellation retention slabs are governed by the official VK Travels booking form and confirmed tour quotation.',
+      'Date Changes: A date change fee, as applicable, will be levied on passengers who change their date of travel.',
+      'Unutilized Outbound Air Segment: When the outbound sector of an Ex-India ticket is not utilized, the return segment cannot be utilized for one-way travel and there is no refund for non-utilisation.',
+    ],
+    additionalTerms: [
+      'Historical Price Baseline Notice: All local taxes, services, and airfare baseline mentioned in the supplied PDF state “Presently calculated as prevailing on 15th November 2018” — confirm current tariff & tax surcharges prior to booking.',
+      'Right to Amend & Substitute: Management reserves the right to amend, alter, vary, or withdraw any departure or excursions, substitute hotels of similar class, or shift hotels outside city limits during Trade Fairs and conventions (informed in advance).',
+      'Group Join / Delays / Damages: Management is not liable for extra expenses from train, flight, coach, or cruise schedule delays/changes; any damage caused to hotel rooms or the coach is payable by the passengers.',
+      'Hub City & Deviating Passengers: Passengers boarding from outside the hub city bear hub-to-hub expenses; Joining Direct or deviating clients (not on the group flight) do not receive airport transfers.',
+      'Theme Parks & Force Majeure: Theme park attractions may not operate, change, or close without notice. The company accepts no liability for damages, loss, injury, accident, death, delay, breakdown, weather, strikes, war, or quarantine.',
+      'Brochure Imagery: Images used in the brochure are for representation purposes only.',
+    ],
+    verificationNotes: [
+      'Price, Payment & Cancellation Schedule Not in Brochure: The uploaded 8-page PDF omits tour tariff, departure calendar, payment installment slabs, and cancellation percentages—confirm all commercial terms directly on your official VK Travels booking form.',
+      'Historical Baseline & Visa Checklist Reconfirmation Required: The PDF cites tax/fare structures from 15th November 2018 and provides a Mumbai France Consulate Schengen checklist mentioning “maximum stay should be in France” (whereas France and Central Switzerland both have 3 nights, and London involves UK entry clearance). Confirm current UK & Schengen visa rules, passport validity, and VFS fees before applying.',
+      'Minor Brochure Text Differences Preserved: “Daily Water Bottle(500ml)” appears under Meals while “mineral/bottled water” appears under exclusions outside regular menus; Brussels’ Country Sightseeing list adds a photo stop at the Atomium alongside Day 06 stops.',
+    ],
+    seoTitle: 'Europe & UK – 9 Countries Tour (14 Nights / 15 Days) | VK Travels',
+    seoDescription:
+      '14 Nights / 15 Days Europe & UK tour covering 9 countries: UK, France, Netherlands, Belgium, Germany, Switzerland, Austria, Vatican City & Italy with Eurostar, Jungfraujoch & Indian meals.',
+    whatsappMessage:
+      'Hello VK Travels, I would like to enquire about the Europe & UK – 9 Countries Tour (14 Nights / 15 Days). Please share upcoming departure dates, tariff & BTQ Euro breakdown, and current visa guidance.',
+    days: [
+      {
+        day: 1,
+        title: 'Arrive into London, the financial, political and cultural heart of United Kingdom',
+        placesCovered: 'London Heathrow / Airport · London Hotel',
+        activities: [
+          'Arrive in London, one of the world’s most visited cities, meet your Travel Professional outside the baggage hall, and transfer to your hotel.',
+          'Check in (standard hotel check-in time is 15:00 hrs; joining direct passengers check in independently) and relax in the comforts of your hotel.',
+          'Enjoy the remainder of the evening at leisure before dinner and overnight stay in London (packed dinner is provided in case of late flight arrival or long immigration queue).',
+        ],
+        travelInfo: 'London airport arrival transfer to hotel',
+        meals: 'Dinner (packed dinner in case of late flight arrival or long immigration queue)',
+        overnight: 'London',
+        theme: 'city-skyline',
+        image: europeLondonLandmarksImg,
+      },
+      {
+        day: 2,
+        title: 'Guided city tour of London with Changing of Guards, Madame Tussauds & London Eye',
+        placesCovered: 'Hyde Park · Big Ben · Houses of Parliament · Westminster Abbey · Trafalgar Square · Piccadilly Circus · Buckingham Palace · Tower Bridge · River Thames · Madame Tussauds · London Eye',
+        activities: [
+          'Proceed on a guided morning city tour of London with an expert local guide.',
+          'View landmark sights including Hyde Park, Big Ben, Houses of Parliament, Westminster Abbey, Trafalgar Square, Piccadilly Circus, Tower Bridge, River Thames, and the Changing of the Guards at Buckingham Palace (subject to operational schedule).',
+          'Visit the world-famous Madame Tussauds wax museum to admire life-like wax figures of global personalities.',
+          'Later, take a 30-minute ride on the 135-meter tall London Eye overlooking the River Thames for panoramic city views before returning to your hotel.',
+        ],
+        travelInfo: 'Luxury AC coach sightseeing with expert local guide',
+        meals: 'Breakfast / Lunch / Dinner',
+        overnight: 'London',
+        theme: 'city-skyline',
+        image: europeLondonLandmarksImg,
+      },
+      {
+        day: 3,
+        title: 'High-speed Eurostar train from London to Paris & romantic River Seine cruise',
+        placesCovered: 'St. Pancras Station (London) · Gare du Nord (Paris) · Place de la Concorde · Alexander Bridge · Invalides · Arc de Triomphe · Champs Elysées · Opera House · River Seine',
+        activities: [
+          'Check out from your London hotel and transfer to St. Pancras Station to board the high-speed Eurostar train to Paris (~2+ hours travel time; UK/Schengen exit passport checks completed prior to departure).',
+          'Arrive right in the heart of Paris at Gare du Nord Station and begin an orientation tour of Parisian sights: Place de la Concorde, Alexander Bridge, Les Invalides, the majestic Arc de Triomphe, fashionable Champs Elysées, and the Opera House.',
+          'Later, enjoy a romantic cruise down the River Seine with scenic views of Paris’s riverside landmarks before overnight stay.',
+        ],
+        travelInfo: 'High-speed Eurostar train (London St. Pancras → Paris Gare du Nord) & AC coach',
+        meals: 'Breakfast / Lunch / Dinner',
+        overnight: 'Paris',
+        theme: 'city-skyline',
+        image: europeEurostarSeineImg,
+      },
+      {
+        day: 4,
+        title: 'Guided city tour of Paris & visit to Eiffel Tower 3rd (Top) Level',
+        placesCovered: 'Place Vendôme · Place de l’Opéra Garnier · Musée du Louvre · Musée d’Orsay · Place de la Concorde · Champs Elysées · Arc de Triomphe · Les Invalides · Eiffel Tower (3rd Level)',
+        activities: [
+          'After breakfast, set out on a guided city tour passing France’s celebrated monuments: Place Vendôme, Place de l’Opéra Garnier, Musée du Louvre, Musée d’Orsay, Place de la Concorde, Champs Elysées, Arc de Triomphe, and Les Invalides.',
+          'Ascend the iconic Eiffel Tower to the 3rd (Top) Level of Gustave Eiffel’s 1,050-foot (320-meter) 1889 centennial landmark for sweeping panoramic views across Paris.',
+        ],
+        travelInfo: 'Luxury AC coach sightseeing with expert local guide',
+        meals: 'Breakfast / Lunch / Dinner',
+        overnight: 'Paris',
+        theme: 'city-skyline',
+        image: europeParisCardImg,
+      },
+      {
+        day: 5,
+        title: 'Exciting trip to Euro Disney (Choice of Disney Park or Disney Studios)',
+        placesCovered: 'Marne-la-Vallée · Disneyland Park OR Walt Disney Studios Park',
+        activities: [
+          'Spend an adventurous full day at Euro Disney—choose between Disney Park for classic rides, parades, and fantasy lands OR Disney Studios for stunt shows, behind-the-scenes studio sets, and film attractions.',
+          'Note: Individual theme park attractions may operate, alter, or close temporarily without prior notice.',
+        ],
+        travelInfo: 'Return AC coach transfer from Paris hotel to Euro Disney',
+        meals: 'Breakfast / Lunch / Dinner',
+        overnight: 'Paris',
+        theme: 'city-skyline',
+        image: europeEuroDisneyImg,
+      },
+      {
+        day: 6,
+        title: 'Onward to Brussels — Grand Place, Mannekin Pis & St. Michael’s Church',
+        placesCovered: 'Brussels (Grand Place · Medieval Town Hall · Mannekin Pis · St. Michael’s Church · Atomium photo stop per summary)',
+        activities: [
+          'After breakfast in Paris, drive by coach to Brussels, headquarters of the European Union and capital of Belgium.',
+          'Visit the ornate Grand Place square with its medieval Town Hall, stop for photos at the famous Mannekin Pis statue (and Atomium photo stop noted in the Belgium Sightseeing summary), and drive past St. Michael’s Church.',
+          'Continue onward into The Netherlands for dinner and overnight stay.',
+        ],
+        travelInfo: 'Intercity AC coach: Paris → Brussels → The Netherlands',
+        meals: 'Breakfast / Lunch / Dinner',
+        overnight: 'The Netherlands',
+        theme: 'heritage-ruins',
+        image: europeBrusselsGrandPlaceImg,
+      },
+      {
+        day: 7,
+        title: 'Keukenhof Gardens (till 19th May) or Madurodam (from 20th May), Amsterdam Canal Cruise & Cologne Cathedral',
+        placesCovered: 'Lisse (Keukenhof) OR The Hague (Madurodam) · Amsterdam Canals · Cologne Cathedral (Germany)',
+        activities: [
+          'Visit the legendary Keukenhof Gardens in Lisse (open till 19th May) filled with vibrant tulips, daffodils, and hyacinths, OR from 20th May onwards visit Madurodam in The Hague to see 1:25 scale model replicas of famous Dutch landmarks.',
+          'Proceed to Amsterdam and board a glass-topped canal boat gliding past 1,000 bridges and classic gabled canal houses.',
+          'Continue into Germany toward Cologne (famous for Eau de Cologne) and visit the UNESCO-listed Gothic Cologne Cathedral featuring towering 515-foot twin spires before overnight stay.',
+        ],
+        travelInfo: 'Intercity AC coach: Netherlands → Amsterdam → Cologne → Germany hotel',
+        meals: 'Breakfast / Lunch / Dinner',
+        overnight: 'Germany (Heppenheim / Mannheim / Frankfurt region)',
+        theme: 'heritage-ruins',
+        image: europeAmsterdamCanalsImg,
+      },
+      {
+        day: 8,
+        title: 'Heart of the Black Forest & Rhine Falls at Schaffhausen',
+        placesCovered: 'Black Forest Region · Drubba Cuckoo Clock Workshop · Schaffhausen Rhine Falls (Switzerland)',
+        activities: [
+          'Check out and relax in your coach as you drive into the pine-and-fir woods and picturesque villages in the heart of Germany’s Black Forest.',
+          'Witness an authentic cuckoo clock making demonstration (held at Drubba per highlights/sightseeing notes; enjoy Black Forest cake delicacy during your Germany leg).',
+          'Cross into Switzerland and halt at Schaffhausen to marvel at the roaring Rhine Falls—Europe’s largest waterfall—before checking in to your Central Switzerland hotel.',
+        ],
+        travelInfo: 'Scenic AC coach: Germany → Black Forest → Schaffhausen → Central Switzerland',
+        meals: 'Breakfast / Lunch / Dinner',
+        overnight: 'Central Switzerland',
+        theme: 'waterfall-mist',
+        image: europeRhineFallsImg,
+      },
+      {
+        day: 9,
+        title: 'Jungfraujoch – Top of Europe cogwheel train excursion & Interlaken',
+        placesCovered: 'Jungfraujoch (11,333 ft) · Ice Palace · Sphinx Observation Terrace · Aletsch Glacier · Interlaken',
+        activities: [
+          'Embark on the tour’s headline Alpine excursion to Jungfraujoch – Top of Europe, boarding a scenic cogwheel train up to Europe’s highest railway station at 11,333 feet.',
+          'Explore the Ice Palace, take in panoramic snow-peak vistas from the Sphinx Observation Terrace, and view the Aletsch Glacier—the longest glacier in the Alps.',
+          'Later, visit scenic Interlaken nestled between Lake Thun and Lake Brienz with free time at lakeside cafés or shopping for Swiss watches and chocolates before returning to your hotel.',
+        ],
+        travelInfo: 'AC coach transfers & Jungfraujoch cogwheel railway excursion',
+        meals: 'Breakfast / Lunch / Dinner',
+        overnight: 'Central Switzerland',
+        theme: 'alpine-lake',
+        image: europeAlpsHeroImg,
+      },
+      {
+        day: 10,
+        title: 'Mt. Titlis in Rotair revolving cable car, Titlis Cliff Walk, Lucerne & Lake Lucerne cruise',
+        placesCovered: 'Mt. Titlis (10,000 ft) · Rotair Cable Car · Titlis Cliff Walk · Lion Monument · Kapell Brücke · Lake Lucerne',
+        activities: [
+          'Ascend snow-covered Mt. Titlis aboard Rotair—the world’s first rotating cable car—reaching 10,000 feet for an unrestricted 360-degree view of glaciers and Alpine peaks.',
+          'Walk across the Titlis Cliff Walk, Europe’s highest suspension bridge.',
+          'Drive to picturesque Lucerne for an orientation tour including the Lion Monument and historic wooden Kapell Brücke, plus free time for Swiss souvenirs and a relaxing Lake Lucerne cruise.',
+        ],
+        travelInfo: 'AC coach, Rotair cable car ascent & Lake Lucerne boat cruise',
+        meals: 'Breakfast / Lunch / Dinner',
+        overnight: 'Central Switzerland',
+        theme: 'alpine-lake',
+        image: europeMtTitlisImg,
+      },
+      {
+        day: 11,
+        title: 'Drive to Innsbruck & visit Swarovski Crystal World in Wattens',
+        placesCovered: 'Innsbruck (Golden Roof · Maria Theresien Strasse) · Wattens (Swarovski Crystal Museum)',
+        activities: [
+          'Cross into Austria and arrive in Alpine Innsbruck for an orientation tour featuring the iconic Golden Roof with its gold-plated copper tiles and cobblestone Maria Theresien Strasse framed by mountain backdrops.',
+          'Proceed to Wattens to explore the dazzling Swarovski World of Crystals museum and showroom, with time to browse crystal keepsakes before overnight stay.',
+        ],
+        travelInfo: 'Intercity AC coach: Switzerland → Innsbruck → Wattens → Tyrol hotel',
+        meals: 'Breakfast / Lunch / Dinner',
+        overnight: 'Austria (Seefeld / Innsbruck)',
+        theme: 'himalayan-peaks',
+        image: europeInnsbruckGoldenRoofImg,
+      },
+      {
+        day: 12,
+        title: 'Romantic Venice by private boat, St. Mark’s Square, Gondola Ride & Murano Glass demo',
+        placesCovered: 'Giudecca Canal · St. Mark’s Square & Basilica · Bell & Clock Towers · Bridge of Sighs · Doge’s Palace · Murano Glass Showroom',
+        activities: [
+          'Check out and drive south into Italy to the Venice pier, where you board a private boat and enjoy an onboard Indian lunch while cruising over the Giudecca Canal past the Adriatic lagoon.',
+          'Explore St. Mark’s Square, admire the Byzantine architecture of St. Mark’s Basilica, the famed Bell Tower and astronomical Clock Tower, and view the white-limestone Bridge of Sighs linking the old prisons to the Doge’s Palace.',
+          'Treasure a classic flat-bottomed Venetian Gondola ride along picturesque canals and witness an artisan Murano Glass crafting demonstration before returning to the pier and transferring for dinner.',
+        ],
+        travelInfo: 'AC coach to Venice pier, private lagoon boat & Venetian Gondola ride',
+        meals: 'Breakfast / Onboard Indian Lunch / Dinner',
+        overnight: 'Padova / Occhiobello (Italy)',
+        theme: 'coastal-palm',
+        image: europeVeniceCardImg,
+      },
+      {
+        day: 13,
+        title: 'Guided city tour of Florence & Rome orientation tour with Colosseum & Trevi Fountain',
+        placesCovered: 'Florence (Duomo · Campanile · Baptistery · Piazza della Signoria · Palazzo Vecchio · Ponte Vecchio · Piazzale Michelangelo) · Rome (Colosseum · Victor Emmanuel Monument · Roman Forum · Trevi Fountain)',
+        activities: [
+          'After morning check-out, drive to Florence—cradle of the Renaissance—for a guided walking tour with an English-speaking local guide covering the Duomo, Campanile, Baptistery Gates of Paradise, Piazza della Signoria, Palazzo Vecchio, and Ponte Vecchio across the Arno River, plus a panoramic stop at Piazzale Michelangelo.',
+          'Relax in your coach as you travel onward to Rome for an orientation tour viewing the Colosseum, Victor Emmanuel Monument, and Roman Forum, ending with a visit to the Trevi Fountain.',
+        ],
+        travelInfo: 'AC coach: Padova → Florence (guided walking tour) → Rome',
+        meals: 'Breakfast / Lunch / Dinner',
+        overnight: 'Rome',
+        theme: 'heritage-ruins',
+        image: europeFlorenceDuomoImg,
+      },
+      {
+        day: 14,
+        title: 'Guided tour of Rome & visit Vatican City (Museum, Sistine Chapel & St. Peter’s Basilica)',
+        placesCovered: 'Rome · Vatican City (Vatican Museum · Sistine Chapel · St. Peter’s Basilica)',
+        activities: [
+          'Begin with a guided city tour of Rome led by an expert English-speaking local guide.',
+          'Enter Vatican City—the world’s smallest country (strict dress code: shorts or sleeveless vests are not permitted).',
+          'Tour the Vatican Museum’s classical sculptures and Renaissance masterpieces, step inside the Sistine Chapel to view Michelangelo’s The Last Judgement, and visit St. Peter’s Basilica showcasing works by Michelangelo and Bernini before proceeding north to Tuscany.',
+        ],
+        travelInfo: 'AC coach & English-speaking local guides in Rome and Vatican City',
+        meals: 'Breakfast / Lunch / Dinner',
+        overnight: 'Tuscany',
+        theme: 'heritage-ruins',
+        image: europeVaticanStPetersImg,
+      },
+      {
+        day: 15,
+        title: 'Square of Miracles & Leaning Tower of Pisa · Proceed to Milan Airport for departure',
+        placesCovered: 'Pisa (Square of Miracles · Leaning Tower of Pisa photo stop) · Milan Airport',
+        activities: [
+          'Enjoy breakfast, check out from your Tuscany hotel, and proceed onward to Pisa.',
+          'Visit the Square of Miracles for a memorable photo stop with the famed Leaning Tower of Pisa.',
+          'Later, transfer by coach to Milan Airport for your return flight home as VK Travels services conclude with lasting memories.',
+        ],
+        travelInfo: 'AC coach: Tuscany → Pisa → Milan Airport departure transfer',
+        meals: 'Breakfast',
+        overnight: 'Departure',
+        theme: 'heritage-ruins',
+        image: europePisaTowerImg,
       },
     ],
   },

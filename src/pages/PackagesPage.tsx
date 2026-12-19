@@ -88,13 +88,17 @@ export const PackagesPage: React.FC = () => {
   const vietnamPackages = internationalPackages.filter(
     (p) => p.destinationSlug === 'vietnam'
   );
+  const europePackages = internationalPackages.filter(
+    (p) => p.destinationSlug === 'europe'
+  );
   const otherInternationalPackages = internationalPackages.filter(
     (p) =>
       p.destinationSlug !== 'dubai' &&
       p.destinationSlug !== 'maldives' &&
       p.destinationSlug !== 'malaysia' &&
       p.destinationSlug !== 'bali' &&
-      p.destinationSlug !== 'vietnam'
+      p.destinationSlug !== 'vietnam' &&
+      p.destinationSlug !== 'europe'
   );
   const filteredInternationalDestinations = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -563,6 +567,29 @@ export const PackagesPage: React.FC = () => {
                 </div>
                 <div className="grid gap-6 p-6 md:grid-cols-2 lg:grid-cols-3 sm:p-7">
                   {vietnamPackages.map(renderPackageCard)}
+                </div>
+              </div>
+            )}
+
+            {/* Europe Section under International Packages */}
+            {europePackages.length > 0 && (
+              <div
+                id="europe-international-packages"
+                className="mt-8 overflow-hidden rounded-2xl border border-[#35245F]/15 bg-white shadow-[0_14px_38px_rgba(53,36,95,0.08)]"
+              >
+                <div className="bg-gradient-to-r from-[#241843] via-[#35245F] to-[#066287] px-6 py-7 sm:px-8">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#E8D9A8]">
+                    Multi-Country Grand Tour · Europe Collection
+                  </p>
+                  <h4 className="hero-text-shadow mt-1.5 font-display text-3xl font-semibold text-white sm:text-4xl">
+                    <span className="hero-gold-accent">Europe</span> Holiday Packages ({europePackages.length})
+                  </h4>
+                  <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/88">
+                    Journey across 9 European countries—UK, France, The Netherlands, Belgium, Germany, Switzerland, Austria, Vatican City &amp; Italy—with Eurostar rail, Alpine peaks, Indian meals, and a dedicated Tour Manager.
+                  </p>
+                </div>
+                <div className="grid gap-6 p-6 md:grid-cols-2 lg:grid-cols-3 sm:p-7">
+                  {europePackages.map(renderPackageCard)}
                 </div>
               </div>
             )}
