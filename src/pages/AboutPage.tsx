@@ -328,42 +328,13 @@ export const AboutPage: React.FC = () => {
             </div>
 
             <div className="order-1 lg:order-2 lg:col-span-5">
-              {/* Dignified premium portrait placeholder awaiting the authentic founder photograph */}
-              <div
-                aria-label="Founder photograph placeholder for Vijay Kumar (Vijay Naidu)"
-                className="relative mx-auto flex aspect-[4/5] w-full max-w-[380px] flex-col items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-br from-[#35245F] via-[#2B1D4E] to-[#241843] p-8 text-center shadow-[0_22px_50px_rgba(36,24,67,0.22)]"
-              >
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-4 rounded-xl border border-[#E8D9A8]/35"
+              <div className="relative mx-auto aspect-[4/5] w-full max-w-[380px] overflow-hidden rounded-2xl bg-[#241843] shadow-[0_22px_50px_rgba(36,24,67,0.22)] ring-1 ring-[#E8D9A8]/35">
+                <img
+                  src="/assets/aistudio/image_5db9fb83.png"
+                  alt="Vijay Kumar (Vijay Naidu), Founder of VK Travels"
+                  referrerPolicy="no-referrer"
+                  className="h-full w-full object-cover object-[46%_35%]"
                 />
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute -top-20 -right-20 h-56 w-56 rounded-full bg-[#087EAA]/20 blur-3xl"
-                />
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute -bottom-20 -left-20 h-56 w-56 rounded-full bg-[#E8D9A8]/12 blur-3xl"
-                />
-
-                <div className="relative z-10 flex flex-col items-center">
-                  <span className="font-serif text-6xl font-semibold tracking-[0.14em] text-[#E8D9A8] sm:text-7xl">
-                    VK
-                  </span>
-                  <span
-                    aria-hidden="true"
-                    className="my-5 h-px w-16 bg-[#E8D9A8]/55"
-                  />
-                  <p className="font-serif text-2xl font-medium text-white">
-                    Vijay Kumar
-                  </p>
-                  <p className="mt-0.5 text-xs tracking-[0.14em] text-[#E8D9A8]/90 uppercase">
-                    Vijay Naidu · Founder
-                  </p>
-                  <p className="mt-6 text-[11px] font-medium uppercase tracking-[0.22em] text-white/60">
-                    Founder Photograph · Coming Soon
-                  </p>
-                </div>
               </div>
             </div>
           </div>

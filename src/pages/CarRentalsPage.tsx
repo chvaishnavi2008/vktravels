@@ -147,11 +147,10 @@ export const CarRentalsPage: React.FC = () => {
           </div>
 
           <div className="mt-6 overflow-x-auto">
-            <table className="w-full min-w-[680px] border-collapse text-left text-sm">
+            <table className="w-full min-w-[600px] border-collapse text-left text-sm">
               <thead>
                 <tr className="border-b border-[#35245F]/15 bg-[#F5F8FC] text-xs font-semibold uppercase tracking-wider text-[#35245F]">
                   <th className="px-4 py-3.5">Vehicle</th>
-                  <th className="px-4 py-3.5 font-mono">4H / 40KM</th>
                   <th className="px-4 py-3.5 font-mono">6H / 60KM</th>
                   <th className="px-4 py-3.5 font-mono">8H / 80KM</th>
                   <th className="px-4 py-3.5 font-mono">10H / 100KM</th>
@@ -173,7 +172,6 @@ export const CarRentalsPage: React.FC = () => {
                       <td className="px-4 py-4 font-sans font-semibold text-[#35245F]">
                         {v.name}
                       </td>
-                      <td className="px-4 py-4 text-[#25243A]">{v.tariff.h4km40}</td>
                       <td className="px-4 py-4 text-[#25243A]">{v.tariff.h6km60}</td>
                       <td className="px-4 py-4 text-[#25243A]">{v.tariff.h8km80}</td>
                       <td className="px-4 py-4 text-[#25243A]">{v.tariff.h10km100}</td>
