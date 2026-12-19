@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { BackButton } from '../components/BackButton';
 import { ArrowRight } from 'lucide-react';
 import { TRAVEL_GALLERY, GalleryItem } from '../data/experiences';
 import { ScenicVisual } from '../components/ScenicVisual';
@@ -26,6 +27,9 @@ export const GalleryPage: React.FC = () => {
   return (
     <div className="bg-[#F5F8FC] pt-24 pb-20">
       <div className="mx-auto max-w-[1360px] px-5 lg:px-8">
+        <div className="mb-5">
+          <BackButton fallbackTo="/" />
+        </div>
         <div className="max-w-3xl">
           <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
             Travel Inspiration Gallery

@@ -1,11 +1,15 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { BackButton } from '../components/BackButton';
 import { VK_PHONE_DISPLAY } from '../utils/whatsapp';
 
 export const PrivacyPolicyPage: React.FC = () => {
   return (
     <div className="bg-[#F5F8FC] pt-28 pb-20">
       <div className="mx-auto max-w-3xl px-5 lg:px-8">
+        <div className="mb-5">
+          <BackButton fallbackTo="/" />
+        </div>
         <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
           Legal Information
         </p>
@@ -37,6 +41,9 @@ export const TermsPage: React.FC = () => {
   return (
     <div className="bg-[#F5F8FC] pt-28 pb-20">
       <div className="mx-auto max-w-3xl px-5 lg:px-8">
+        <div className="mb-5">
+          <BackButton fallbackTo="/" />
+        </div>
         <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
           Legal Information
         </p>

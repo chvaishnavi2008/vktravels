@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import { BackButton } from '../components/BackButton';
 import {
   ArrowRight,
   Building2,
@@ -178,6 +179,9 @@ export const AboutPage: React.FC = () => {
         />
 
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-6">
+            <BackButton fallbackTo="/" tone="dark" />
+          </div>
           <div className="hero-copy-enter max-w-3xl">
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#E8D9A8]">
               VK Travels · For Your Joy · Est. January 2012

@@ -296,7 +296,7 @@ export const HomePage: React.FC = () => {
             >
               <div className="aspect-[16/10] overflow-hidden">
                 <ScenicVisual
-                  imageSrc={pkg.heroImage}
+                  imageSrc={pkg.cardImage || pkg.heroImage}
                   alt={pkg.title}
                   theme={pkg.scenicTheme}
                   seed={pkg.paletteSeed}

@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Phone, MessageCircle, Info } from 'lucide-react';
 import { VEHICLE_FLEET } from '../data/vehicles';
 import { ScenicVisual } from '../components/ScenicVisual';
+import { BackButton } from '../components/BackButton';
 import { VK_CALL_URL, VK_PHONE_DISPLAY, getVehicleWhatsAppUrl } from '../utils/whatsapp';
 
 export const CarRentalsPage: React.FC = () => {
@@ -16,6 +17,9 @@ export const CarRentalsPage: React.FC = () => {
   return (
     <div className="bg-[#F5F8FC] pt-24 pb-20">
       <div className="mx-auto max-w-[1360px] px-5 lg:px-8">
+        <div className="mb-5">
+          <BackButton fallbackTo="/" />
+        </div>
         {/* Header */}
         <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-6">

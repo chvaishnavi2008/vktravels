@@ -205,6 +205,11 @@ const srilankaKandyToothImg = '/assets/aistudio/image_98e2890e.png';
 const srilankaSeethaAmmanImg = '/assets/aistudio/image_9aaf051b.png';
 const srilankaNuwaraEliyaImg = '/assets/aistudio/image_bc6c238d.png';
 const srilankaBentotaImg = '/assets/aistudio/image_62892520.png';
+const srilankaColomboImg = '/assets/aistudio/image_fbda418f.png';
+const malaysiaSunwayLagoonImg = '/assets/aistudio/image_3c5f0e5e.png';
+const dubaiDepartureSkylineDuskImg = '/assets/aistudio/image_cd803c41.png';
+const maldivesScubaDivingReefImg = '/assets/aistudio/image_28fdcfc6.png';
+const maldivesArrivalSeaplaneImg = '/assets/aistudio/image_89274afe.png';
 
 const SRI_LANKA_PHOTO_GALLERY = [
   {
@@ -4940,7 +4945,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Breakfast',
         overnight: 'Departure',
         theme: 'city-skyline',
-        image: dubai5n6dFerrariWorldImg,
+        image: dubaiDepartureSkylineDuskImg,
       },
     ],
   },
@@ -5298,7 +5303,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Breakfast',
         overnight: 'Hotel Stay',
         theme: 'tropical-lagoon',
-        image: maldives4n5dFamilyBeachImg,
+        image: maldivesScubaDivingReefImg,
       },
       {
         day: 4,
@@ -5454,7 +5459,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Welcome refreshments, Lunch & Dinner (arrival day breakfast excluded)',
         overnight: 'Beach Villa',
         theme: 'tropical-lagoon',
-        image: maldives5n6dReefFishImg,
+        image: maldivesArrivalSeaplaneImg,
       },
       {
         day: 2,
@@ -5568,7 +5573,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       { day: 1, title: 'KL Arrival & Evening Leisure', placesCovered: 'KLIA · Bukit Bintang', activities: ['Airport pickup & evening stroll near Petronas Towers'], travelInfo: 'Private/coach transfer', meals: 'As confirmed', overnight: 'Kuala Lumpur', theme: 'city-skyline', image: malaysia3n4dKlTowersImg },
       { day: 2, title: 'Batu Caves & Genting Highlands', placesCovered: 'Batu Caves · Awana SkyWay · Genting', activities: ['Visit Batu Caves & ride cable car up to Genting plateau'], travelInfo: 'Full-day tour', meals: 'Breakfast', overnight: 'Genting / Kuala Lumpur', theme: 'eastern-ghats', image: gentingSkywayGondolaImg },
       { day: 3, title: 'Kuala Lumpur City Highlights', placesCovered: 'Merdeka Square · King’s Palace · KL Tower', activities: ['Guided heritage & skyline tour'], travelInfo: 'City tour', meals: 'Breakfast', overnight: 'Kuala Lumpur', theme: 'city-skyline', image: malaysia4n5dKlMosqueImg },
-      { day: 4, title: 'Sunway Lagoon / Shopping Day', placesCovered: 'Central Market · Little India', activities: ['Free day for Sunway Lagoon or city markets'], travelInfo: 'Optional add-on', meals: 'Breakfast', overnight: 'Kuala Lumpur', theme: 'heritage-ruins', image: malaysia3n4dTempleImg },
+      { day: 4, title: 'Sunway Lagoon / Shopping Day', placesCovered: 'Central Market · Little India', activities: ['Free day for Sunway Lagoon or city markets'], travelInfo: 'Optional add-on', meals: 'Breakfast', overnight: 'Kuala Lumpur', theme: 'heritage-ruins', image: malaysiaSunwayLagoonImg },
       { day: 5, title: 'Putrajaya & Departure', placesCovered: 'Putrajaya · KLIA Airport', activities: ['En-route Putrajaya tour before airport drop'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'heritage-ruins', image: putrajayaPinkMosqueImg },
     ],
   },
@@ -5695,7 +5700,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Breakfast',
         overnight: 'Kuala Lumpur',
         theme: 'city-skyline',
-        image: malaysia5n6dKlFountainImg,
+        image: malaysiaSunwayLagoonImg,
       },
       {
         day: 4,
@@ -6129,7 +6134,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       { day: 2, title: 'Kandy to Nuwara Eliya Tea Hills', placesCovered: 'Peradeniya · Ramboda Falls · Nuwara Eliya', activities: ['Tea factory visit & cool mountain estate tour'], travelInfo: 'Approx. 80 km', meals: 'Breakfast', overnight: 'Nuwara Eliya', theme: 'tea-gardens', image: srilankaNuwaraEliyaImg },
       { day: 3, title: 'Nuwara Eliya & Seetha Amman Temple', placesCovered: 'Gregory Lake · Hakgala · Seetha Amman', activities: ['Ramayana trail temples & botanical gardens'], travelInfo: 'Local circuit', meals: 'Breakfast', overnight: 'Nuwara Eliya', theme: 'eastern-ghats', image: srilankaSeethaAmmanImg },
       { day: 4, title: 'Descend to Bentota Coast', placesCovered: 'Kitulgala · Bentota Beach', activities: ['Scenic descent to Madu River & sandy coast'], travelInfo: 'Approx. 210 km', meals: 'Breakfast', overnight: 'Bentota', theme: 'coastal-palm', image: srilankaBentotaImg },
-      { day: 5, title: 'Colombo City Orientation', placesCovered: 'Galle Face Green · Colombo', activities: ['Afternoon coastal drive to Colombo markets & landmarks'], travelInfo: 'Approx. 85 km', meals: 'Breakfast', overnight: 'Colombo', theme: 'city-skyline' },
+      { day: 5, title: 'Colombo City Orientation', placesCovered: 'Galle Face Green · Colombo', activities: ['Afternoon coastal drive to Colombo markets & landmarks'], travelInfo: 'Approx. 85 km', meals: 'Breakfast', overnight: 'Colombo', theme: 'city-skyline', image: srilankaColomboImg },
       { day: 6, title: 'Colombo Departure', placesCovered: 'Bandaranaike Airport', activities: ['Transfer for return flight'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'coastal-palm', image: srilankaBentotaImg },
     ],
   },

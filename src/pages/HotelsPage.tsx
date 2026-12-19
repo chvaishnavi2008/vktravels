@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { MessageCircle, Phone, CheckCircle2, AlertCircle, Building2 } from 'lucide-react';
+import { BackButton } from '../components/BackButton';
 import {
   VK_CALL_URL,
   VK_PHONE_DISPLAY,
@@ -77,6 +78,9 @@ export const HotelsPage: React.FC = () => {
   return (
     <div className="bg-[#F5F8FC] pt-24 pb-20">
       <div className="mx-auto max-w-[1360px] px-5 lg:px-8">
+        <div className="mb-5">
+          <BackButton fallbackTo="/" />
+        </div>
         <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
           {/* Left Context Column */}
           <div className="lg:col-span-5">

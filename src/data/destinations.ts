@@ -34,6 +34,7 @@ const nepalPashupatinathImg = '/assets/aistudio/image_dc8cd2e8.png';
 const nepalPokharaPhewaLakeImg = '/assets/aistudio/image_6c250586.png';
 const nepalDurbarSquareImg = '/assets/aistudio/image_8d21a2b4.png';
 const nepalSwayambhunathImg = '/assets/aistudio/image_0b2911a5.png';
+const nepalChitwanImg = '/assets/aistudio/image_962cd27c.png';
 const srilankaDestinationHeroImg = '/assets/aistudio/image_d3ec8120.png';
 const srilankaSigiriyaRockImg = '/assets/aistudio/image_668d5d43.png';
 const srilankaKandyToothImg = '/assets/aistudio/image_98e2890e.png';
@@ -1255,7 +1256,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
       { name: 'Pokhara Phewa Lake & Sarangkot', location: 'Pokhara', description: 'Mirror-still alpine lake reflecting Machhapuchhre and dawn views across Annapurna.', theme: 'alpine-lake', image: nepalPokharaPhewaLakeImg },
       { name: 'Patan & Bhaktapur Durbar Squares', location: 'Kathmandu Valley', description: 'Masterworks of carved timber balconies, pagoda roofs, and stone courtyards.', theme: 'heritage-ruins', image: nepalDurbarSquareImg },
       { name: 'Swayambhunath Stupa (Monkey Temple)', location: 'Kathmandu', description: 'Hilltop golden-spired stupa draped in prayer flags with sweeping panoramic views across Kathmandu Valley.', theme: 'temple-gopuram', image: nepalSwayambhunathImg },
-      { name: 'Chitwan National Park', location: 'Terai Plains', description: 'Lush sal forest reserve renowned for river canoeing and one-horned rhinos.', theme: 'waterfall-mist' },
+      { name: 'Chitwan National Park', location: 'Terai Plains', description: 'Lush sal forest reserve renowned for river canoeing and one-horned rhinos.', theme: 'waterfall-mist', image: nepalChitwanImg },
     ],
     thingsToDo: [
       { title: 'Sarangkot Himalayan Sunrise', category: 'Hill Stations', detail: 'Watch first golden light sweep across Annapurna and Dhaulagiri massifs.' },

@@ -1,5 +1,6 @@
 import React, { useMemo, useState, useEffect } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
+import { BackButton } from '../components/BackButton';
 import { ChevronDown, ChevronUp, Search, ArrowRight } from 'lucide-react';
 import {
   ALL_DESTINATIONS,
@@ -117,6 +118,9 @@ export const DestinationsPage: React.FC = () => {
   return (
     <div className="bg-[#F5F8FC] pt-24 pb-20">
       <div className="mx-auto max-w-[1360px] px-5 lg:px-8">
+        <div className="mb-5">
+          <BackButton fallbackTo="/" />
+        </div>
         {/* Page Intro */}
         <div className="max-w-3xl">
           <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">

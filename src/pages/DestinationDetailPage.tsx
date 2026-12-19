@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link, useParams } from 'react-router-dom';
+import { BackButton } from '../components/BackButton';
 import {
   Calendar,
   Clock,
@@ -59,7 +60,7 @@ export const DestinationDetailPage: React.FC = () => {
   return (
     <div className="bg-[#F5F8FC]">
       {/* A. DESTINATION HERO */}
-      <section className="relative min-h-[480px] lg:min-h-[560px] flex items-end pt-28 pb-12">
+      <section className="relative min-h-[480px] lg:min-h-[560px] flex flex-col justify-between pt-24 sm:pt-28 pb-12">
         <div className="absolute inset-0">
           <ScenicVisual
             imageSrc={destination.heroImage}
@@ -72,7 +73,11 @@ export const DestinationDetailPage: React.FC = () => {
           <div className="absolute inset-0 bg-gradient-to-t from-[#241843]/92 via-[#241843]/50 to-[#241843]/25" />
         </div>
 
-        <div className="relative z-10 mx-auto w-full max-w-[1360px] px-5 lg:px-8 text-[#F5F8FC]">
+        <div className="relative z-10 mx-auto w-full max-w-[1360px] px-5 lg:px-8 pt-2">
+          <BackButton fallbackTo="/destinations" tone="dark" />
+        </div>
+
+        <div className="relative z-10 mx-auto mt-10 w-full max-w-[1360px] px-5 lg:px-8 text-[#F5F8FC]">
           <Link
             to="/destinations"
             className="inline-flex items-center gap-1.5 text-xs font-medium text-[#F5F8FC]/80 hover:text-[#E8D9A8]"

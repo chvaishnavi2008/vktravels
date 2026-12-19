@@ -1,5 +1,6 @@
 import React, { useMemo, useState, useEffect } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
+import { BackButton } from '../components/BackButton';
 import { ArrowRight, Search, MessageCircle, Clock, RotateCcw } from 'lucide-react';
 import { HOLIDAY_PACKAGES } from '../data/packages';
 import { INTERNATIONAL_DESTINATIONS } from '../data/destinations';
@@ -218,6 +219,9 @@ export const PackagesPage: React.FC = () => {
   return (
     <div className="bg-[#F5F8FC] pt-24 pb-20">
       <div className="mx-auto max-w-[1360px] px-5 lg:px-8">
+        <div className="mb-5">
+          <BackButton fallbackTo="/" />
+        </div>
         <div className="max-w-3xl">
           <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
             Holiday Packages

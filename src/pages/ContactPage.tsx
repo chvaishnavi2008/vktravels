@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Phone, MessageCircle, MapPin, Globe, CheckCircle2, AlertCircle } from 'lucide-react';
+import { BackButton } from '../components/BackButton';
 import {
   VK_CALL_URL,
   VK_PHONE_DISPLAY,
@@ -57,6 +58,9 @@ export const ContactPage: React.FC = () => {
   return (
     <div className="bg-[#F5F8FC] pt-24 pb-20">
       <div className="mx-auto max-w-[1360px] px-5 lg:px-8">
+        <div className="mb-5">
+          <BackButton fallbackTo="/" />
+        </div>
         <div className="max-w-3xl">
           <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
             Contact VK Travels
