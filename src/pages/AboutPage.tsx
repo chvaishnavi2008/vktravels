@@ -331,15 +331,21 @@ export const AboutPage: React.FC = () => {
               </blockquote>
             </div>
 
-            <div className="order-1 lg:order-2 lg:col-span-5">
-              <div className="relative mx-auto aspect-[4/5] w-full max-w-[380px] overflow-hidden rounded-2xl bg-[#241843] shadow-[0_22px_50px_rgba(36,24,67,0.22)] ring-1 ring-[#E8D9A8]/35">
+            <div className="order-1 flex flex-col items-center text-center lg:order-2 lg:col-span-5">
+              <div className="relative mx-auto h-64 w-64 overflow-hidden rounded-full border-2 border-[#241843] bg-[#241843] shadow-[0_18px_44px_rgba(36,24,67,0.18)] ring-4 ring-white sm:h-72 sm:w-72 lg:h-80 lg:w-80">
                 <img
                   src="/assets/aistudio/image_5db9fb83.png"
-                  alt="Vijay Kumar (Vijay Naidu), Founder of VK Travels"
+                  alt="Vijay Naidu, Company Director of VK Travels"
                   referrerPolicy="no-referrer"
-                  className="h-full w-full object-cover object-[46%_35%]"
+                  className="h-full w-full origin-[46%_36%] scale-[1.55] object-cover object-[46%_36%]"
                 />
               </div>
+              <p className="mt-6 font-display text-2xl font-semibold uppercase tracking-[0.14em] text-[#241843] sm:text-[1.75rem]">
+                VIJAY NAIDU
+              </p>
+              <p className="mt-1 text-sm font-medium tracking-[0.08em] text-[#54526D]">
+                Company Director
+              </p>
             </div>
           </div>
         </div>

@@ -154,48 +154,6 @@ const nepalJomsomImg = '/assets/aistudio/image_72feff65.png';
 const nepalDurbarSquareImg = '/assets/aistudio/image_8d21a2b4.png';
 const nepalSwayambhunathImg = '/assets/aistudio/image_0b2911a5.png';
 
-const NEPAL_PHOTO_GALLERY = [
-  {
-    imageSrc: nepalDestinationHeroImg,
-    title: 'Annapurna & Pokhara Valley Panorama',
-    caption: 'Golden-hour Himalayan vista overlooking Machhapuchhre and the Pokhara valley.',
-  },
-  {
-    imageSrc: nepalMuktinathImg,
-    title: 'Muktinath Temple & 108 Sacred Water Spouts',
-    caption: 'Sacred mountain pilgrimage shrine framed by snow-capped Himalayan peaks.',
-  },
-  {
-    imageSrc: nepalPashupatinathImg,
-    title: 'Pashupatinath Temple, Kathmandu',
-    caption: 'Golden-roofed temple complex and ghats along the sacred Bagmati River.',
-  },
-  {
-    imageSrc: nepalManakamanaImg,
-    title: 'Manakamana Cable Car & Trishuli Valley',
-    caption: 'Scenic hillside cable car crossing lush valleys en route to Pokhara.',
-  },
-  {
-    imageSrc: nepalPokharaPhewaLakeImg,
-    title: 'Phewa Lake & Annapurna Reflections, Pokhara',
-    caption: 'Wooden boats moored beside calm waters reflecting the Annapurna range.',
-  },
-  {
-    imageSrc: nepalJomsomImg,
-    title: 'Jomsom & Mustang Himalayan Valley',
-    caption: 'Dramatic Kali Gandaki mountain valley en route to Muktinath.',
-  },
-  {
-    imageSrc: nepalDurbarSquareImg,
-    title: 'Kathmandu Durbar Square',
-    caption: 'Historic pagoda temples and intricate Newari courtyard architecture.',
-  },
-  {
-    imageSrc: nepalSwayambhunathImg,
-    title: 'Swayambhunath Stupa (Monkey Temple)',
-    caption: 'Hilltop stupa adorned with prayer flags overlooking Kathmandu Valley.',
-  },
-];
 
 const srilankaDestinationHeroImg = '/assets/aistudio/image_d3ec8120.png';
 const srilankaSigiriyaRockImg = '/assets/aistudio/image_668d5d43.png';
@@ -211,48 +169,6 @@ const dubaiDepartureSkylineDuskImg = '/assets/aistudio/image_cd803c41.png';
 const maldivesScubaDivingReefImg = '/assets/aistudio/image_28fdcfc6.png';
 const maldivesArrivalSeaplaneImg = '/assets/aistudio/image_89274afe.png';
 
-const SRI_LANKA_PHOTO_GALLERY = [
-  {
-    imageSrc: srilankaDestinationHeroImg,
-    title: 'Sigiriya Lion Rock Fortress Panorama',
-    caption: 'Golden-hour aerial view of the ancient rock citadel rising above emerald forests.',
-  },
-  {
-    imageSrc: srilankaSigiriyaRockImg,
-    title: 'Sigiriya Lion’s Paw Entrance',
-    caption: 'Iconic carved rock staircase leading to the summit palace ruins.',
-  },
-  {
-    imageSrc: srilankaDambullaCaveImg,
-    title: 'Dambulla Cave Temple',
-    caption: 'Historic white colonnaded sanctuary beneath the rock overhang housing gilded Buddha statues.',
-  },
-  {
-    imageSrc: srilankaKoneswaramImg,
-    title: 'Koneswaram Temple, Trincomalee',
-    caption: 'Cliffside sacred temple and golden Shiva statue overlooking the Indian Ocean.',
-  },
-  {
-    imageSrc: srilankaKandyToothImg,
-    title: 'Temple of the Sacred Tooth Relic, Kandy',
-    caption: 'Royal Kandyan temple complex reflected across the tranquil waters of Kandy Lake.',
-  },
-  {
-    imageSrc: srilankaSeethaAmmanImg,
-    title: 'Seetha Amman Temple, Ashok Vatika',
-    caption: 'Vibrant Ramayana shrine set beside the forest stream in the central highlands.',
-  },
-  {
-    imageSrc: srilankaNuwaraEliyaImg,
-    title: 'Nuwara Eliya Ceylon Tea Hills',
-    caption: 'Emerald rolling tea estates stretching across Sri Lanka’s misty central highlands.',
-  },
-  {
-    imageSrc: srilankaBentotaImg,
-    title: 'Bentota & Southern Coast',
-    caption: 'Palm-fringed golden shoreline and traditional outrigger boats along the Indian Ocean.',
-  },
-];
 
 const BALI_PDF_BASE_INCLUSIONS = [
   'Private AC Vehicle for pickup and drop at all destinations.',
@@ -282,25 +198,7 @@ const BALI_PDF_STANDARD_EXCLUSIONS = [
   'Everything not mentioned in the inclusions.',
 ];
 
-const BALI_PDF_PAYMENT_POLICY_POINTS = [
-  'Advance Booking Fee — 30 days or more before date of departure: 60% of total cost.',
-  'Advance Booking Fee — 29 - 20 days before date of departure: 80% of total cost.',
-  'Advance Booking Fee — 15 days or less before date of departure: 100% of total cost.',
-  'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure (stated in supplied PDF — please confirm deadline with VK Travels).',
-];
 
-const BALI_PDF_CANCELLATION_POLICY_POINTS = [
-  '5% retention will be charged if booking is cancelled any time after confirming the package.',
-  '10% of retention will be applicable if any Reservation cancelled before 30 days.',
-  'Any Reservation cancelled between 15 days to 30 days of arrival: 50% retention will be charged.',
-  'Any Reservation cancelled between 10 days to 15 days of arrival: 75% retention will be charged.',
-  'Reservation cancelled within 10 days of arrival: 100% retention will be charged.',
-  'No refund for cancellation received on bookings from 15th Dec to 15th Jan.',
-  'VK Travels is not responsible for cancellation of the services by the clients due to climatic change or any reason (like Hotels, ferries, cruise, vehicles, shows etc.).',
-  'In addition to the above cancellation charges, you may be subjected to cancellation policy of the suppliers/vendors applicable to your particular arrangements.',
-  'All refunds will be processed within but not limited to 30 days of cancellation of service; refunds will be provided by whatever means feasible to VK Tours and Travels.',
-  'Customers are requested to provide correct information; in case of wrong information provided (even if by mistake) and if any issues/dispute arise, VK Tours and Travels will not entertain those and the client bears the problems/fine/extra expenses.',
-];
 
 const BALI_PDF_GENERAL_INFO = [
   'The itinerary is tentative; the days and timings may be changed depending upon the ferry and boat availability.',
@@ -341,25 +239,7 @@ const MALAYSIA_PDF_EXCLUSIONS = [
   'Everything not mentioned in the inclusions.',
 ];
 
-const MALAYSIA_PDF_PAYMENT_POLICY_POINTS = [
-  'Advance Booking Fee — 30 days or more before date of departure: 60% of total cost.',
-  'Advance Booking Fee — 29 - 20 days before date of departure: 80% of total cost.',
-  'Advance Booking Fee — 15 days or less before date of departure: 100% of total cost.',
-  'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure (stated in supplied PDF — please confirm deadline with VK Travels).',
-];
 
-const MALAYSIA_PDF_CANCELLATION_POLICY_POINTS = [
-  '5% retention will be charged if booking is cancelled any time after confirming the package.',
-  '10% of retention will be applicable if any Reservation cancelled before 30 days.',
-  'Any Reservation cancelled between 15 days to 30 days of arrival: 50% retention will be charged.',
-  'Any Reservation cancelled between 10 days to 15 days of arrival: 75% retention will be charged.',
-  'Reservation cancelled within 10 days of arrival: 100% retention will be charged.',
-  'No refund for cancellation received on bookings from 15th Dec to 15th Jan.',
-  'VK Travels is not responsible for cancellation of the services by the clients due to climatic change or any reason (like Hotels, ferries, cruise, vehicles, shows etc.).',
-  'In addition to the above cancellation charges, you may be subjected to cancellation policy of the suppliers/vendors applicable to your particular arrangements.',
-  'All refunds will be processed within but not limited to 30 days of cancellation of service, provided by whatever means feasible to VK Tours and Travels.',
-  'Customers are requested to provide correct information; in case of wrong information provided (even if by mistake) and if any issues/dispute arise, VK Tours and Travels will not entertain those and the client bears the problems/fine/extra expenses.',
-];
 
 const MALAYSIA_PDF_GENERAL_INFO = [
   'The itinerary is tentative; the days and timings may be changed depending upon the ferry and boat availability.',
@@ -377,25 +257,7 @@ const MALAYSIA_PDF_VERIFICATION_NOTES = [
   'Pricing & hotel confirmation: Package prices, specific hotel names (aside from the Day 02 First World Hotel lobby pick-up landmark in the 3N/4D PDF), GST treatment, and flight timings are not listed in the PDFs and are confirmed on enquiry.',
 ];
 
-const MALDIVES_PDF_PAYMENT_POLICY_POINTS = [
-  'Advance Booking Fee — 30 days or more before date of departure: 60% of total cost.',
-  'Advance Booking Fee — 29 - 20 days before date of departure: 80% of total cost.',
-  'Advance Booking Fee — 15 days or less before date of departure: 100% of total cost.',
-  'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure (stated in supplied PDF — please confirm deadline with VK Travels).',
-];
 
-const MALDIVES_PDF_CANCELLATION_POLICY_POINTS = [
-  '5% retention will be charged if booking is cancelled any time after confirming the package.',
-  '10% of retention will be applicable if any Reservation cancelled before 30 days.',
-  'Any Reservation cancelled between 15 days to 30 days of arrival: 50% retention will be charged.',
-  'Any Reservation cancelled between 10 days to 15 days of arrival: 75% retention will be charged.',
-  'Reservation cancelled within 10 days of arrival: 100% retention will be charged.',
-  'No refund for cancellation received on bookings from 15th Dec to 15th Jan.',
-  'VK Travels is not responsible for cancellation of the services by the clients due to climatic change or any reason (like Hotels, ferries, cruise, vehicles, shows etc.).',
-  'In addition to the above cancellation charges, you may be subjected to cancellation policy of the suppliers/vendors applicable to your particular arrangements.',
-  'All refunds will be processed within but not limited to 30 days of cancellation of service, provided by whatever means feasible to VK Tours and Travels.',
-  'Customers are requested to provide correct information; in case of wrong information provided (even if by mistake) and if any issues/dispute arise, the client bears the problems/fine/extra expenses.',
-];
 
 const MALDIVES_PDF_GENERAL_INFO = [
   'The itinerary is tentative; the days and timings may be changed depending upon the ferry and boat availability.',
@@ -437,25 +299,7 @@ const DUBAI_PDF_EXCLUSIONS = [
   'Everything not mentioned in the inclusions.',
 ];
 
-const DUBAI_PDF_PAYMENT_POLICY_POINTS = [
-  'Advance Booking Fee — 30 days or more before date of departure: 60% of total cost.',
-  'Advance Booking Fee — 29 - 20 days before date of departure: 80% of total cost.',
-  'Advance Booking Fee — 15 days or less before date of departure: 100% of total cost.',
-  'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure (stated in supplied PDF — please confirm deadline with VK Travels).',
-];
 
-const DUBAI_PDF_CANCELLATION_POLICY_POINTS = [
-  '5% retention will be charged if booking is cancelled any time after confirming the package.',
-  '10% of retention will be applicable if any Reservation cancelled before 30 days.',
-  'Any Reservation cancelled between 15 days to 30 days of arrival: 50% retention will be charged.',
-  'Any Reservation cancelled between 10 days to 15 days of arrival: 75% retention will be charged.',
-  'Reservation cancelled within 10 days of arrival: 100% retention will be charged.',
-  'No refund for cancellation received on bookings from 15th Dec to 15th Jan.',
-  'VK Travels is not responsible for cancellation of the services by the clients due to climatic change or any reason (like Hotels, ferries, cruise, vehicles, shows etc.).',
-  'In addition to the above cancellation charges, you may be subjected to cancellation policy of the suppliers/vendors applicable to your particular arrangements.',
-  'All refunds will be processed within but not limited to 30 days of cancellation of service, provided by whatever means feasible to VK Tours and Travels.',
-  'Customers are requested to provide correct information; in case of wrong information provided (even if by mistake) and if any issues/dispute arise, VK Tours and Travels will not entertain those and the client bears the problems/fine/extra expenses.',
-];
 
 const DUBAI_PDF_GENERAL_INFO = [
   'The itinerary is tentative; the days and timings may be changed depending upon availability.',
@@ -513,25 +357,7 @@ const VIETNAM_PDF_4N5D_5N6D_EXCLUSIONS = [
   'Everything not mentioned in the inclusions.',
 ];
 
-const VIETNAM_PDF_PAYMENT_POLICY_POINTS = [
-  'Advance Booking Fee — 30 days or more before date of departure: 60% of total cost.',
-  'Advance Booking Fee — 29 - 20 days before date of departure: 80% of total cost.',
-  'Advance Booking Fee — 15 days or less before date of departure: 100% of total cost.',
-  'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure (stated in supplied PDF — please confirm deadline with VK Travels).',
-];
 
-const VIETNAM_PDF_CANCELLATION_POLICY_POINTS = [
-  '5% retention will be charged if booking is cancelled any time after confirming the package.',
-  '10% of retention will be applicable if any Reservation cancelled before 30 days.',
-  'Any Reservation cancelled between 15 days to 30 days of arrival: 50% retention will be charged.',
-  'Any Reservation cancelled between 10 days to 15 days of arrival: 75% retention will be charged.',
-  'Reservation cancelled within 10 days of arrival: 100% retention will be charged.',
-  'No refund for cancellation received on bookings from 15th Dec to 15th Jan.',
-  'VK Travels is not responsible for cancellation of the services by the clients due to climatic change or any reason (like Hotels, ferries, cruise, vehicles, shows etc.).',
-  'In addition to the above cancellation charges, you may be subjected to cancellation policy of the suppliers/vendors applicable to your particular arrangements.',
-  'All refunds will be processed within but not limited to 30 days of cancellation of service, provided by whatever means feasible to VK Tours and Travels.',
-  'Customers are requested to provide correct information; in case of wrong information provided (even if by mistake) and if any issues/dispute arise, VK Tours and Travels will not entertain those and the client bears the problems/fine/extra expenses.',
-];
 
 const VIETNAM_PDF_GENERAL_INFO = [
   'The itinerary is tentative; the days and timings may be changed depending upon the ferry and boat availability.',
@@ -548,19 +374,7 @@ const VIETNAM_PDF_COMMON_VERIFICATION_NOTES = [
   'Pricing, hotel names & visa confirmation: Package tariff, Vietnam visa / e-Visa charges, specific hotel names, and international/domestic airfares are not listed in the supplied Vietnam PDFs and are confirmed directly on enquiry.',
 ];
 
-const STANDARD_PAYMENT_POLICY_POINTS = [
-  '30 days or more before departure: 25% of total cost.',
-  '29–20 days before departure: 50% of total cost.',
-  '19 days or less before departure: 100% of total cost.',
-  'Booking may be cancelled if full payment is not received as required less than 20 days before departure.',
-];
 
-const STANDARD_CANCELLATION_POLICY_POINTS = [
-  'Cancellation must be communicated in writing or by email by the person who made the booking.',
-  '30 days or more before departure: 25% of total cost.',
-  '29–20 days before departure: 50% of total cost.',
-  'Less than 19 days before departure: 100% of total cost.',
-];
 
 const STANDARD_ADDITIONAL_TERMS = [
   'VK Travels may occasionally need to modify travel arrangements and will notify customers as early as possible.',
@@ -577,19 +391,7 @@ const KERALA_EXCLUSIONS = [
   'Any service not specifically mentioned in the inclusions.',
 ];
 
-const KERALA_PAYMENT_POLICY_POINTS = [
-  '30 days or more before departure: 25% of total cost.',
-  '29–20 days before departure: 50% of total cost.',
-  '19 days or less before departure: 100% of total cost.',
-  'Full payment must be received as required to confirm the booking. Supplied cancellation conditions apply.',
-];
 
-const KERALA_CANCELLATION_POLICY_POINTS = [
-  'Cancellation must be communicated in writing by the person who made the booking.',
-  '30 days or more before departure: 25% of total cost.',
-  '29–20 days before departure: 50% of total cost.',
-  'Less than 19 days before departure: 100% of total cost.',
-];
 
 const KERALA_HOUSEBOAT_FEATURES = [
   'Comfortable bedroom with attached clean toilet.',
@@ -624,6 +426,34 @@ const KERALA_HOUSEBOAT_MEALS = [
       'Kerala idly, appam, puttu, poori, chutney, sambar, egg roast and toast.',
   },
 ];
+
+export const OFFICIAL_PAYMENT_POLICY = {
+  heading: 'Advance Booking Fee',
+  points: [
+    '30 days or more before date of departure: 25% of total cost.',
+    '29–20 days before date of departure: 50% of total cost.',
+    '19 days or less before date of departure: 100% of total cost.',
+  ],
+  importantNote:
+    'The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure.',
+  summary:
+    'Advance Booking Fee: 30 days or more before date of departure: 25% of total cost. 29–20 days before date of departure: 50% of total cost. 19 days or less before date of departure: 100% of total cost. Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure.',
+};
+
+export const OFFICIAL_CANCELLATION_POLICY = {
+  intro:
+    'You or any member of your party may cancel their travel arrangements at any time. Written notification or an e-mail to that effect from the person who made the booking must be received at our office. The cancellation charges applicable are as per the published cancellation policy below:',
+  heading: 'Cancellation charges per person',
+  points: [
+    '30 days or more before departure: 25% of total cost.',
+    '29–20 days before departure: 50% of total cost.',
+    'Less than 19 days before departure: 100% of total cost.',
+  ],
+  note:
+    'Any flight/train/bus cancellations or rescheduling due to natural disasters or technical issues will be handled accordingly. The customer has to bear such expenses or losses. VK Travels is not responsible for cancellations made by flight/train/bus management.',
+  summary:
+    'Written notification or an e-mail from the person who made the booking must be received at our office. Cancellation charges per person: 30 days or more before departure: 25% of total cost. 29–20 days before departure: 50% of total cost. Less than 19 days before departure: 100% of total cost.',
+};
 
 export const HOLIDAY_PACKAGES: HolidayPackage[] = [
   // ========================
@@ -669,8 +499,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Traditional modest attire is required inside Tirumala and Sri Kalahasti temples.',
       'Exact vehicle model and pickup schedule are confirmed prior to arrival.',
     ],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation prior to trip commencement.',
-    cancellationPolicy: 'Subject to hotel and vehicle dispatch terms shared at booking confirmation.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       {
         day: 1,
@@ -756,8 +588,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Pack light woollens between November and February for chilly misty mornings.',
       'Vistadome train seats should be requested well in advance.',
     ],
-    paymentPolicy: 'Shared on official quotation upon confirmation of hotel and dates.',
-    cancellationPolicy: 'Final cancellation and refund terms confirmed prior to advance payment.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       {
         day: 1,
@@ -838,8 +672,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     importantInfo: [
       'Submarine Museum remains closed on Mondays (schedule adjusted automatically).',
     ],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Standard property & transport cancellation terms shared at booking.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       {
         day: 1,
@@ -949,12 +785,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Accommodation covers 3 nights total: 2 nights in Munnar and 1 night in Alleppey.',
       'The supplied 3N/4D arrival time is written as 10:00 PM while also referencing morning arrival and afternoon check-in. Confirm exact flight arrival and hotel check-in timings before publishing/confirming.',
     ],
-    paymentPolicy:
-      '25% (30+ days before departure), 50% (29–20 days), 100% (19 days or less).',
-    paymentPolicyPoints: KERALA_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Written cancellation required. 25% (30+ days), 50% (29–20 days), 100% (less than 19 days).',
-    cancellationPolicyPoints: KERALA_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     seoTitle: 'Kerala Family Gateway – 3 Nights / 4 Days | VK Travels',
     seoDescription:
       'Explore Munnar tea gardens, waterfalls, Alleppey beach, and Fort Kochi on this 3 Nights / 4 Days hotel-based Kerala Family Gateway package by VK Travels.',
@@ -1090,12 +924,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Discrepancy flagged: The supplied Day 4 itinerary mentions an overnight stay at a Cochin hotel, although only 3 nights are listed in the package accommodation (2 nights Munnar + 1 night Alleppey houseboat). This has NOT been added to accommodation or duration—please confirm before publishing.',
       'The supplied 3N/4D arrival time is written as 10:00 PM while also referencing morning arrival and afternoon check-in. Confirm exact arrival and check-in timings before confirming.',
     ],
-    paymentPolicy:
-      '25% (30+ days before departure), 50% (29–20 days), 100% (19 days or less).',
-    paymentPolicyPoints: KERALA_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Written cancellation required. 25% (30+ days), 50% (29–20 days), 100% (less than 19 days).',
-    cancellationPolicyPoints: KERALA_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     seoTitle: 'Kerala Family Gateway – Houseboat – 3 Nights / 4 Days | VK Travels',
     seoDescription:
       '2 nights Munnar plus 1 night Alleppey sharing houseboat with onboard Kerala meals, waterfalls, viewpoints, and Fort Kochi sightseeing.',
@@ -1235,12 +1067,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Eravikulam National Park seasonal note: supplied itinerary states it may be closed up to April—confirm opening status before departure.',
       'Final drop on Day 5 is preserved at Ernakulam Railway Station as supplied.',
     ],
-    paymentPolicy:
-      '25% (30+ days before departure), 50% (29–20 days), 100% (19 days or less).',
-    paymentPolicyPoints: KERALA_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Written cancellation required. 25% (30+ days), 50% (29–20 days), 100% (less than 19 days).',
-    cancellationPolicyPoints: KERALA_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     seoTitle: 'Kerala Family Gateway – Houseboat – 4 Nights / 5 Days | VK Travels',
     seoDescription:
       '2 nights Munnar, 1 night Periyar/Thekkady, and 1 night Alleppey sharing houseboat with onboard Kerala meals, Fort Kochi sightseeing, and Ernakulam Railway Station drop.',
@@ -1389,12 +1219,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Supplied transport details include both Coimbatore station pickup/drop and Tirupati to Coimbatore round-trip AC multi-axle Volvo bus. Both are preserved pending final schedule confirmation.',
       'Optional sightseeing, boating charges, and entry tickets are excluded unless confirmed in the final quotation.',
     ],
-    paymentPolicy:
-      '25% (30+ days before departure), 50% (29–20 days), 100% (19 days or less).',
-    paymentPolicyPoints: STANDARD_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Written/email cancellation required. 25% (30+ days), 50% (29–20 days), 100% (less than 19 days).',
-    cancellationPolicyPoints: STANDARD_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     additionalTerms: STANDARD_ADDITIONAL_TERMS,
     seoTitle: 'Ooty Family Trip – 2 Nights / 3 Days | VK Travels',
     seoDescription:
@@ -1507,12 +1335,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Discrepancy flagged: The package heading states 2 Nights / 3 Days, while the supplied itinerary introduction mentions 3 Nights / 4 Days. Displayed as 2 Nights / 3 Days pending administrator/client confirmation.',
       'Supplied transport references both Chennai departure (Swift/Etios) and Tirupati to Pondicherry round-trip private cab—confirm exact pickup city prior to publishing/booking.',
     ],
-    paymentPolicy:
-      '25% (30+ days before departure), 50% (29–20 days), 100% (19 days or less).',
-    paymentPolicyPoints: STANDARD_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Written/email cancellation required. 25% (30+ days), 50% (29–20 days), 100% (less than 19 days).',
-    cancellationPolicyPoints: STANDARD_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     additionalTerms: STANDARD_ADDITIONAL_TERMS,
     seoTitle: 'Pondicherry Trip – 2 Nights / 3 Days | VK Travels',
     seoDescription:
@@ -1626,12 +1452,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Discrepancy flagged: The supplied Day 2 notes contain a contradictory checkout and another drive/check-in into Kodaikanal. Preserved without silently altering pending administrator/client confirmation.',
       'Confirm whether Madurai Meenakshi Temple sightseeing is requested separately, as the supplied day-wise list focuses on Kodaikanal with Madurai arrival/departure transfers.',
     ],
-    paymentPolicy:
-      '25% (30+ days before departure), 50% (29–20 days), 100% (19 days or less).',
-    paymentPolicyPoints: STANDARD_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Written/email cancellation required. 25% (30+ days), 50% (29–20 days), 100% (less than 19 days).',
-    cancellationPolicyPoints: STANDARD_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     additionalTerms: STANDARD_ADDITIONAL_TERMS,
     seoTitle: 'Madurai & Kodaikanal Trip – 2 Nights / 3 Days | VK Travels',
     seoDescription:
@@ -1726,8 +1550,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     importantInfo: [
       'Eravikulam National Park generally closes briefly during early-year calving season (confirmed prior to travel).',
     ],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Subject to resort & houseboat policy terms disclosed on confirmation.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       {
         day: 1,
@@ -1809,8 +1635,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Flights/rail tickets, Periyar boat tickets, park entries, and personal expenses',
     ],
     importantInfo: ['Private houseboats cruise during daylight hours and anchor along calm canals after sunset.'],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Shared explicitly prior to reservation confirmation.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       {
         day: 1,
@@ -1902,8 +1730,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     inclusions: ['Private AC cab for complete loop', '3 nights stay as confirmed'],
     exclusions: ['Toy train tickets, palace/garden entry fees, and personal expenses'],
     importantInfo: ['Night traffic restrictions apply through Bandipur forest gates (daytime crossing planned).'],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Confirmed prior to booking.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       {
         day: 1,
@@ -1987,38 +1817,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Daily breakfast (except on arrival day) and complimentary shopping pickup and drop',
       'Airport meet and greet with dedicated tour assistance',
     ],
-    gallery: [
-      {
-        imageSrc: andamanCellularJailImg,
-        title: 'Cellular Jail, Port Blair',
-        caption: 'Historic colonial wings and evening Light & Sound Show venue.',
-      },
-      {
-        imageSrc: andamanHavelockImg,
-        title: 'Havelock Island',
-        caption: 'Palm-fringed coral shores and calm turquoise lagoons.',
-      },
-      {
-        imageSrc: andamanHeroImg,
-        title: 'Radhanagar Beach',
-        caption: 'Sweeping white-sand crescent bordered by lush rainforest.',
-      },
-      {
-        imageSrc: andamanFerryImg,
-        title: 'Inter-Island Ferry Transfer',
-        caption: 'Scenic sea crossing between Port Blair and Havelock Island.',
-      },
-      {
-        imageSrc: andamanWaterImg,
-        title: 'Coral Reef & Water Activities',
-        caption: 'Optional snorkelling, scuba diving and underwater experiences.',
-      },
-      {
-        imageSrc: andamanCardImg,
-        title: 'Andaman Island Coastline',
-        caption: 'Forested headlands and sunlit bays around Port Blair.',
-      },
-    ],
     optionalActivities: {
       title: 'Optional Water Activities',
       subtitle: 'Add-on island experiences — not included in the base package.',
@@ -2073,26 +1871,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Charges caused by natural calamities, political situations or VIP movements.',
       'Anything not specifically mentioned in the inclusions.',
     ],
-    paymentPolicy:
-      '30 days or more before departure: 60%. 29–20 days before departure: 80%. 15 days or less before departure: 100%. The supplied policy also states that full payment must be received less than 20 days before departure.',
-    paymentPolicyPoints: [
-      '30 days or more before departure: 60%.',
-      '29–20 days before departure: 80%.',
-      '15 days or less before departure: 100%.',
-      'Note in supplied policy: full payment must also be received less than 20 days before departure (see Confirmation Notes below).',
-    ],
-    cancellationPolicy:
-      '5% retention after confirmation, tiered cancellation charges based on departure timing, no refunds for Dec 15–Jan 15 bookings, supplier policies apply, and refunds processed within (but not limited to) 30 days.',
-    cancellationPolicyPoints: [
-      '5% retention after package confirmation.',
-      '10% cancellation charge before 30 days.',
-      '50% cancellation charge between 15 and 30 days.',
-      '75% cancellation charge between 10 and 15 days.',
-      '100% cancellation charge within 10 days.',
-      'No refunds for bookings between December 15 and January 15.',
-      'Supplier cancellation policies also apply.',
-      'Refunds are processed within, but not limited to, 30 days.',
-    ],
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       'Payment policy inconsistency to confirm: the supplied policy lists 100% payment for 15 days or less before departure, and also states full payment must be received less than 20 days before departure.',
       'Cancellation date-boundary overlap to confirm: the supplied policy overlaps at exactly 30 days (10% before 30 days vs. 50% between 15 and 30 days), 15 days (50% between 15 and 30 days vs. 75% between 10 and 15 days), and 10 days (75% between 10 and 15 days vs. 100% within 10 days).',
@@ -2218,38 +2000,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Cellular Jail visit and evening Light and Sound Show in Port Blair',
       'Private AC vehicle airport transfers, point-to-point service and complimentary shopping pickup and drop',
     ],
-    gallery: [
-      {
-        imageSrc: andamanDaylightImg,
-        title: 'Radhanagar Beach, Havelock',
-        caption: 'Wide white-sand shoreline framed by clear turquoise water.',
-      },
-      {
-        imageSrc: andaman4n5dElephantImg,
-        title: 'Elephant Beach',
-        caption: 'Accessible by boat (~40 minutes) with shallow coastal waters.',
-      },
-      {
-        imageSrc: andaman4n5dKalapatharImg,
-        title: 'Kalapathar Beach',
-        caption: 'Signature dark coastal rocks meeting pale sand and teal waves.',
-      },
-      {
-        imageSrc: andaman4n5dCellularDuskImg,
-        title: 'Cellular Jail Light & Sound Show',
-        caption: 'Illuminated colonial monument in Port Blair at twilight.',
-      },
-      {
-        imageSrc: andaman4n5dKayakImg,
-        title: 'Island Kayaking & Water Sports',
-        caption: 'Optional lagoon kayaking and water activities at additional cost.',
-      },
-      {
-        imageSrc: andamanLagoonImg,
-        title: 'Andaman Island Lagoon Scenery',
-        caption: 'Sheltered emerald bay dotted with coastal boats.',
-      },
-    ],
     optionalActivities: {
       title: 'Optional Activities',
       subtitle: 'Water activities are not included in the base package.',
@@ -2290,26 +2040,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Charges caused by natural calamities, political situations or VIP movements.',
       'Anything not specifically mentioned in the inclusions.',
     ],
-    paymentPolicy:
-      '30 days or more before departure: 60%. 29–20 days before departure: 80%. 15 days or less before departure: 100%. The original policy also states that full payment must be received less than 20 days before departure.',
-    paymentPolicyPoints: [
-      '30 days or more before departure: 60%.',
-      '29–20 days before departure: 80%.',
-      '15 days or less before departure: 100%.',
-      'Note in supplied policy: full payment must also be received less than 20 days before departure (see Confirmation Notes below).',
-    ],
-    cancellationPolicy:
-      '5% retention after confirmation, tiered cancellation charges based on departure timing, no refunds for Dec 15–Jan 15 bookings, supplier policies apply, and refunds processed within (but not limited to) 30 days.',
-    cancellationPolicyPoints: [
-      '5% retention after package confirmation.',
-      '10% cancellation charge before 30 days.',
-      '50% cancellation charge between 15 and 30 days.',
-      '75% cancellation charge between 10 and 15 days.',
-      '100% cancellation charge within 10 days.',
-      'No refunds for bookings between December 15 and January 15.',
-      'Supplier cancellation policies also apply.',
-      'Refunds are processed within, but not limited to, 30 days.',
-    ],
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       'Payment policy inconsistency to confirm: the supplied policy lists 100% payment for 15 days or less before departure, and also states full payment must be received less than 20 days before departure.',
       'Cancellation date-boundary overlap to confirm: the supplied policy overlaps at exactly 30 days (10% before 30 days vs. 50% between 15 and 30 days), 15 days (50% between 15 and 30 days vs. 75% between 10 and 15 days), and 10 days (75% between 10 and 15 days vs. 100% within 10 days).',
@@ -2452,38 +2186,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Chidiyatapu sunset experience (~31 km from Port Blair)',
       'Private AC vehicle transfers, daily breakfast (except arrival day), shopping pickup/drop and GST as specified',
     ],
-    gallery: [
-      {
-        imageSrc: andaman5n6dCorbynsImg,
-        title: 'Corbyn’s Cove Beach, Port Blair',
-        caption: 'Palm-lined sheltered bay visited on arrival day.',
-      },
-      {
-        imageSrc: andamanCellularJailImg,
-        title: 'Cellular Jail, Port Blair',
-        caption: 'Historic monument and Light and Sound Show experience.',
-      },
-      {
-        imageSrc: andaman4n5dElephantImg,
-        title: 'Elephant Beach, Havelock',
-        caption: 'Coral reef shore reached by speedboat excursion.',
-      },
-      {
-        imageSrc: andaman5n6dHowrahImg,
-        title: 'Natural Rock Formation / Howrah Bridge',
-        caption: 'Neil Island rock arch, accessible subject to tides and conditions.',
-      },
-      {
-        imageSrc: andaman5n6dBharatpurImg,
-        title: 'Bharatpur Beach, Neil Island',
-        caption: 'Wide shallow turquoise lagoon along Neil Island’s coast.',
-      },
-      {
-        imageSrc: andaman5n6dSitapurImg,
-        title: 'Laxmanpur & Sitapur Beaches',
-        caption: 'Coral-sand shoreline framed by coastal cliffs on Neil Island.',
-      },
-    ],
     optionalActivities: {
       title: 'Optional Activities',
       subtitle: 'Displayed separately from the base package inclusions.',
@@ -2520,26 +2222,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Charges caused by natural calamities, political situations or VIP movements.',
       'Anything not specifically mentioned in the inclusions.',
     ],
-    paymentPolicy:
-      '30 days or more before departure: 60%. 29–20 days before departure: 80%. 15 days or less before departure: 100%. The original supplied policy also states that full payment must be received less than 20 days before departure.',
-    paymentPolicyPoints: [
-      '30 days or more before departure: 60%.',
-      '29–20 days before departure: 80%.',
-      '15 days or less before departure: 100%.',
-      'Note in supplied policy: full payment must also be received less than 20 days before departure (see Confirmation Notes below).',
-    ],
-    cancellationPolicy:
-      '5% retention after confirmation, tiered cancellation charges based on departure timing, no refunds for Dec 15–Jan 15 bookings, supplier policies apply, and refunds processed within (but not limited to) 30 days.',
-    cancellationPolicyPoints: [
-      '5% retention after package confirmation.',
-      '10% cancellation charge before 30 days.',
-      '50% cancellation charge between 15 and 30 days.',
-      '75% cancellation charge between 10 and 15 days.',
-      '100% cancellation charge within 10 days.',
-      'No refunds for bookings between December 15 and January 15.',
-      'Supplier cancellation policies also apply.',
-      'Refunds are processed within, but not limited to, 30 days.',
-    ],
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       'Payment policy inconsistency to confirm: the supplied policy lists 100% payment for 15 days or less before departure, and also states full payment must be received less than 20 days before departure.',
       'Cancellation date-boundary overlap to confirm: the supplied policy overlaps at exactly 30 days (10% before 30 days vs. 50% between 15 and 30 days), 15 days (50% between 15 and 30 days vs. 75% between 10 and 15 days), and 10 days (75% between 10 and 15 days vs. 100% within 10 days).',
@@ -2700,38 +2386,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Hotel SL International / Similar (Port Blair) & Havelock Holiday Beach Resort / Similar stays',
       'MAP Plan (Breakfast + Dinner), private AC point-to-point transfers & GST included',
     ],
-    gallery: [
-      {
-        imageSrc: andamanCorbynsPalmsImg,
-        title: 'Corbyn’s Cove Beach, Port Blair',
-        caption: 'Soft sandy crescent and calm turquoise bay 8 km from Port Blair city centre.',
-      },
-      {
-        imageSrc: andamanCellularMemorialImg,
-        title: 'Cellular Jail National Memorial',
-        caption: 'Historic 19th-century three-wing colonial monument hosting the evening Sound & Light Show.',
-      },
-      {
-        imageSrc: andamanRadhanagarSunsetImg,
-        title: 'Radhanagar Beach, Havelock Island',
-        caption: 'Crystal-clear waters and sweeping white sand on Havelock Island.',
-      },
-      {
-        imageSrc: andamanKalapatharDuskImg,
-        title: 'Kalapathar Beach, Havelock Island',
-        caption: 'Scenic combination of white coastal sand and dark shoreline rocks.',
-      },
-      {
-        imageSrc: andamanFerryImg,
-        title: 'Phoenix Bay – Havelock Ferry Crossing',
-        caption: 'Luxury ferry (~1½ hrs) or Government ferry (~2½ hrs) inter-island sailings.',
-      },
-      {
-        imageSrc: andamanScubaCoralImg,
-        title: 'Optional Scuba & Water Sports',
-        caption: 'Available add-on diving, sea walk, snorkelling, semi-submarine and jet ski rides.',
-      },
-    ],
     optionalActivities: {
       title: 'Charges of Extra Activities (Not Included)',
       subtitle: 'Optional water sports and cruises shared in the supplied quotation — charged extra per person.',
@@ -2788,28 +2442,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
       'Everything not mentioned in the inclusions.',
     ],
-    paymentPolicy:
-      'Advance Booking Fee: 30 days or more before departure: 60% of total cost; 29–20 days before departure: 80% of total cost; 15 days or less before departure: 100% of total cost. Booking stands liable to be cancelled if 100% payment is not received less than 20 days before departure.',
-    paymentPolicyPoints: [
-      '30 days or more before date of departure: 60% of total cost.',
-      '29 – 20 days before date of departure: 80% of total cost.',
-      '15 days or less before date of departure: 100% of total cost.',
-      'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure (note date overlap below).',
-    ],
-    cancellationPolicy:
-      '5% retention upon confirmation; tiered cancellation fees (10% before 30 days, 50% between 15–30 days, 75% between 10–15 days, 100% within 10 days); no refund on Dec 15–Jan 15 bookings; supplier policies apply; refunds processed within (not limited to) 30 days.',
-    cancellationPolicyPoints: [
-      '5% retention will be charged if booking is cancelled any time after confirming the package.',
-      '10% of retention will be applicable if any Reservation is cancelled before 30 days.',
-      'Any Reservation cancelled between 15 days to 30 days of arrival: 50% retention will be charged.',
-      'Any Reservation cancelled between 10 days to 15 days of arrival: 75% retention will be charged.',
-      'Reservation cancelled within 10 days of arrival: 100% retention will be charged.',
-      'No refund for cancellation received on bookings from 15th Dec to 15th Jan.',
-      'VK Travels is not responsible for cancellation of services by clients due to climatic change or any reason (Hotels, ferries, cruise, vehicles, shows, etc.).',
-      'Supplier/vendor cancellation policies may also apply to your arrangements.',
-      'All refunds will be processed within, but not limited to, 30 days of cancellation by whatever means feasible to VK Tours and Travels.',
-      'Clients must provide accurate passenger details; any issues or extra expenses arising from incorrect details must be borne by the client.',
-    ],
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     additionalTerms: [
       'Government regulations require valid photo ID with address proof at hotel check-in and Havelock/Neil ferry boarding (Passport essential for foreigners, Driving License, Voter ID Card, Aadhaar Card, or Government of India ID with address proof).',
       'PAN Card will NOT be accepted as Proof of Identity as it does not carry an address proof.',
@@ -2941,33 +2577,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       '45-minute afternoon boat excursion to Kalpitty Island with sunset views & optional water sports',
       'STD A/C Room stay, APAI full-board meals, entry permit & processing fee included',
     ],
-    gallery: [
-      {
-        imageSrc: lakshadweepAgattiIslandImg,
-        title: 'Agatti Island Lagoon & Cottages',
-        caption: 'Palm-lined white coral sands, lagoon boats, and beachside villas on Agatti Island.',
-      },
-      {
-        imageSrc: lakshadweepBangaramImg,
-        title: 'Bangaram & Thinnakara Sandbanks',
-        caption: 'Sweeping white sandbar and crystal-clear turquoise coral flats in the Laccadive Sea.',
-      },
-      {
-        imageSrc: lakshadweepKalpittySunsetImg,
-        title: 'Kalpitty Island Sunset',
-        caption: 'Warm orange-and-pink twilight horizon with calm turquoise shallows and local boats.',
-      },
-      {
-        imageSrc: lakshadweepCoralDivingImg,
-        title: 'Coral Reefs & Sea Turtles',
-        caption: 'Optional scuba diving and snorkelling amid vibrant coral gardens and green sea turtles.',
-      },
-      {
-        imageSrc: lakshadweepAgattiRunwayImg,
-        title: 'Agatti Island Airstrip & Lagoon',
-        caption: 'Scenic arrival and departure vista bordered by clear coral lagoons on both sides.',
-      },
-    ],
     optionalActivities: {
       title: 'Optional Water Sports (At Own Cost)',
       subtitle: 'Available during the morning of Day 3 at Agatti Island — not included in base package.',
@@ -2996,28 +2605,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Optional Day 3 water sports (scuba diving, motor boating, etc. — payable at own cost).',
       'Airfare to/from Agatti Airport is not specified in inclusions (confirm separately with VK Travels).',
     ],
-    paymentPolicy:
-      'Advance Booking Fee: 30 days or more before departure: 60% of total cost; 29–20 days before departure: 80% of total cost; 15 days or less before departure: 100% of total cost. Booking stands liable to be cancelled if 100% payment is not received less than 20 days before departure.',
-    paymentPolicyPoints: [
-      '30 days or more before date of departure: 60% of total cost.',
-      '29 – 20 days before date of departure: 80% of total cost.',
-      '15 days or less before date of departure: 100% of total cost.',
-      'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure.',
-    ],
-    cancellationPolicy:
-      '5% retention upon confirmation; tiered cancellation charges (10% before 30 days, 50% between 15–30 days, 75% between 10–15 days, 100% within 10 days); no refund on Dec 15–Jan 15 bookings; supplier policies apply; refunds processed within (not limited to) 30 days.',
-    cancellationPolicyPoints: [
-      '5% retention will be charged if booking is cancelled any time after confirming the package.',
-      '10% of retention will be applicable if any Reservation is cancelled before 30 days.',
-      'Any Reservation cancelled between 15 days to 30 days of arrival: 50% retention will be charged.',
-      'Any Reservation cancelled between 10 days to 15 days of arrival: 75% retention will be charged.',
-      'Reservation cancelled within 10 days of arrival: 100% retention will be charged.',
-      'No refund for cancellation received on bookings from 15th Dec to 15th Jan.',
-      'VK Travels is not responsible for cancellation of services due to climatic change or any reason (Hotels, ferries, cruise, vehicles, shows, etc.).',
-      'In addition to the above cancellation charges, supplier/vendor cancellation policies may apply.',
-      'All refunds will be processed within, but not limited to, 30 days of cancellation by whatever means feasible to VK Tours and Travels.',
-      'Customers must provide accurate details; issues or extra expenses caused by wrong information will be borne by the client.',
-    ],
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       'PDF imagery accuracy note: the supplied PDF placed a TravelUR-watermarked Bora Bora overwater bungalow image on Day 1 and a corner-watermarked rocky island photo (Fiji/Mamanuca) on Day 2; both were excluded to preserve destination accuracy, keeping the unwatermarked coral lagoon photo from Page 2 alongside vector coastal visuals.',
       'Supplied PDF boilerplate notes: Pages 3–4 of the supplied PDF contain standard Andaman-specific general notes (e.g., North Bay, Ross Island, Baratang Limestone Cave, Havelock, Neil Island, and Wandoor rules) and two overview mentions of “TravelTriangle” — confirm Lakshadweep-specific permit, flight, and boat timings directly with VK Travels.',
@@ -3137,8 +2728,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     exclusions: ['International airfare, Singapore visa fees, travel insurance, optional attractions & meals'],
     visaInfo: 'Singapore tourist e-visa required for Indian passport holders; documentation checklist shared on enquiry.',
     importantInfo: ['Separate detail page dedicated to the 3N/4D duration; see 4N/5D and 5N/6D editions for extended stays.'],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Subject to airline, visa, and Singapore ground-handler policies.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       {
         day: 1,
@@ -3220,33 +2813,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Sentosa Island: 2-Way Cable Car, Madame Tussauds (4+1 + Spirit of Singapore Boat Ride), Luge & Skyride & Wings of Time',
       'Full day at Universal Studios Singapore across 7 movie-themed districts (S.E.A. Aquarium™ at Resorts World Sentosa listed as alternative)',
     ],
-    gallery: [
-      {
-        imageSrc: sg4n5dNightSafariImg,
-        title: 'Singapore Night Safari Entrance',
-        caption: 'Day 1 · Illuminated evening gateway to the 40-hectare Night Safari with Tram.',
-      },
-      {
-        imageSrc: sg4n5dMarinaBayImg,
-        title: 'Marina Bay Sands & ArtScience Museum Waterfront',
-        caption: 'Day 2 · City Tour skyline highlights and the lotus-shaped ArtScience Museum.',
-      },
-      {
-        imageSrc: sgGardensSupertreesImg,
-        title: 'Gardens by the Bay Supertrees',
-        caption: 'Day 2 · Illuminated Super Tree structures beside the Flower Dome conservatory.',
-      },
-      {
-        imageSrc: sg4n5dCableCarImg,
-        title: 'Singapore Cable Car Over Sentosa Harbour',
-        caption: 'Day 3 · 2-Way Cable Car glide to Madame Tussauds, Luge & Skyride, and Wings of Time.',
-      },
-      {
-        imageSrc: sgUniversalStudiosImg,
-        title: 'Universal Studios Singapore — Minion Land Avenue',
-        caption: 'Day 4 · Seven movie-themed districts at Resorts World Sentosa (S.E.A. Aquarium alternative noted).',
-      },
-    ],
     mealsAndStayNote:
       'Double sharing hotel accommodation with daily complimentary breakfast at Hotel (except on arrival day per supplied policy). Private AC point-to-point transfers per itinerary.',
     inclusions: [
@@ -3257,12 +2823,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     visaInfo:
       'Singapore tourist visa guidelines & documentation checklist shared directly by VK Travels upon enquiry and confirmation.',
     importantInfo: BALI_PDF_GENERAL_INFO,
-    paymentPolicy:
-      'Advance Booking Fee: 60% of total cost (30+ days before departure), 80% (29–20 days), and 100% (15 days or less); booking stands liable to be cancelled if 100% is not received less than 20 days prior.',
-    paymentPolicyPoints: BALI_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on bookings from 15th Dec to 15th Jan.',
-    cancellationPolicyPoints: BALI_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       'Airport name typo in Day 1 of supplied PDF: Day 1 reads "On arrival at Maldives international airport, an agent’s representative will greet and escort you", while Day 5 correctly specifies "Singapore international airport". Treated as Singapore Changi arrival per itinerary context.',
       'Day 2 city tour duration & conservatory note: Bullet heading lists "CITY TOUR (3 HOURS)" alongside "CITY TOUR (3 HRS)" while the Day 2 paragraph describes "their four hours sightseeing tour"; prose also compares Flower Dome with the adjacent Cloud Forest whereas the bullet specifies "GARDEN BY BAY (FLOWER DOME + SUPER TREE)".',
@@ -3380,8 +2944,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     exclusions: ['Airfare, visa fee, travel insurance, personal expenses'],
     visaInfo: 'Singapore tourist visa required; guidance provided on enquiry.',
     importantInfo: ['Dedicated 5N/6D brochure page; easily extendable with Malaysia or cruise add-ons.'],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Shared prior to confirmation.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       { day: 1, title: 'Arrival & Night Safari', placesCovered: 'Changi · Night Safari', activities: ['Airport greeting & evening safari'], travelInfo: 'Transfers included', meals: 'As confirmed', overnight: 'Singapore', theme: 'city-skyline', image: sg4n5dNightSafariImg },
       { day: 2, title: 'City Tour & River Cruise', placesCovered: 'Merlion · Clarke Quay · Marina Bay SkyPark', activities: ['City sights, river bumboat cruise & SkyPark sunset'], travelInfo: 'Coach transfers', meals: 'Breakfast', overnight: 'Singapore', theme: 'city-skyline', image: sg4n5dMarinaBayImg },
@@ -3426,33 +2992,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Phuket stopover with 02-hour Gala Dinner featuring food & free-flow liquor plus overnight Phuket hotel stay',
       '01 Night stay at Marina Bay Sands Hotel Singapore (world’s largest rooftop infinity pool), Indian restaurant meals, 2-country visas (Singapore + Thailand), Tour Escort & travel insurance up to age 60',
     ],
-    gallery: [
-      {
-        imageSrc: sgGentingCruiseImg,
-        title: 'Dream Cruises — Genting Dream at Sea',
-        caption: 'Day 2 · Embark Genting Dream after your Singapore City Tour & National Orchid Garden visit.',
-      },
-      {
-        imageSrc: sgCruiseTopDeckDuskImg,
-        title: 'Genting Dream Top Deck Dusk Sailing',
-        caption: 'Day 3 · Leisure day onboard cruising toward Phuket for an evening Gala Dinner.',
-      },
-      {
-        imageSrc: sgCruisePoolStageImg,
-        title: 'Cruise Pool Deck & Waterslides at Sunset',
-        caption: 'Day 4 · Return aboard from Phuket to experience Genting Dream’s outdoor pool stage and slides.',
-      },
-      {
-        imageSrc: sgMarinaBaySandsPoolImg,
-        title: 'Illuminated Evening Entertainment Deck',
-        caption: 'Day 5 · Nightlife aboard ship before docking back in Singapore for Marina Bay Sands stay.',
-      },
-      {
-        imageSrc: sgGentingCruiseImg,
-        title: 'Genting Dream Passing Singapore Marina Bay Skyline',
-        caption: 'Day 6 · Final morning checkout, Mustafa Market lunch & shopping, and airport departure.',
-      },
-    ],
     mealsAndStayNote:
       'Daily breakfast at hotels, 02 Indian restaurant lunches & 01 Indian restaurant dinner in Singapore, 01 Gala Dinner in Phuket (02 hrs free-flow liquor), and lunches & dinners on cruise as detailed day by day.',
     inclusions: [
@@ -3471,12 +3010,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     visaInfo:
       'SINGAPORE & THAILAND VISA DOCUMENT REQUIREMENTS (per uploaded PDF): Passport valid for at least 6 months from exit from Singapore plus old passport (if holding prior visas/Singapore travel); FIVE fresh color photos (35mm × 45mm, white background, contrasting attire/"contract costume", semi-matte finish, both ears visible, 80% face, unused for prior visas — PDF notes both within 6 months and not over 3 months old); TWO separate covering letters (on company letterhead if Self-Employed or plain paper if Employed) with name, designation, passport number, purpose & duration; last month payslip / business proof / employed ID card copy; confirmed onward/return flight itinerary & hotel confirmation; and TWO copies (Singapore + Thailand) of last 3 months personal bank statements showing >60,000 INR balance, signed and stamped by the bank manager.',
     importantInfo: BALI_PDF_GENERAL_INFO,
-    paymentPolicy:
-      'Advance Booking Fee: 60% of total cost (30+ days before departure), 80% (29–20 days), and 100% (15 days or less); booking stands liable to be cancelled if 100% is not received less than 20 days prior.',
-    paymentPolicyPoints: BALI_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on bookings from 15th Dec to 15th Jan.',
-    cancellationPolicyPoints: BALI_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       'Duration & heading contradiction in supplied PDF: Main title and sub-heading print "4Nights 5 Days Singapore Family Holiday" / "Detailed Tour Itinerary for (4Nights/5Days):", whereas the itinerary spans Day 1 (Ex-India // Singapore flight) through Day 6 (Singapore // India) across 02 nights on Genting Dream Cruise + 01 night in Phuket + 01 night in Marina Bay Sands Singapore (4 nights of onboard/hotel accommodation).',
       'Room sharing & inclusions contradiction: Page 2 Cruise Inclusions states "Twin Sharing Basis in Cruise (Balcony Cabins)" and "SGL Sharing in Phuket & Singapore hotel", while Page 3 boilerplate table lists "Accommodation on double sharing basis at respective hotels". Page 2 also explicitly includes Economy airfare, 2-country Visas, Indian lunches/dinners, Phuket Gala Dinner, cruise meals, and Travel Insurance up to age 60, whereas Page 3 boilerplate Package Excludes retains "Domestic or International Airfare" and extra meal exclusions.',
@@ -3606,35 +3143,15 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Kintamani Volcano & Tegalalang Rice Terraces',
       'Nusa Penida West Island speedboat excursion',
     ],
-    gallery: [
-      {
-        imageSrc: baliTanjungBenoaImg,
-        title: 'Tanjung Benoa Water Sports',
-        caption: 'Day 2 · Morning marine activities across calm coral waters at Tanjung Benoa.',
-      },
-      {
-        imageSrc: baliUluwatuSunsetImg,
-        title: 'Uluwatu Cliff Temple Sunset',
-        caption: 'Day 2 · Evening visit to cliffside Pura Luhur Uluwatu overlooking the Indian Ocean.',
-      },
-      {
-        imageSrc: baliKintamaniBaturImg,
-        title: 'Kintamani Mount Batur & Lake Vista',
-        caption: 'Day 3 · Panoramic volcanic highland viewpoint over Mount Batur and Lake Batur.',
-      },
-      {
-        imageSrc: bali5n6dKelingkingBeachImg,
-        title: 'Nusa Penida Kelingking Cliff',
-        caption: 'Day 4 · Full-day speedboat excursion to Nusa Penida’s coastal cliffs and coves.',
-      },
-    ],
     mealsAndStayNote: 'Kuta, Seminyak, or Ubud resort choices confirmed on enquiry.',
     inclusions: ['4 nights Bali stay (confirmed on booking)', 'Private AC car sightseeing & Nusa Penida fast-boat transfers'],
     exclusions: ['International flights, Indonesia Visa-on-Arrival / e-VOA fees, water sports'],
     visaInfo: 'Indian travellers generally eligible for Indonesia Visa-on-Arrival / e-VOA (current embassy rules confirmed prior to departure).',
     importantInfo: ['Temple dress code requires sarong & sash (commonly provided at major temple gates).'],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Shared prior to confirmation.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       { day: 1, title: 'Denpasar Arrival & Coast Check-in', placesCovered: 'Ngurah Rai · Seminyak / Kuta', activities: ['Private airport transfer and seaside sunset'], travelInfo: 'Private cab', meals: 'As confirmed', overnight: 'Kuta / Seminyak', theme: 'coastal-palm', image: baliSeminyakPoolVillaImg },
       { day: 2, title: 'Tanjung Benoa & Uluwatu Temple', placesCovered: 'Tanjung Benoa · Uluwatu Cliff', activities: ['Morning water sports & evening Uluwatu cliff sunset'], travelInfo: 'Private tour', meals: 'Breakfast', overnight: 'Kuta / Seminyak', theme: 'island-cliff', image: baliUluwatuSunsetImg },
@@ -3673,8 +3190,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     exclusions: ['Airfare, Visa-on-Arrival fees, spa or optional swings'],
     visaInfo: 'Indonesia e-VOA / Visa-on-Arrival requirements verified before booking.',
     importantInfo: ['Ideal honeymoon pacing with minimal backtracking across the island.'],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Shared prior to confirmation.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       { day: 1, title: 'Arrival & Coastal Check-in', placesCovered: 'Seminyak / Nusa Dua', activities: ['Airport pickup & evening relax'], travelInfo: 'Private transfer', meals: 'As confirmed', overnight: 'Coastal Bali', theme: 'coastal-palm', image: baliSeminyakPoolVillaImg },
       { day: 2, title: 'Tanjung Benoa & Uluwatu', placesCovered: 'Benoa · Uluwatu', activities: ['Waterfront activities & cliff temple sunset'], travelInfo: 'Private tour', meals: 'Breakfast', overnight: 'Coastal Bali', theme: 'island-cliff', image: baliTanjungBenoaImg },
@@ -3720,38 +3239,14 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Pura Luhur Uluwatu Temple & famous Balinese Kecak fire dance',
       'Bali Safari Park & Marine Park: Sumatran tigers, baby orangutans, lions, leopards, dolphins, crocodiles & evening animal shows',
     ],
-    gallery: [
-      {
-        imageSrc: baliKintamaniBaturImg,
-        title: 'Kintamani Mount Batur & Lake Panorama',
-        caption: 'Day 1 · Arrival and sightseeing across Celuk, Mas, Ubud Art Market, Kintamani & Tegenungan Waterfall.',
-      },
-      {
-        imageSrc: baliUluwatuSunsetImg,
-        title: 'Uluwatu Cliff Temple & Ocean Sunset',
-        caption: 'Day 2 · Tanjung Benoa water sports and Pura Luhur Uluwatu Kecak sunset.',
-      },
-      {
-        imageSrc: baliSafariMarineImg,
-        title: 'Bali Safari & Marine Park Wildlife',
-        caption: 'Day 3 · Natural wildlife habitats, marine attractions & animal shows.',
-      },
-      {
-        imageSrc: bali3n4dDancersImg,
-        title: 'Traditional Balinese Cultural Dancers',
-        caption: 'Day 4 · Cherished Bali island cultural memories prior to return airport transfer.',
-      },
-    ],
     mealsAndStayNote:
       'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast at Hotel (arrival day breakfast charged extra per supplied policy). GST included is listed in the 3N/4D PDF inclusions table.',
     inclusions: [...BALI_PDF_BASE_INCLUSIONS, 'GST included.'],
     exclusions: BALI_PDF_STANDARD_EXCLUSIONS,
-    paymentPolicy:
-      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
-    paymentPolicyPoints: BALI_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
-    cancellationPolicyPoints: BALI_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       ...BALI_PDF_COMMON_VERIFICATION_NOTES,
       'Day 2 vs Exclusions discrepancy: Day 2 itinerary states "Go for a candle light dinner on the beach" and optional Tanjung Benoa water sports (banana boat ride, parasailing, jet skiing), whereas Package Excludes lists "Candle light Dinner." and "Optional, suggested or unspecified activities." Confirm exact inclusions before booking.',
@@ -3861,43 +3356,14 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Balinese spa, Kuta & Seminyak shopping, deluxe Seminyak reserved pool cottage stay & sunset dinner cruise',
       'Full-day Barong Kintamani tour (volcano vistas), Singapadu fragrant plantations & evening traditional dance enactment',
     ],
-    gallery: [
-      {
-        imageSrc: bali4n5dKelingkingCoastImg,
-        title: 'Coastal Cliffs & Tropical Cove',
-        caption: 'Day 01 · Arrival in Bali & Nusa Dua leisure exploration (PDF coastal view).',
-      },
-      {
-        imageSrc: baliTanjungBenoaImg,
-        title: 'Tanjung Benoa Water Sports',
-        caption: 'Day 02 · Bali snorkeling, glass-bottom boat to Turtle Island & marine water sports.',
-      },
-      {
-        imageSrc: baliSeminyakPoolVillaImg,
-        title: 'Seminyak Pool Villa & Sunset Dinner Cruise',
-        caption: 'Day 03 · Balinese spa, Kuta & Seminyak, and sunset candle-light cruise dinner.',
-      },
-      {
-        imageSrc: baliKintamaniBaturImg,
-        title: 'Barong Kintamani & Volcano Vista',
-        caption: 'Day 04 · Barong Kintamani, Singapadu village & evening dance showcase.',
-      },
-      {
-        imageSrc: bali4n5dHandaraGateImg,
-        title: 'Handara Balinese Split Gate',
-        caption: 'Day 05 · Morning photography leisure prior to Denpasar Airport departure.',
-      },
-    ],
     mealsAndStayNote:
       'Double-sharing accommodation at Nusa Dua hotel and a deluxe reserved pool cottage in Seminyak, with daily complimentary breakfast (excluding arrival day per policy). Dinners noted on Days 1–4 in daily itinerary.',
     inclusions: BALI_PDF_BASE_INCLUSIONS,
     exclusions: BALI_PDF_STANDARD_EXCLUSIONS,
-    paymentPolicy:
-      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
-    paymentPolicyPoints: BALI_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
-    cancellationPolicyPoints: BALI_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       ...BALI_PDF_COMMON_VERIFICATION_NOTES,
       'Spelling typo in source PDF: The supplied document spells "Bali" as "Bail" in the main heading ("Bail Trip 4Nights/5days") and Day 05 heading ("Departure from Bail"), while referring to Bali throughout the itinerary.',
@@ -4021,38 +3487,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'East Bali circuit: Kertha Gosa (08:30 AM pickup), Goa Lawah Bat Shrine, Tenganan Traditional Village, Tirta Gangga & Taman Ujung Sukasada',
       'Full-day Nusa Penida speedboat tour from Sanur Port (06:30 AM pickup, 5:00 PM return): Angel Billabong, Broken Beach, Kelingking Beach & Crystal Beach',
     ],
-    gallery: [
-      {
-        imageSrc: bali5n6dUlunDanuDuskImg,
-        title: 'Twilight Over Bali Lake Temple',
-        caption: 'Day 01 · Arrival in Bali and transfer to your serene Ubud hotel sanctuary.',
-      },
-      {
-        imageSrc: baliKintamaniBaturImg,
-        title: 'Kintamani Mount Batur & Lake Vista',
-        caption: 'Day 02 · Ubud crafts, Barong Dance, Tirta Empul, Mount Batur & Tegallalang.',
-      },
-      {
-        imageSrc: baliTanahLotSunsetImg,
-        title: 'Tanah Lot Sea Temple Sunset',
-        caption: 'Day 03 · Bedugul Lake Temple, Handara Gate, Wanagiri & Tanah Lot sunset.',
-      },
-      {
-        imageSrc: bali5n6dEastTempleImg,
-        title: 'East Bali Traditional Temple Courtyard',
-        caption: 'Day 04 · Kertha Gosa, Goa Lawah, Tenganan Village, Tirta Gangga & Taman Ujung.',
-      },
-      {
-        imageSrc: bali5n6dKelingkingBeachImg,
-        title: 'Kelingking Cliff & Turquoise Cove, Nusa Penida',
-        caption: 'Day 05 · Sanur Port speedboat to Angel Billabong, Broken Beach, Kelingking & Crystal Beach.',
-      },
-      {
-        imageSrc: bali5n6dBrokenBeachImg,
-        title: 'Broken Beach Coastal Arch, Nusa Penida',
-        caption: 'Day 06 · Free leisure & airport departure transfer filled with Bali memories.',
-      },
-    ],
     mealsAndStayNote:
       'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast (excluding arrival day per policy). Lunches explicitly mentioned in itinerary on Days 2, 3, 4, and 5.',
     inclusions: BALI_PDF_BASE_INCLUSIONS,
@@ -4067,12 +3501,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
       'Everything not mentioned in the inclusions.',
     ],
-    paymentPolicy:
-      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
-    paymentPolicyPoints: BALI_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
-    cancellationPolicyPoints: BALI_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       ...BALI_PDF_COMMON_VERIFICATION_NOTES,
       'Spelling typos in source PDF: The supplied document spells "Bali" as "Bail" in the heading ("Bail Trip 5Nights/6days") and Day 01 ("Arrival in Bail"), and writes "Handara Gold Course gate" instead of Handara Golf Course gate on Day 3. GST line is not included in this 5N/6D PDF inclusions table.',
@@ -4205,8 +3637,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     exclusions: ['Flights, Thailand entry/visa requirements as applicable, personal expenses'],
     visaInfo: 'Current Thai entry / visa policy for Indian nationals confirmed prior to travel.',
     importantInfo: ['Customizable with Phuket & Krabi extensions upon request.'],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Shared prior to confirmation.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       { day: 1, title: 'Bangkok Arrival to Pattaya', placesCovered: 'Suvarnabhumi · Pattaya', activities: ['Expressway transfer to Pattaya & evening beach leisure'], travelInfo: 'Approx. 2 hrs', meals: 'As confirmed', overnight: 'Pattaya', theme: 'coastal-palm', image: '/assets/aistudio/image_f73f65f3.png' },
       { day: 2, title: 'Coral Island Excursion', placesCovered: 'Koh Larn Coral Island', activities: ['Speedboat crossing to white-sand coves'], travelInfo: 'Speedboat + shuttle', meals: 'Breakfast', overnight: 'Pattaya', theme: 'tropical-lagoon', image: '/assets/aistudio/image_c9525e66.png' },
@@ -4272,27 +3706,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Hotel names, flight timings, and SIC/private transfer options are confirmed in your official VK Travels quotation.',
       'Customers must provide correct traveller information; any problems, fines, or additional expenses arising from incorrect details are the customer’s responsibility.',
     ],
-    paymentPolicy:
-      '30 days or more before departure: 60% of total cost. 29–20 days before departure: 80% of total cost. 15 days or less before departure: 100% of total cost. Booking is liable to cancellation if 100% payment is not received less than 20 days before departure.',
-    paymentPolicyPoints: [
-      '30 days or more before departure: 60% of total cost.',
-      '29–20 days before departure: 80% of total cost.',
-      '15 days or less before departure: 100% of total cost.',
-      'Booking is liable to cancellation if 100% payment is not received less than 20 days before departure.',
-    ],
-    cancellationPolicy:
-      '5% retention after package confirmation. 10% before 30 days, 50% between 15–30 days, 75% between 10–15 days, and 100% within 10 days of arrival. Refunds processed within, but not limited to, 30 days.',
-    cancellationPolicyPoints: [
-      '5% retention after package confirmation if cancelled.',
-      '10% retention for reservations cancelled before 30 days.',
-      '50% retention for cancellations between 15 and 30 days before arrival.',
-      '75% retention for cancellations between 10 and 15 days before arrival.',
-      '100% retention for cancellations within 10 days of arrival.',
-      'VK Travels is not responsible for cancellations of services due to climatic changes or other reasons, including hotels, ferries, cruises, vehicles and shows.',
-      'Supplier/vendor cancellation policies may also apply.',
-      'Refunds will be processed within, but not limited to, 30 days of cancellation, using a method feasible for VK Tours and Travels.',
-      'Customers must provide correct information. Any problems, fines or additional expenses arising from incorrect information are the customer’s responsibility.',
-    ],
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     seoTitle: 'Thailand Trip – 3 Nights / 4 Days (Bangkok & Pattaya) | VK Travels',
     seoDescription:
       'Explore Bangkok and Pattaya with VK Travels: 1 night Pattaya + 2 nights Bangkok, Alcazar Cabaret Show, Coral Island tour with Indian buffet lunch, and Bangkok City & Temple Tour.',
@@ -4425,27 +3842,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Hotel names, flight timings, and SIC/private transfer options are confirmed in your official VK Travels quotation.',
       'Customers must provide correct traveller information; any problems, fines, or additional expenses arising from incorrect details are the customer’s responsibility.',
     ],
-    paymentPolicy:
-      '30 days or more before departure: 60% of total cost. 29–20 days before departure: 80% of total cost. 15 days or less before departure: 100% of total cost. Booking is liable to cancellation if 100% payment is not received less than 20 days before departure.',
-    paymentPolicyPoints: [
-      '30 days or more before departure: 60% of total cost.',
-      '29–20 days before departure: 80% of total cost.',
-      '15 days or less before departure: 100% of total cost.',
-      'Booking is liable to cancellation if 100% payment is not received less than 20 days before departure.',
-    ],
-    cancellationPolicy:
-      '5% retention after package confirmation. 10% before 30 days, 50% between 15–30 days, 75% between 10–15 days, and 100% within 10 days of arrival. Refunds processed within, but not limited to, 30 days.',
-    cancellationPolicyPoints: [
-      '5% retention after package confirmation if cancelled.',
-      '10% retention for reservations cancelled before 30 days.',
-      '50% retention for cancellations between 15 and 30 days before arrival.',
-      '75% retention for cancellations between 10 and 15 days before arrival.',
-      '100% retention for cancellations within 10 days of arrival.',
-      'VK Travels is not responsible for cancellations of services due to climatic changes or other reasons, including hotels, ferries, cruises, vehicles and shows.',
-      'Supplier/vendor cancellation policies may also apply.',
-      'Refunds will be processed within, but not limited to, 30 days of cancellation, using a method feasible for VK Tours and Travels.',
-      'Customers must provide correct information. Any problems, fines or additional expenses arising from incorrect information are the customer’s responsibility.',
-    ],
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     seoTitle: 'Thailand Trip – 4 Nights / 5 Days (Bangkok & Pattaya) | VK Travels',
     seoDescription:
       'Discover Bangkok and Pattaya with VK Travels: 2 nights Bangkok + 2 nights Pattaya, Grand Palace, Golden Buddha, floating markets, Alcazar Show, Safari & Marine Park, and Coral Island tour.',
@@ -4576,8 +3976,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     exclusions: ['Airfare, UAE tourist visa, Tourism Dirham hotel fee, optional Abu Dhabi / Future Museum tickets'],
     visaInfo: 'UAE tourist visa required for Indian passport holders; document checklist shared on enquiry.',
     importantInfo: ['Tourism Dirham fee is payable directly at Dubai hotel check-in as per UAE regulations.'],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Shared prior to confirmation.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       { day: 1, title: 'Dubai Arrival & Marina Dhow Cruise', placesCovered: 'DXB Airport · Dubai Marina', activities: ['Check-in and evening Dhow dinner cruise'], travelInfo: 'Private airport transfer', meals: 'Cruise dinner if opted', overnight: 'Dubai', theme: 'city-skyline', image: dubaiMarinaDhowImg },
       { day: 2, title: 'Half-Day City Tour & Burj Khalifa', placesCovered: 'Jumeirah · Gold Souk · Burj Khalifa', activities: ['City photo stops and evening Burj Khalifa fountain views'], travelInfo: 'Coach / private transfers', meals: 'Breakfast', overnight: 'Dubai', theme: 'city-skyline', image: dubaiGoldSoukCreekImg },
@@ -4620,33 +4022,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Afternoon Desert Safari with dune bashing, camel rides, camp activities, cultural shows & BBQ dinner',
       'Abu Dhabi City Tour highlighted by Sheikh Zayed Grand Mosque (100m+ height, world’s largest woven carpet & chandeliers)',
     ],
-    gallery: [
-      {
-        imageSrc: dubaiMarinaDhowImg,
-        title: 'Dubai Marina Dhow Cruise',
-        caption: 'Day 01 · Arrival at Sharjah Airport, Orchid Hotel Deira check-in & Marina Dhow Cruise.',
-      },
-      {
-        imageSrc: dubai4n5dBurjKhalifaImg,
-        title: 'Burj Khalifa At The Top & Downtown Dubai',
-        caption: 'Day 02 · Dubai City Tour, Dubai Mall, 124th-floor observation deck & Fountain Show.',
-      },
-      {
-        imageSrc: dubaiDesertSunsetImg,
-        title: 'Red Dunes Desert Safari Sunset',
-        caption: 'Day 03 · Afternoon dune bashing Desert Safari, camp activities & BBQ dinner.',
-      },
-      {
-        imageSrc: abuDhabiGrandMosqueImg,
-        title: 'Abu Dhabi Sheikh Zayed Grand Mosque',
-        caption: 'Day 04 · Guided Abu Dhabi City Tour featuring Sheikh Zayed Grand Mosque.',
-      },
-      {
-        imageSrc: dubaiGoldSoukCreekImg,
-        title: 'Dubai Creek, Gold & Spice Souk Shopping',
-        caption: 'Day 05 · Daytime shopping prior to Sharjah Airport departure transfer.',
-      },
-    ],
     mealsAndStayNote:
       '4 nights stay on double sharing basis at Orchid Hotel Deira with daily complimentary breakfast (except arrival day per General Information) and BBQ dinner during Day 03 Desert Safari.',
     inclusions: DUBAI_PDF_INCLUSIONS,
@@ -4654,12 +4029,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     visaInfo:
       'UAE tourist visa & international airfare are excluded per Package Excludes; passport and travel document assistance is provided on booking.',
     importantInfo: DUBAI_PDF_GENERAL_INFO,
-    paymentPolicy:
-      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
-    paymentPolicyPoints: DUBAI_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
-    cancellationPolicyPoints: DUBAI_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       ...DUBAI_PDF_COMMON_VERIFICATION_NOTES,
       'Day 01 & Day 03 activity/meal specifics: Day 01 Marina Dhow Cruise description does not explicitly mention dinner, whereas Exclusions state unspecified meals are excluded. Day 03 lists camel rides, stargazing, sandboarding, sand-skiing, and a hot air balloon ride—confirm which camp activities (and quad biking shown in PDF photo) are included vs extra charge.',
@@ -4786,38 +4159,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Dubai Aquarium & Underwater Zoo shark/ray tunnel + Burj Khalifa At The Top (124th floor) & evening Fountain Show',
       'Full day at Wild Wadi Water Park (25 rides) OR Atlantis Aquaventure (17 hectares) & The Lost Chambers Aquarium (65,000+ marine animals)',
     ],
-    gallery: [
-      {
-        imageSrc: dubaiMarinaDhowImg,
-        title: 'Dubai Marina Dhow Buffet Cruise',
-        caption: 'Day 01 · Arrival at Dubai Airport & evening wooden Dhow Cruise buffet dinner.',
-      },
-      {
-        imageSrc: dubaiDesertSunsetImg,
-        title: 'Red Dunes Desert Safari Sunset',
-        caption: 'Day 02 · Half-day city tour (Jumeirah Mosque, Burj Al Arab) & Desert Safari BBQ dinner.',
-      },
-      {
-        imageSrc: dubai5n6dAquariumTunnelImg,
-        title: 'Dubai Aquarium & Underwater Zoo Tunnel',
-        caption: 'Day 03 · Dubai Aquarium shark & ray tank, Burj Khalifa 124th floor & Fountain Show.',
-      },
-      {
-        imageSrc: dubai5n6dWildWadiImg,
-        title: 'Wild Wadi Water Park & Burj Al Arab',
-        caption: 'Day 04 · Wild Wadi Water Park or Atlantis Aquaventure & Lost Chambers Aquarium.',
-      },
-      {
-        imageSrc: dubaiMuseumFutureImg,
-        title: 'Museum of the Future (Optional Tour)',
-        caption: 'Day 05 · Day at leisure with optional Museum of the Future or Dubai Frame visit.',
-      },
-      {
-        imageSrc: dubai5n6dFerrariWorldImg,
-        title: 'Ferrari World Abu Dhabi (Optional Tour)',
-        caption: 'Day 05 Optional Excursion & Day 06 · Abu Dhabi + Ferrari World option / departure.',
-      },
-    ],
     optionalActivities: {
       title: 'Optional Add-On Experiences (At Additional Price)',
       subtitle: 'Available on Day 02 Desert Camp & Day 05 Leisure Day as specified in PDF',
@@ -4837,12 +4178,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     visaInfo:
       'UAE tourist visa & airfare are excluded per Package Excludes; exact document requirements are shared upon booking enquiry.',
     importantInfo: DUBAI_PDF_GENERAL_INFO,
-    paymentPolicy:
-      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
-    paymentPolicyPoints: DUBAI_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
-    cancellationPolicyPoints: DUBAI_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       ...DUBAI_PDF_COMMON_VERIFICATION_NOTES,
       'Day 04 water park choice: Supplied itinerary lists "Wild Wadi Water Park" OR "Atlantis Aquaventure and The Lost Chambers Aquarium"—confirm which water park admission is included in your quoted package tier.',
@@ -4979,8 +4318,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     exclusions: ['International flights, optional diving/spa, Maldives Green Tax if not bundled'],
     visaInfo: 'Tourist visa-on-arrival currently granted on arrival in Maldives with confirmed hotel voucher & return ticket.',
     importantInfo: ['Travellers must complete the Maldives IMUGA traveller declaration shortly before flight arrival.'],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Island resorts enforce strict date-change & cancellation windows shared prior to payment.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       { day: 1, title: 'Malé Arrival & Speedboat to Resort', placesCovered: 'Velana Airport · Atoll Lagoon', activities: ['Speedboat welcome & lagoon sunset leisure'], travelInfo: 'Speedboat / seaplane', meals: 'Per chosen meal plan', overnight: 'Maldives Resort', theme: 'tropical-lagoon', image: maldivesLagoonVillasImg },
       { day: 2, title: 'Coral Reef Snorkelling & Kayak', placesCovered: 'House Reef · Lagoon', activities: ['Morning snorkelling & afternoon ocean relaxation'], travelInfo: 'Island leisure', meals: 'Per chosen meal plan', overnight: 'Maldives Resort', theme: 'coastal-palm', image: maldives5n6dReefFishImg },
@@ -5023,28 +4364,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Optional excursions to Male: Tsunami Monument, Jumhoorie Maidan, National Mosque & Hukuru Miskiiy',
       'Private AC pickup & drop, daily complimentary breakfast, and complimentary shopping transfer',
     ],
-    gallery: [
-      {
-        imageSrc: maldives3n4dPalmBeachImg,
-        title: 'Maldives Turquoise Shoreline',
-        caption: 'Day 01 · Arrival in Maldives, soft sandy beaches and lagoon waters.',
-      },
-      {
-        imageSrc: maldives3n4dLagoonResortImg,
-        title: 'Island Lagoon & Atoll Cruising',
-        caption: 'Day 02 · Leisure resort stay and optional cruise towards the atolls.',
-      },
-      {
-        imageSrc: maleMosqueWaterfrontImg,
-        title: 'Overwater Villas & Coral Reef',
-        caption: 'Day 03 · Island vistas and optional Male sightseeing excursions.',
-      },
-      {
-        imageSrc: maldives3n4dTerraceImg,
-        title: 'Waterfront Resort Terrace',
-        caption: 'Day 04 · Sunset lagoon deck prior to departure transfer.',
-      },
-    ],
     mealsAndStayNote:
       'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast at Hotel (arrival day breakfast excluded). Itinerary specifies dinners on Days 1, 2, and 3.',
     inclusions: [
@@ -5073,12 +4392,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
       'Everything not mentioned in the inclusions.',
     ],
-    paymentPolicy:
-      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
-    paymentPolicyPoints: MALDIVES_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
-    cancellationPolicyPoints: MALDIVES_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: MALDIVES_PDF_VERIFICATION_NOTES,
     importantInfo: MALDIVES_PDF_GENERAL_INFO,
     seoTitle: 'Maldives 3Nights/ 4Days Trip | VK Travels',
@@ -5185,33 +4502,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Scuba diving in dhoni via Hulhumale PADI dive school (single/double tank dive or Discover SCUBA)',
       'Nearly one-hour underwater submarine tour & two-room Ocean Oasis Villa lagoon experience in Hulhumale',
     ],
-    gallery: [
-      {
-        imageSrc: maleMosqueWaterfrontImg,
-        title: 'Arrival & Island Welcome',
-        caption: 'Day 1 · Arrival at Maldives international airport, Male city tour & Villigilli.',
-      },
-      {
-        imageSrc: maldives4n5dWaterVillaImg,
-        title: 'Lagoon Adventure & Sand Bank',
-        caption: 'Day 2 · Traditional dhoni Sand Bank visit, snorkeling & dolphin trip.',
-      },
-      {
-        imageSrc: maldives4n5dFamilyBeachImg,
-        title: 'Maldives Family Beach Moments',
-        caption: 'Day 3 · Hulhumale PADI-affiliated dive school excursion by dhoni.',
-      },
-      {
-        imageSrc: maldives4n5dSnorkelImg,
-        title: 'Marine Life & Submarine Tour',
-        caption: 'Day 4 · Nearly 1-hour underwater submarine tour & Ocean Oasis Villa lagoon sundeck.',
-      },
-      {
-        imageSrc: maldives4n5dDepartureImg,
-        title: 'Sunlit Family Shore',
-        caption: 'Day 5 · Breakfast, hotel checkout, and airport transfer back to India.',
-      },
-    ],
     mealsAndStayNote:
       'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast (not included on arrival day). Lunches are mentioned on Day 1 (waterfront restaurant), Day 2 (local island trip), and Day 4.',
     inclusions: [
@@ -5241,12 +4531,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
       'Everything not mentioned in the inclusions.',
     ],
-    paymentPolicy:
-      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
-    paymentPolicyPoints: MALDIVES_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
-    cancellationPolicyPoints: MALDIVES_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       ...MALDIVES_PDF_VERIFICATION_NOTES,
       'Duplicate PDF detection note: Two uploaded files ("Maldeives_Trip_e3fcfbdf.pdf" and "Maldeives_4n-5d_Trip_dd66d694.pdf") contain identical "4 Nights 5 Days Maldives Family Holiday" itineraries, inclusions, exclusions, and policies; a single consolidated record is published here.',
@@ -5371,38 +4659,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Water sports (snorkelling, kayaking, kitesurfing) & land activities (tennis, volleyball)',
       'Speedboat excursion to Male City (Artificial beach & National museum), island hopping & whale/dolphin watching',
     ],
-    gallery: [
-      {
-        imageSrc: maldives5n6dReefFishImg,
-        title: 'Coral Reef Marine Life',
-        caption: 'Day 1 · Arrival at Velana Airport, resort spa & beach stroll.',
-      },
-      {
-        imageSrc: maldivesLagoonVillasImg,
-        title: 'Tropical Coral Island Waters',
-        caption: 'Day 2 · Snorkelling, kayaking, kitesurfing & beachside bar.',
-      },
-      {
-        imageSrc: maleMosqueWaterfrontImg,
-        title: 'Twilight Island Coastline',
-        caption: 'Day 3 · Speedboat day trip to Male City & check-in to water villa.',
-      },
-      {
-        imageSrc: maldives5n6dSunriseVillasImg,
-        title: 'Resort Infinity Lagoon Deck',
-        caption: 'Day 4 · Island hopping, regional specialties & water villa evening.',
-      },
-      {
-        imageSrc: maldivesSunsetDhoniImg,
-        title: 'Sunrise Overwater Horizon',
-        caption: 'Day 5 · Morning yoga or meditation & Whale or Dolphin watching.',
-      },
-      {
-        imageSrc: maldives5n6dAerialAtollImg,
-        title: 'Overwater Villas Atoll Panorama',
-        caption: 'Day 6 · Sunrise from water villa, Maldivian breakfast & airport boat transfer.',
-      },
-    ],
     mealsAndStayNote:
       'Double-sharing resort stay across Beach Villa (Days 1–2) and Water Villa (Days 3–5), with daily breakfast (except arrival day per General Information) and meals referenced across Days 1–6 in the itinerary.',
     inclusions: [
@@ -5431,12 +4687,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Any additional charges arising due to natural calamities, political disturbances, VIP movement, etc.',
       'Everything not mentioned in the inclusions.',
     ],
-    paymentPolicy:
-      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
-    paymentPolicyPoints: MALDIVES_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
-    cancellationPolicyPoints: MALDIVES_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: MALDIVES_PDF_VERIFICATION_NOTES,
     importantInfo: MALDIVES_PDF_GENERAL_INFO,
     seoTitle: 'Maldives 5Nights/ 6Days Trip | VK Travels',
@@ -5567,8 +4821,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     exclusions: ['Airfare, Malaysian digital arrival formalities / visa if applicable, theme park rides'],
     visaInfo: 'Current Malaysia entry & MDAC digital arrival card guidelines confirmed before travel.',
     importantInfo: ['Light jacket recommended for cool Genting Highlands evenings.'],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Shared prior to confirmation.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       { day: 1, title: 'KL Arrival & Evening Leisure', placesCovered: 'KLIA · Bukit Bintang', activities: ['Airport pickup & evening stroll near Petronas Towers'], travelInfo: 'Private/coach transfer', meals: 'As confirmed', overnight: 'Kuala Lumpur', theme: 'city-skyline', image: malaysia3n4dKlTowersImg },
       { day: 2, title: 'Batu Caves & Genting Highlands', placesCovered: 'Batu Caves · Awana SkyWay · Genting', activities: ['Visit Batu Caves & ride cable car up to Genting plateau'], travelInfo: 'Full-day tour', meals: 'Breakfast', overnight: 'Genting / Kuala Lumpur', theme: 'eastern-ghats', image: gentingSkywayGondolaImg },
@@ -5611,38 +4867,14 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Full-day Sunway Lagoon theme park access across Scream Park, Water Park, Extreme Park, Nickelodeon Lost Lagoon & Wildlife Park',
       'Private AC vehicle transfers, entry permits/tickets per itinerary, daily breakfast & complimentary shopping drop',
     ],
-    gallery: [
-      {
-        imageSrc: malaysia3n4dTempleImg,
-        title: 'Sri Mahamariamman Temple & Heritage Trail',
-        caption: 'Day 01 · Arrival in Kuala Lumpur and evening city night tour.',
-      },
-      {
-        imageSrc: gentingSkywayGondolaImg,
-        title: 'Kuala Lumpur Skyline & Petronas Twin Towers',
-        caption: 'Day 02 · Genting Highland excursion & Kuala Lumpur night skyline.',
-      },
-      {
-        imageSrc: malaysia3n4dBatuCavesImg,
-        title: 'Batu Caves & Subang Sightseeing',
-        caption: 'Day 03 · Batu Caves limestone shrine & Sunway Lagoon theme park day.',
-      },
-      {
-        imageSrc: putrajayaPinkMosqueImg,
-        title: 'Malaysian Peninsula Coastal Horizon',
-        caption: 'Day 04 · Departure transfer from Kuala Lumpur to the airport.',
-      },
-    ],
     mealsAndStayNote:
       'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast at Hotel (breakfast not included on day of arrival; dinner mentioned on Day 01).',
     inclusions: MALAYSIA_PDF_INCLUSIONS,
     exclusions: MALAYSIA_PDF_EXCLUSIONS,
-    paymentPolicy:
-      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
-    paymentPolicyPoints: MALAYSIA_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
-    cancellationPolicyPoints: MALAYSIA_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       ...MALAYSIA_PDF_VERIFICATION_NOTES,
       'Day 02 overnight clarity: The 3N/4D PDF states "Enjoy the whole day at Genting Highland, come back for an overnight stay" alongside "Note: Return pick-up at 1800 hrs at First World Hotel lobby", and Day 04 concludes with checkout from Kuala Lumpur.',
@@ -5752,43 +4984,14 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Genting Highlands day trip (~55.5 km / 1 hr): Batu Caves limestone temples, one-way cable car & Snow World (below -6°C)',
       'Private AC transfers, entry tickets per itinerary, daily breakfast & complimentary shopping pick-up/drop',
     ],
-    gallery: [
-      {
-        imageSrc: langkawiEagleSquareImg,
-        title: 'Malaysia Highlights Collage',
-        caption: 'Day 01 · Arrival in Langkawi with leisure & optional East Village/Underwater World.',
-      },
-      {
-        imageSrc: malaysia4n5dBeachUmbrellaImg,
-        title: 'Langkawi Island Hopping Shores',
-        caption: 'Day 02 · Pulau Singa Besar, Lake of the Pregnant Maiden & Beras Basah Island.',
-      },
-      {
-        imageSrc: malaysia4n5dKlMosqueImg,
-        title: 'Kuala Lumpur Skyline & Landmarks',
-        caption: 'Day 03 · Air transfer from Langkawi to Kuala Lumpur (~1 hour approx.).',
-      },
-      {
-        imageSrc: gentingSkywayGondolaImg,
-        title: 'Batu Caves Murugan Shrine & Steps',
-        caption: 'Day 04 · En route Batu Caves stop on the Genting Highlands day trip.',
-      },
-      {
-        imageSrc: malaysia4n5dLangkawiJettyImg,
-        title: 'Emerald Bay Timber Jetty',
-        caption: 'Day 05 · Departure transfer for your flight back to India.',
-      },
-    ],
     mealsAndStayNote:
       'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast at Hotel (not included on day of arrival per General Information).',
     inclusions: MALAYSIA_PDF_INCLUSIONS,
     exclusions: MALAYSIA_PDF_EXCLUSIONS,
-    paymentPolicy:
-      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
-    paymentPolicyPoints: MALAYSIA_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
-    cancellationPolicyPoints: MALAYSIA_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       ...MALAYSIA_PDF_VERIFICATION_NOTES,
       'Day text & optional charges notes (4N/5D PDF): Day 01 refers to "your Langkawi 2 days 1 night trip" although Days 01–02 stay in Langkawi before flying to KL on Day 03 (where text also reads "Your Kuala Lumpur 3 days itinerary"); Day 01 notes Underwater World Langkawi & Elephant ride carry extra charges.',
@@ -5913,48 +5116,14 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Langkawi City sightseeing: Eagle Square & iconic panoramic Langkawi Sky Bridge',
       'Private AC transfers, entry tickets/boat fares per itinerary, daily breakfast & complimentary shopping pick-up/drop',
     ],
-    gallery: [
-      {
-        imageSrc: malaysia5n6dKlTowersImg,
-        title: 'Kuala Lumpur Illuminated Cityscape',
-        caption: 'Day 01 · Arrival in Malaysia and independent local exploration.',
-      },
-      {
-        imageSrc: gentingSkywayGondolaImg,
-        title: 'Genting Highlands & Awana SkyWay',
-        caption: 'Day 02 · Batu Caves in Gombak & Genting Highland adventure.',
-      },
-      {
-        imageSrc: langkawiEagleSquareImg,
-        title: 'Langkawi Eagle Square Waterfront',
-        caption: 'Day 03 · Flight to Langkawi and island arrival.',
-      },
-      {
-        imageSrc: malaysia5n6dLangkawiPierImg,
-        title: 'Langkawi Turquoise Waters & Island Jetty',
-        caption: 'Day 04 · Boat island-hopping tour across three islands.',
-      },
-      {
-        imageSrc: malaysia5n6dSkyBridgeImg,
-        title: 'Langkawi Sky Bridge Mountain Curve',
-        caption: 'Day 05 · Langkawi City tour featuring Eagle Square & Sky Bridge.',
-      },
-      {
-        imageSrc: malaysia4n5dLangkawiJettyImg,
-        title: 'Langkawi Coastal Jetty Farewell',
-        caption: 'Day 06 · Breakfast & airport transfer for departure.',
-      },
-    ],
     mealsAndStayNote:
       'Accommodation on double sharing basis at respective hotels with daily complimentary breakfast at Hotel (arrival day breakfast excluded; dinner noted on Day 03 at Langkawi hotel).',
     inclusions: MALAYSIA_PDF_INCLUSIONS,
     exclusions: MALAYSIA_PDF_EXCLUSIONS,
-    paymentPolicy:
-      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
-    paymentPolicyPoints: MALAYSIA_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
-    cancellationPolicyPoints: MALAYSIA_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: MALAYSIA_PDF_VERIFICATION_NOTES,
     importantInfo: MALAYSIA_PDF_GENERAL_INFO,
     seoTitle: 'Malaysia Trip 5Nights/6Days | VK Travels',
@@ -6074,7 +5243,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     cardImage: nepalPokharaPhewaLakeImg,
     scenicTheme: 'himalayan-peaks',
     paletteSeed: 12,
-    gallery: NEPAL_PHOTO_GALLERY,
     highlights: [
       'Pashupatinath Temple, Boudhanath & Swayambhunath',
       'Sarangkot Annapurna sunrise & Phewa Lake boating',
@@ -6085,8 +5253,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     exclusions: ['Airfare, monument entrance tickets, Manakamana cable car, personal expenses'],
     visaInfo: 'Valid Indian Passport or eligible Voter ID required for Indian citizens flying to Nepal (confirm current airline & immigration guidelines before departure).',
     importantInfo: ['Domestic Kathmandu–Pokhara flight upgrade available on request to save highway drive time.'],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Shared prior to confirmation.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       { day: 1, title: 'Arrival in Kathmandu', placesCovered: 'Tribhuvan Airport · Thamel / Pashupatinath', activities: ['Airport greeting & evening Pashupatinath aarti visit'], travelInfo: 'Private transfer', meals: 'As confirmed', overnight: 'Kathmandu', theme: 'temple-gopuram', image: nepalPashupatinathImg },
       { day: 2, title: 'Drive to Pokhara via Manakamana', placesCovered: 'Trishuli Gorge · Manakamana · Pokhara', activities: ['Scenic river valley drive with optional cable car halt'], travelInfo: 'Approx. 205 km mountain road', meals: 'Breakfast', overnight: 'Pokhara', theme: 'himalayan-peaks', image: nepalManakamanaImg },
@@ -6115,7 +5285,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     scenicTheme: 'tea-gardens',
     heroImage: srilankaNuwaraEliyaImg,
     cardImage: srilankaNuwaraEliyaImg,
-    gallery: SRI_LANKA_PHOTO_GALLERY,
     paletteSeed: 13,
     highlights: [
       'Pinnawala & Kandy Temple of the Tooth',
@@ -6127,8 +5296,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     exclusions: ['Airfare, Sri Lanka ETA / visa fee, monument entry tickets'],
     visaInfo: 'Sri Lanka ETA / entry rules for Indian passport holders confirmed prior to departure.',
     importantInfo: ['Highland train ride between Kandy and Nanu Oya can be requested subject to railway seat availability.'],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Shared prior to confirmation.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     days: [
       { day: 1, title: 'Colombo Arrival to Kandy', placesCovered: 'Katunayake · Pinnawala · Kandy', activities: ['Drive inland to historic Kandy & evening cultural show'], travelInfo: 'Approx. 115 km', meals: 'As confirmed', overnight: 'Kandy', theme: 'temple-gopuram', image: srilankaKandyToothImg },
       { day: 2, title: 'Kandy to Nuwara Eliya Tea Hills', placesCovered: 'Peradeniya · Ramboda Falls · Nuwara Eliya', activities: ['Tea factory visit & cool mountain estate tour'], travelInfo: 'Approx. 80 km', meals: 'Breakfast', overnight: 'Nuwara Eliya', theme: 'tea-gardens', image: srilankaNuwaraEliyaImg },
@@ -6172,23 +5343,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Excursions to Bo Nau Cave, Surprise Cave, and Titop Island (swimming, beach & summit panoramic viewpoint)',
       'Sundeck Tai Chi, Vietnamese cooking demonstration, squid fishing, and Luon Cave woven bamboo boat ride',
     ],
-    gallery: [
-      {
-        imageSrc: vietnamHanoiHoanKiemImg,
-        title: 'Hoan Kiem Lake & Turtle Tower, Hanoi',
-        caption: 'Day 01 · Afternoon Hanoi City Tour visiting Hoa Lo Prison, Hoan Kiem Lake & Dong Xuan Market.',
-      },
-      {
-        imageSrc: vietnamHalongCruiseSunsetImg,
-        title: 'Halong Bay Sunset & Limestone Karsts',
-        caption: 'Day 02 · Overnight Syrena Cruises sailing past Surprise Cave & Titop Island.',
-      },
-      {
-        imageSrc: vietnam3n4dLuonCaveJunkImg,
-        title: 'Luon Cave & Traditional Halong Bay Junk',
-        caption: 'Day 03 · Morning Tai Chi and woven bamboo boat excursion through Luon Cave.',
-      },
-    ],
     mealsAndStayNote:
       '2 nights stay in Hanoi (hotel name confirmed on booking) plus 1 night aboard Syrena Cruises in Halong Bay; includes hotel breakfasts (Days 02 & 04), cruise lunch & set dinner (Day 02), and cruise light breakfast & brunch buffet (Day 03).',
     inclusions: VIETNAM_PDF_BASE_INCLUSIONS,
@@ -6196,12 +5350,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     visaInfo:
       'Vietnam tourist visa / e-Visa and international airfare are not included in the supplied PDF exclusions; passport requirements and visa guidance are shared on enquiry.',
     importantInfo: VIETNAM_PDF_GENERAL_INFO,
-    paymentPolicy:
-      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
-    paymentPolicyPoints: VIETNAM_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
-    cancellationPolicyPoints: VIETNAM_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       ...VIETNAM_PDF_COMMON_VERIFICATION_NOTES,
       'Day 02 transfer wording discrepancy: Day 02 heading reads "Hanoi - Halong Bay by Shuttle Bus" whereas the itinerary text states "The journey to this picturesque island takes approximately 4 hours by private car"—confirm shared shuttle vs private car transfer on booking.',
@@ -6315,23 +5467,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Morning deck Tai Chi & local floating villages tour before returning to Hanoi',
       'Full-day Ninh Binh & Hoa Lu historical excursion with bicycle ride to Tam Coc and Three Caves boat trip',
     ],
-    gallery: [
-      {
-        imageSrc: vietnamHanoiHoanKiemImg,
-        title: 'Hoan Kiem Lake & The Huc Bridge, Hanoi',
-        caption: 'Day 01, Day 03 & Day 05 · Old Quarters food tour, Hoan Kiem Lake stroll & Hanoi stays.',
-      },
-      {
-        imageSrc: vietnamHalongCruiseSunsetImg,
-        title: 'Halong Bay Cruise & Limestone Islets',
-        caption: 'Day 02 · Cruising Halong Bay, Surprise Caves & fishing-village kayaking.',
-      },
-      {
-        imageSrc: vietnamTamCocBoatsImg,
-        title: 'Tam Coc Limestone River & Sampan Boats',
-        caption: 'Day 04 · Ninh Binh, Hoa Lu bicycle ride through rice fields & Three Caves boat ride.',
-      },
-    ],
     mealsAndStayNote:
       '3 nights in Hanoi and 1 night in Halong Bay cruise cabins on double sharing basis; includes specified hotel breakfasts, Old Quarter evening food tour, cruise meals, Day 03 & 04 Hanoi dinners, and Day 04 local lunch.',
     inclusions: VIETNAM_PDF_BASE_INCLUSIONS,
@@ -6339,12 +5474,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     visaInfo:
       'Vietnam tourist visa / e-Visa and international airfare are excluded per Package Excludes; passport requirements and documentation support are shared on enquiry.',
     importantInfo: VIETNAM_PDF_GENERAL_INFO,
-    paymentPolicy:
-      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
-    paymentPolicyPoints: VIETNAM_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
-    cancellationPolicyPoints: VIETNAM_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       ...VIETNAM_PDF_COMMON_VERIFICATION_NOTES,
       'Editorial wording notice: Supplied PDF itinerary text occasionally reads "Vietnam itinerary 5 days" / "Vietnam 5 itinerary 5 days" under the "Vietnam Trip 4Nights/5days (4 Nights / 5 Days)" heading—total tour span is 4 Nights / 5 Days.',
@@ -6469,33 +5602,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Phu Quoc Island 3-night resort escape with pristine white-sand beaches and serene island leisure',
       'Suggested Phu Quoc exploration: Suoi Da Ban & Suoi Tranh waterfalls, Dinh Cau Rock, Sung Hung Pagoda, National Park & Duong Dong Market',
     ],
-    gallery: [
-      {
-        imageSrc: vietnamHcmcSkylineImg,
-        title: 'Ho Chi Minh City Landmarks & Colonial Quarter',
-        caption: 'Day 01 · Arrival in Ho Chi Minh City, Notre-Dame Cathedral & Central Post Office.',
-      },
-      {
-        imageSrc: vietnamCuChiTunnelsImg,
-        title: 'Cu Chi Tunnels Historical Excursion',
-        caption: 'Day 02 · Guided HCMC monuments & Cu Chi Tunnels wartime network.',
-      },
-      {
-        imageSrc: vietnamPhuQuocBeachImg,
-        title: 'Phu Quoc Island White-Sand Coastline',
-        caption: 'Day 03 & Day 06 · Tropical beach resort escape in the Gulf of Thailand.',
-      },
-      {
-        imageSrc: vietnamPhuQuocWaterfallImg,
-        title: 'Suoi Tranh & Suoi Da Ban Rainforest Waterfalls',
-        caption: 'Day 04 · Phu Quoc tropical forest cascades, pepper plantations & island sights.',
-      },
-      {
-        imageSrc: vietnam5n6dSungHungPagodaImg,
-        title: 'Sung Hung Co Tu Pagoda, Phu Quoc',
-        caption: 'Day 05 · Phu Quoc heritage pagodas, National Park & early-morning Duong Dong Market.',
-      },
-    ],
     mealsAndStayNote:
       '2 nights in Ho Chi Minh City plus 3 nights at a Phu Quoc Island resort on double sharing basis; includes daily breakfast (excluding arrival day) and Day 02 local restaurant lunch.',
     inclusions: VIETNAM_PDF_BASE_INCLUSIONS,
@@ -6503,12 +5609,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     visaInfo:
       'Vietnam tourist visa / e-Visa and airfares are listed under exclusions; Phu Quoc visa exemption rules and required travel documents are confirmed on booking.',
     importantInfo: VIETNAM_PDF_GENERAL_INFO,
-    paymentPolicy:
-      '30 days or more: 60% | 29–20 days: 80% | 15 days or less: 100% (see Confirmation Notes regarding less than 20 days deadline).',
-    paymentPolicyPoints: VIETNAM_PDF_PAYMENT_POLICY_POINTS,
-    cancellationPolicy:
-      'Tiered retention charges from 5% after confirmation up to 100% within 10 days; no refund on Dec 15–Jan 15 bookings.',
-    cancellationPolicyPoints: VIETNAM_PDF_CANCELLATION_POLICY_POINTS,
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       ...VIETNAM_PDF_COMMON_VERIFICATION_NOTES,
       'Domestic flights clarification (HCMC ↔ Phu Quoc): Days 03 and 06 include domestic flights between Ho Chi Minh City and Phu Quoc, while Package Excludes lists "Domestic or International Airfare"—confirm whether domestic sector tickets are included in the quoted tariff.',
@@ -6660,78 +5764,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Rome (01 night): Hotel Selene / Meditur or similar',
       'Tuscany (01 night): Hotel A Point / West Florence or similar',
     ],
-    gallery: [
-      {
-        imageSrc: europeLondonLandmarksImg,
-        title: 'London Landmarks — Big Ben, Thames & London Eye',
-        caption: 'Days 01–02 · Guided London city tour, River Thames & 135m London Eye.',
-      },
-      {
-        imageSrc: europeEurostarSeineImg,
-        title: 'River Seine Cruise, Paris',
-        caption: 'Day 03 · High-speed Eurostar arrival from London & romantic Seine cruise.',
-      },
-      {
-        imageSrc: europeParisCardImg,
-        title: 'Paris, Eiffel Tower & River Seine',
-        caption: 'Days 03–05 · Eurostar arrival, Eiffel Tower 3rd Level, River Seine cruise & Euro Disney.',
-      },
-      {
-        imageSrc: europeBrusselsGrandPlaceImg,
-        title: 'Grand Place, Brussels',
-        caption: 'Day 06 · Brussels Grand Place, medieval Town Hall & Mannekin Pis stop.',
-      },
-      {
-        imageSrc: europeAmsterdamCanalsImg,
-        title: 'Amsterdam Canal Cruise',
-        caption: 'Day 07 · Glass-topped canal cruise through Amsterdam’s historic waterways.',
-      },
-      {
-        imageSrc: europeCologneCathedralImg,
-        title: 'Cologne Cathedral, Germany',
-        caption: 'Day 07 · Twin Gothic spires of the UNESCO-listed Cologne Cathedral.',
-      },
-      {
-        imageSrc: europeRhineFallsImg,
-        title: 'Rhine Falls, Schaffhausen',
-        caption: 'Day 08 · Black Forest drive & Schaffhausen’s roaring Rhine Falls.',
-      },
-      {
-        imageSrc: europeAlpsHeroImg,
-        title: 'Swiss Alps — Jungfraujoch, Mt. Titlis & Lucerne',
-        caption: 'Days 08–10 · Rhine Falls, Jungfraujoch Top of Europe, Interlaken, Rotair cable car & Lake Lucerne.',
-      },
-      {
-        imageSrc: europeInnsbruckGoldenRoofImg,
-        title: 'Golden Roof, Innsbruck',
-        caption: 'Day 11 · Innsbruck Old Town, Maria Theresien Strasse & Swarovski Crystal World.',
-      },
-      {
-        imageSrc: europeVeniceCardImg,
-        title: 'Venice Lagoons, Gondola & Italian Wonders',
-        caption: 'Days 12–15 · St. Mark’s Square, Venetian Gondola ride, Murano Glass, Florence, Rome, Vatican City & Pisa.',
-      },
-      {
-        imageSrc: europeFlorenceDuomoImg,
-        title: 'Florence Duomo & Renaissance Skyline',
-        caption: 'Day 13 · Guided walking tour of Florence’s Duomo, Campanile & historic centre.',
-      },
-      {
-        imageSrc: europeRomeColosseumImg,
-        title: 'The Colosseum, Rome',
-        caption: 'Day 13 · Rome orientation tour featuring the Colosseum & Trevi Fountain.',
-      },
-      {
-        imageSrc: europeVaticanStPetersImg,
-        title: 'St. Peter’s Basilica, Vatican City',
-        caption: 'Day 14 · Vatican Museum, Sistine Chapel & St. Peter’s Square.',
-      },
-      {
-        imageSrc: europePisaTowerImg,
-        title: 'Leaning Tower of Pisa',
-        caption: 'Day 15 · Square of Miracles photo stop before Milan departure.',
-      },
-    ],
     mealsAndStayNote:
       'Includes Daily Water Bottle (500ml), Daily Continental Buffet Breakfast, 13 Indian Jain/Vegetarian Lunches (pre-set), and 14 Indian Jain/Vegetarian/Non-Vegetarian Dinners (pre-set; served inside hotel in selected cities). Also features local delicacies in selected cities: Pizza & Pasta in Italy, Rosti in Switzerland, and Black Forest cake in Germany. Meals are pre-set and choice of a-la-carte menu is not available. Note: Third person in a Triple room will not be provided with an extra bed or cot.',
     inclusions: [
@@ -6772,21 +5804,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Tour Manager & Assistance: Services of a Tour Manager or local representatives are provided on tour; a local representative or coach driver may assist during the initial part of the tour.',
       'Routing & Holidays: Public holidays may restrict certain sightseeing/excursions. Tour routing could change or operate in reverse order on certain departure dates without omitting advertised sightseeing.',
     ],
-    paymentPolicy:
-      'Specific advance deposit percentages and due dates are not published in the supplied 8-page brochure PDF; refer to the official VK Travels quotation and booking form. Note that part of the tour cost is payable in EURO out of your BTQ (Basic Travel Quota) at the prevailing day exchange rate on the date of foreign exchange payment.',
-    paymentPolicyPoints: [
-      'Brochure Notice: Please refer to the official VK Travels booking form and quotation for exact deposit slabs and payment schedule.',
-      'Advance Booking Recommendation: Advisable to book more than 45 days prior to departure as internal air/rail/ticket tariffs may increase closer to travel.',
-      'BTQ Foreign Exchange Component: Operated under RBI/GOI regulations; the EURO portion of the tour cost is payable in foreign exchange out of BTQ at the prevailing day rate on payment date.',
-      'Airfare & Tax Adjustments: Any further increase in airfare due to fuel price hikes, government regulation changes, or ticket taxes charged by airlines is borne by the passenger (PDF fare baseline references 15th November 2018).',
-    ],
-    cancellationPolicy:
-      'Specific cancellation retention slabs and refund timelines are not published in the supplied 8-page brochure PDF; refer to the official VK Travels booking form for detailed Terms & Conditions. Note date-change fees and Ex-India ticket one-way forfeiture rules.',
-    cancellationPolicyPoints: [
-      'Booking Form Terms: Exact cancellation retention slabs are governed by the official VK Travels booking form and confirmed tour quotation.',
-      'Date Changes: A date change fee, as applicable, will be levied on passengers who change their date of travel.',
-      'Unutilized Outbound Air Segment: When the outbound sector of an Ex-India ticket is not utilized, the return segment cannot be utilized for one-way travel and there is no refund for non-utilisation.',
-    ],
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     additionalTerms: [
       'Historical Price Baseline Notice: All local taxes, services, and airfare baseline mentioned in the supplied PDF state “Presently calculated as prevailing on 15th November 2018” — confirm current tariff & tax surcharges prior to booking.',
       'Right to Amend & Substitute: Management reserves the right to amend, alter, vary, or withdraw any departure or excursions, substitute hotels of similar class, or shift hotels outside city limits during Trade Fairs and conventions (informed in advance).',
@@ -7053,7 +6074,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     paletteSeed: 1205,
     showHighlightsOnCard: true,
     featured: true,
-    gallery: NEPAL_PHOTO_GALLERY,
     highlights: [
       'Sacred Muktinath Temple darshan & religious rituals via Jomsom sharing jeep',
       'Pokhara – Jomsom – Pokhara mountain flight tickets included',
@@ -7100,10 +6120,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Day 05 Drop Timing: Evening 7:00 pm drop at Kathmandu Airport for return journey as listed in the PDF.',
       'Confirm Hotel Names & Final Transfers: The sample PDF does not list hotel names, tariff, or whether Day 04 Pokhara-to-Kathmandu transfer is by flight or road.',
     ],
-    paymentPolicy:
-      'Specific payment schedule and deposit slabs are not included in the supplied 3-page sample PDF; confirm directly on your official VK Travels quotation and booking form.',
-    cancellationPolicy:
-      'Specific cancellation and refund terms are not included in the supplied 3-page sample PDF; confirm directly on your official VK Travels quotation and booking form.',
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       'Source Contradiction — Two Versions of Day 01: Page 1 of the PDF prints two different Day 01 headings — Version A lists arrival, hotel check-in, and overnight in Kathmandu only; Version B additionally includes visiting Pashupatinath Temple and optional Budhanilkantha Temple (which are also repeated under Day 05). Confirm with VK Travels which Day 01 schedule applies before final booking.',
       'Source Contradiction — 5 Total Nights Listed vs 4N/5D Title: The package title and itinerary state 4 Nights / 5 Days (4 overnights: Kathmandu, Pokhara, Jomsom, Kathmandu), whereas Package Includes lists 3 nights Kathmandu + 1 night Pokhara + 1 night Jomsom = 5 nights total. Confirm exact Kathmandu night count with VK Travels prior to confirmation.',
@@ -7226,7 +6246,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     scenicTheme: 'tea-gardens',
     heroImage: srilankaDestinationHeroImg,
     cardImage: srilankaSigiriyaRockImg,
-    gallery: SRI_LANKA_PHOTO_GALLERY,
     paletteSeed: 1304,
     showHighlightsOnCard: true,
     featured: true,
@@ -7269,22 +6288,10 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Written Cancellation Notice: Per the PDF, any cancellation requires written notification or e-mail from the person who made the booking to VK Travels.',
       'Entry Tickets Excluded: All temple, monument, garden, and attraction entry tickets as well as adventure rides are payable directly.',
     ],
-    paymentPolicy:
-      '30 days or more before departure: 25% of total cost | 29–20 days before departure: 50% of total cost | 19 days or less before departure: 100% of total cost. Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure.',
-    paymentPolicyPoints: [
-      '30 days or more before date of departure: 25% of total cost.',
-      '29 – 20 days before date of departure: 50% of total cost.',
-      '19 days or less before date of departure: 100% of total cost.',
-      'Important: The booking stands liable to be cancelled if 100% payment is not received less than 20 days before date of departure.',
-    ],
-    cancellationPolicy:
-      'Written/e-mail notification required. Charges per person: 30 days or more before departure: 25% | 29–20 days before departure: 50% | Less than 19 days before departure: 100% (see Confirmation Notes regarding the 19-day boundary ambiguity).',
-    cancellationPolicyPoints: [
-      'You or any member of your party may cancel their travel arrangements at any time. Written notification or an e-mail to that effect from the person who made the booking must be received at our office.',
-      'Cancellation charges per person — 30 days or more before departure: 25% of total cost.',
-      'Cancellation charges per person — 29 – 20 days before departure: 50% of total cost.',
-      'Cancellation charges per person — Less than 19 days before departure: 100% of total cost.',
-    ],
+    paymentPolicy: OFFICIAL_PAYMENT_POLICY.summary,
+    paymentPolicyPoints: OFFICIAL_PAYMENT_POLICY.points,
+    cancellationPolicy: OFFICIAL_CANCELLATION_POLICY.summary,
+    cancellationPolicyPoints: OFFICIAL_CANCELLATION_POLICY.points,
     verificationNotes: [
       'Cancellation Policy Boundary Ambiguity (19–20 Days): The PDF lists 50% retention for “29 – 20 days before departure” and 100% retention for “Less than 19 days before departure” — leaving exactly 19 days prior unspecified (whereas the Payment Policy states “19 days or less”). Confirm the exact rule for cancellations 19 days before departure with VK Travels prior to booking.',
       'Payment Policy Cutoff Clarification: The Advance Booking Fee schedule states 100% is due “19 days or less before date of departure”, while the Important notice states bookings are liable to be cancelled if 100% payment is not received “less than 20 days before date of departure”—confirm the exact due date on your official quotation.',

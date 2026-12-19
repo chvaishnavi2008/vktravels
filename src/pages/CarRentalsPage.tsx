@@ -82,6 +82,11 @@ export const CarRentalsPage: React.FC = () => {
                     theme={vehicle.scenicTheme}
                     seed={index + 2}
                     className="aspect-[16/10] w-full"
+                    imageClassName={
+                      vehicle.id === 'innova-crysta'
+                        ? 'object-contain bg-white p-2'
+                        : 'object-cover object-center'
+                    }
                   />
                   <div className="p-5">
                     <p className="text-xs font-medium text-[#54526D]">

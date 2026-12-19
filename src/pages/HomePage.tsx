@@ -403,6 +403,11 @@ export const HomePage: React.FC = () => {
                     theme={vehicle.scenicTheme}
                     seed={index + 2}
                     className="aspect-[16/10] w-full rounded-xl group-hover:scale-[1.03] transition-transform duration-500"
+                    imageClassName={
+                      vehicle.id === 'innova-crysta'
+                        ? 'object-contain bg-white p-1.5'
+                        : 'object-cover object-center'
+                    }
                   />
                   <p className="mt-3 text-[11px] font-medium text-[#54526D]">
                     {vehicle.categoryLabel}

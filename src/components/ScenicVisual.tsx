@@ -44,7 +44,7 @@ export const ScenicVisual: React.FC<ScenicVisualProps> = ({
           loading={priority ? 'eager' : 'lazy'}
           referrerPolicy="no-referrer"
           onError={() => setImgFailed(true)}
-          className={`h-full w-full object-cover transition-transform duration-500 ease-out ${imageClassName}`}
+          className={`h-full w-full ${/\bobject-(contain|cover|fill|none|scale-down)\b/.test(imageClassName) ? '' : 'object-cover'} transition-transform duration-500 ease-out ${imageClassName}`}
         />
       </div>
     );

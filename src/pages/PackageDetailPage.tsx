@@ -20,11 +20,13 @@ import {
   UtensilsCrossed,
   Wind,
   Waves,
-  X,
-  ChevronLeft,
-  ChevronRight,
 } from 'lucide-react';
-import { HOLIDAY_PACKAGES, getPackageBySlug } from '../data/packages';
+import {
+  HOLIDAY_PACKAGES,
+  OFFICIAL_CANCELLATION_POLICY,
+  OFFICIAL_PAYMENT_POLICY,
+  getPackageBySlug,
+} from '../data/packages';
 import { ScenicVisual } from '../components/ScenicVisual';
 import {
   VK_CALL_URL,
@@ -43,7 +45,6 @@ export const PackageDetailPage: React.FC = () => {
   const [openPayment, setOpenPayment] = useState(true);
   const [openCancellation, setOpenCancellation] = useState(false);
   const [openAdditionalTerms, setOpenAdditionalTerms] = useState(false);
-  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   // Reset accordion state & sync page title/meta description per package route
   useEffect(() => {
@@ -54,7 +55,6 @@ export const PackageDetailPage: React.FC = () => {
     setOpenPayment(true);
     setOpenCancellation(false);
     setOpenAdditionalTerms(false);
-    setLightboxIndex(null);
 
     if (!pkg) return;
 
@@ -75,20 +75,6 @@ export const PackageDetailPage: React.FC = () => {
       if (metaDesc && prevDesc) metaDesc.setAttribute('content', prevDesc);
     };
   }, [pkg]);
-
-  // Keyboard navigation for sightseeing gallery lightbox
-  useEffect(() => {
-    if (lightboxIndex === null || !pkg?.gallery || pkg.gallery.length === 0) return;
-    const total = pkg.gallery.length;
-    const handleKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setLightboxIndex(null);
-      if (e.key === 'ArrowRight') setLightboxIndex((i) => (i === null ? null : (i + 1) % total));
-      if (e.key === 'ArrowLeft')
-        setLightboxIndex((i) => (i === null ? null : (i - 1 + total) % total));
-    };
-    window.addEventListener('keydown', handleKey);
-    return () => window.removeEventListener('keydown', handleKey);
-  }, [lightboxIndex, pkg]);
 
   if (!pkg) {
     return (
@@ -459,48 +445,6 @@ export const PackageDetailPage: React.FC = () => {
               </section>
             )}
 
-            {/* Sightseeing Image Gallery */}
-            {pkg.gallery && pkg.gallery.length > 0 && (
-              <section className="rounded-xl border border-[#35245F]/12 bg-white p-6 md:p-8">
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
-                  Destination Views
-                </p>
-                <h2 className="mt-1 font-display text-3xl font-semibold text-[#35245F]">
-                  Sightseeing Image Gallery
-                </h2>
-                <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                  {pkg.gallery.map((item, idx) => (
-                    <button
-                      key={item.title}
-                      type="button"
-                      onClick={() => setLightboxIndex(idx)}
-                      className="group flex flex-col overflow-hidden rounded-xl border border-[#35245F]/12 bg-[#F5F8FC] text-left transition-colors hover:border-[#087EAA]/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#087EAA]"
-                    >
-                      <div className="aspect-[4/3] w-full overflow-hidden">
-                        <ScenicVisual
-                          imageSrc={item.imageSrc}
-                          alt={item.title}
-                          theme={pkg.scenicTheme}
-                          seed={pkg.paletteSeed + idx}
-                          className="h-full w-full transition-transform duration-300 group-hover:scale-105"
-                        />
-                      </div>
-                      <div className="p-3.5">
-                        <p className="font-display text-lg font-semibold leading-snug text-[#35245F]">
-                          {item.title}
-                        </p>
-                        {item.caption && (
-                          <p className="mt-0.5 text-xs leading-relaxed text-[#54526D]">
-                            {item.caption}
-                          </p>
-                        )}
-                      </div>
-                    </button>
-                  ))}
-                </div>
-              </section>
-            )}
-
             {/* Optional Water Activities (Separate from Base Package) */}
             {pkg.optionalActivities && (
               <section className="overflow-hidden rounded-xl border border-[#087EAA]/25 bg-white">
@@ -754,19 +698,22 @@ export const PackageDetailPage: React.FC = () => {
                   )}
                 </button>
                 {openPayment && (
-                  <div className="border-t border-[#35245F]/10 px-6 py-4 text-sm leading-relaxed text-[#54526D]">
-                    {pkg.paymentPolicyPoints ? (
-                      <ul className="space-y-2 text-[#25243A]">
-                        {pkg.paymentPolicyPoints.map((pt) => (
-                          <li key={pt} className="flex items-start gap-2.5">
-                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#087EAA]" aria-hidden="true" />
-                            <span>{pt}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    ) : (
-                      pkg.paymentPolicy
-                    )}
+                  <div className="border-t border-[#35245F]/10 px-6 py-4 text-sm leading-relaxed text-[#25243A] space-y-3">
+                    <p className="font-semibold text-[#35245F]">
+                      {OFFICIAL_PAYMENT_POLICY.heading}
+                    </p>
+                    <ul className="space-y-2">
+                      {OFFICIAL_PAYMENT_POLICY.points.map((pt) => (
+                        <li key={pt} className="flex items-start gap-2.5">
+                          <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#087EAA]" aria-hidden="true" />
+                          <span>{pt}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="pt-1 text-[#54526D]">
+                      <strong className="font-semibold text-[#35245F]">Important:</strong>{' '}
+                      {OFFICIAL_PAYMENT_POLICY.importantNote}
+                    </p>
                   </div>
                 )}
               </div>
@@ -779,7 +726,7 @@ export const PackageDetailPage: React.FC = () => {
                   className="flex w-full items-center justify-between px-6 py-4 text-left hover:bg-[#EBF1F8]/40 transition-colors"
                 >
                   <span className="font-display text-xl font-semibold text-[#35245F]">
-                    Refund & Cancellation Policy
+                    Cancellation Policy
                   </span>
                   {openCancellation ? (
                     <ChevronUp className="h-4 w-4 text-[#35245F]" aria-hidden="true" />
@@ -788,19 +735,25 @@ export const PackageDetailPage: React.FC = () => {
                   )}
                 </button>
                 {openCancellation && (
-                  <div className="border-t border-[#35245F]/10 px-6 py-4 text-sm leading-relaxed text-[#54526D]">
-                    {pkg.cancellationPolicyPoints ? (
-                      <ul className="space-y-2 text-[#25243A]">
-                        {pkg.cancellationPolicyPoints.map((pt) => (
-                          <li key={pt} className="flex items-start gap-2.5">
-                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#087EAA]" aria-hidden="true" />
-                            <span>{pt}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    ) : (
-                      pkg.cancellationPolicy
-                    )}
+                  <div className="border-t border-[#35245F]/10 px-6 py-4 text-sm leading-relaxed text-[#25243A] space-y-3">
+                    <p className="text-[#54526D]">
+                      {OFFICIAL_CANCELLATION_POLICY.intro}
+                    </p>
+                    <p className="font-semibold text-[#35245F]">
+                      {OFFICIAL_CANCELLATION_POLICY.heading}
+                    </p>
+                    <ul className="space-y-2">
+                      {OFFICIAL_CANCELLATION_POLICY.points.map((pt) => (
+                        <li key={pt} className="flex items-start gap-2.5">
+                          <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#087EAA]" aria-hidden="true" />
+                          <span>{pt}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="pt-1 text-[#54526D]">
+                      <strong className="font-semibold text-[#35245F]">Note:</strong>{' '}
+                      {OFFICIAL_CANCELLATION_POLICY.note}
+                    </p>
                   </div>
                 )}
               </div>
@@ -981,79 +934,6 @@ export const PackageDetailPage: React.FC = () => {
           </section>
         )}
       </div>
-
-      {/* Sightseeing Gallery Lightbox */}
-      {lightboxIndex !== null && pkg.gallery && pkg.gallery[lightboxIndex] && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-label={pkg.gallery[lightboxIndex].title}
-          onClick={() => setLightboxIndex(null)}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#18102C]/90 p-4 sm:p-8"
-        >
-          <button
-            type="button"
-            onClick={() => setLightboxIndex(null)}
-            aria-label="Close image preview"
-            className="absolute right-4 top-4 inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-black/40 text-white hover:bg-white/20 transition-colors"
-          >
-            <X className="h-5 w-5" aria-hidden="true" />
-          </button>
-
-          {pkg.gallery.length > 1 && (
-            <>
-              <button
-                type="button"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  setLightboxIndex((i) =>
-                    i === null ? null : (i - 1 + pkg.gallery!.length) % pkg.gallery!.length
-                  );
-                }}
-                aria-label="Previous image"
-                className="absolute left-3 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-black/40 text-white hover:bg-white/20 transition-colors sm:left-6"
-              >
-                <ChevronLeft className="h-5 w-5" aria-hidden="true" />
-              </button>
-              <button
-                type="button"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  setLightboxIndex((i) =>
-                    i === null ? null : (i + 1) % pkg.gallery!.length
-                  );
-                }}
-                aria-label="Next image"
-                className="absolute right-3 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-black/40 text-white hover:bg-white/20 transition-colors sm:right-6"
-              >
-                <ChevronRight className="h-5 w-5" aria-hidden="true" />
-              </button>
-            </>
-          )}
-
-          <div
-            onClick={(e) => e.stopPropagation()}
-            className="max-w-4xl w-full overflow-hidden rounded-xl bg-[#241843]"
-          >
-            <img
-              src={pkg.gallery[lightboxIndex].imageSrc}
-              alt={pkg.gallery[lightboxIndex].title}
-              referrerPolicy="no-referrer"
-              className="max-h-[75vh] w-full object-contain bg-black/40"
-            />
-            <div className="px-5 py-4 text-white">
-              <p className="font-display text-2xl font-semibold">
-                {pkg.gallery[lightboxIndex].title}
-              </p>
-              {pkg.gallery[lightboxIndex].caption && (
-                <p className="mt-1 text-sm text-white/80">
-                  {pkg.gallery[lightboxIndex].caption}
-                </p>
-              )}
-            </div>
-          </div>
-        </div>
-      )}
     </div>
   );
 };

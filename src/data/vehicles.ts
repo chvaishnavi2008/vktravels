@@ -9,7 +9,7 @@ export const VEHICLE_FLEET: VehicleCategory[] = [
     description:
       'Well-maintained air-conditioned sedans ideal for airport transfers, Tirupati local darshan circuits, business travel, and small family road trips.',
     idealFor: 'Couples, solo travellers, and city-to-city transfers',
-    photo: '/assets/aistudio/image_b6f6b4f4.png',
+    photo: '/assets/aistudio/image_0081e7eb.png',
     scenicTheme: 'sedan-profile',
     tariff: {
       h4km40: '₹999',
@@ -28,7 +28,7 @@ export const VEHICLE_FLEET: VehicleCategory[] = [
     description:
       'Elevated ground clearance and generous cabin room built for hill-station ascents, highway touring, and family holidays with luggage.',
     idealFor: 'Hill stations, ghat drives, and family highway trips',
-    photo: '/assets/aistudio/image_7cd93270.png',
+    photo: '/assets/aistudio/image_daf4f54a.png',
     scenicTheme: 'suv-profile',
     tariff: {
       h4km40: '₹1,499',
@@ -66,7 +66,7 @@ export const VEHICLE_FLEET: VehicleCategory[] = [
     description:
       'Refined ride suspension, plush interior seating, and quiet cabin acoustics for long-distance luxury road travel across Andhra Pradesh, Tamil Nadu, Kerala, and Karnataka.',
     idealFor: 'Executive travel, VIP family tours, and long outstation routes',
-    photo: '/src/assets/images/fleet_innova_crysta_1797001242589.jpg',
+    photo: '/assets/aistudio/image_bd5290ac.png',
     scenicTheme: 'innova-profile',
     tariff: {
       h4km40: '₹1,950',

@@ -138,11 +138,6 @@ export interface HolidayPackage {
     acTimingLabel: string;
     acTiming: string;
   };
-  gallery?: {
-    imageSrc: string;
-    title: string;
-    caption?: string;
-  }[];
   optionalActivities?: {
     title: string;
     subtitle?: string;

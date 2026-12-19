@@ -31,18 +31,15 @@ export const Footer: React.FC = () => {
               </div>
               <div className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-[#E8D9A8]" aria-hidden="true" />
-                <a href={VK_CALL_URL} className="tabular-nums hover:text-[#E8D9A8] transition-colors">
-                  {VK_PHONE_DISPLAY}
-                </a>
-              </div>
-              <div className="flex items-center gap-2.5">
-                <Phone className="h-4 w-4 shrink-0 text-[#E8D9A8]" aria-hidden="true" />
-                <span>
-                  Alternate No:{' '}
-                  <a href="tel:+918686148632" className="tabular-nums hover:text-[#E8D9A8] transition-colors">
+                <div className="flex flex-wrap items-center gap-x-2 gap-y-1 tabular-nums">
+                  <a href={VK_CALL_URL} className="whitespace-nowrap hover:text-[#E8D9A8] transition-colors">
+                    {VK_PHONE_DISPLAY}
+                  </a>
+                  <span className="text-[#E8D9A8]/60 select-none" aria-hidden="true">|</span>
+                  <a href="tel:+918686148632" className="whitespace-nowrap hover:text-[#E8D9A8] transition-colors">
                     8686148632
                   </a>
-                </span>
+                </div>
               </div>
               <div className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 shrink-0 text-[#E8D9A8]" aria-hidden="true" />
@@ -161,12 +158,12 @@ export const Footer: React.FC = () => {
           </div>
 
           <div className="md:col-span-2 md:order-3 md:flex md:justify-center lg:order-2 lg:col-span-4">
-            <div className="inline-flex items-center justify-center rounded-lg bg-white px-5 py-3.5 shadow-[0_10px_28px_rgba(0,0,0,0.26)] ring-1 ring-white/40">
+            <div className="inline-flex items-center justify-center bg-white px-3 py-2 shadow-[0_10px_28px_rgba(0,0,0,0.26)]">
               <img
-                src="/assets/ministry_of_tourism_logo.png"
+                src="/assets/aistudio/image_28a96e11.png"
                 alt="Recognised By Ministry of Tourism, Government of India"
                 referrerPolicy="no-referrer"
-                className="h-14 sm:h-16 lg:h-[72px] w-auto max-w-full object-contain"
+                className="h-[76px] sm:h-[88px] lg:h-[96px] w-auto max-w-full object-contain"
               />
             </div>
           </div>
