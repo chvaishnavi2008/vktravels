@@ -23,7 +23,7 @@ export const CarRentalsPage: React.FC = () => {
               Chauffeured Fleet · Tirupati & South India
             </p>
             <h1 className="mt-2 font-display text-4xl font-semibold text-[#35245F] md:text-5xl">
-              Car Rentals for Local Circuits & Outstation Tours
+              Cab Rates for Local and Outstation Trips in Tirupati
             </h1>
             <p className="mt-3 text-sm leading-relaxed text-[#54526D] md:text-base">
               Clean, well-maintained vehicles with experienced chauffeurs for Tirupati temple darshans, airport transfers, family holidays, and multi-state road travel.

@@ -37,6 +37,8 @@ const nepalSwayambhunathImg = '/assets/aistudio/image_0b2911a5.png';
 const srilankaDestinationHeroImg = '/assets/aistudio/image_d3ec8120.png';
 const srilankaSigiriyaRockImg = '/assets/aistudio/image_668d5d43.png';
 const srilankaKandyToothImg = '/assets/aistudio/image_98e2890e.png';
+const srilankaNuwaraEliyaImg = '/assets/aistudio/image_bc6c238d.png';
+const srilankaBentotaImg = '/assets/aistudio/image_62892520.png';
 
 export interface StateDirectoryGroup {
   state: string;
@@ -393,7 +395,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     scope: 'domestic',
     featured: true,
     scenicTheme: 'temple-gopuram',
-    heroImage: '/assets/aistudio/image_67cb7efd.png',
+    heroImage: '/assets/aistudio/image_d809fd36.png',
     paletteSeed: 2,
     tagline: 'Sacred Seven Hills of Tirumala, ancient Dravidian gopurams, and peaceful forest waterfalls.',
     overview:
@@ -1288,9 +1290,9 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     categories: ['Cultural Experiences', 'Temple Tours', 'Hill Stations', 'Family Holidays'],
     attractions: [
       { name: 'Temple of the Tooth & Kandy Lake', location: 'Kandy', description: 'Sacred hillside heritage city preserving centuries of royal Kandyan tradition.', theme: 'temple-gopuram', image: srilankaKandyToothImg },
-      { name: 'Nuwara Eliya & Nine Arch Bridge', location: 'Central Highlands', description: 'Cool tea-covered mountains, waterfalls, and iconic highland train viaducts.', theme: 'tea-gardens' },
+      { name: 'Nuwara Eliya & Nine Arch Bridge', location: 'Central Highlands', description: 'Cool tea-covered mountains, waterfalls, and iconic highland train viaducts.', theme: 'tea-gardens', image: srilankaNuwaraEliyaImg },
       { name: 'Sigiriya Lion Rock Fortress', location: 'Matale District', description: '5th-century sky citadel rising dramatically above surrounding emerald forests.', theme: 'heritage-ruins', image: srilankaSigiriyaRockImg },
-      { name: 'Bentota & Galle Dutch Fort', location: 'Southern Coast', description: 'Historic ramparts overlooking coral bays and peaceful river lagoons.', theme: 'coastal-palm' },
+      { name: 'Bentota & Galle Dutch Fort', location: 'Southern Coast', description: 'Historic ramparts overlooking coral bays and peaceful river lagoons.', theme: 'coastal-palm', image: srilankaBentotaImg },
     ],
     thingsToDo: [
       { title: 'Kandy to Ella Scenic Train', category: 'Hill Stations', detail: 'Roll gently past cascading waterfalls and emerald Ceylon tea terraces.' },

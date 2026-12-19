@@ -7,6 +7,7 @@ interface ScenicVisualProps {
   theme: ScenicTheme;
   seed?: number;
   className?: string;
+  imageClassName?: string;
   priority?: boolean;
   labelOverlay?: string;
 }
@@ -26,6 +27,7 @@ export const ScenicVisual: React.FC<ScenicVisualProps> = ({
   theme,
   seed = 1,
   className = '',
+  imageClassName = '',
   priority = false,
   labelOverlay,
 }) => {
@@ -42,7 +44,7 @@ export const ScenicVisual: React.FC<ScenicVisualProps> = ({
           loading={priority ? 'eager' : 'lazy'}
           referrerPolicy="no-referrer"
           onError={() => setImgFailed(true)}
-          className="h-full w-full object-cover transition-transform duration-500 ease-out"
+          className={`h-full w-full object-cover transition-transform duration-500 ease-out ${imageClassName}`}
         />
       </div>
     );

@@ -98,7 +98,7 @@ export const Footer: React.FC = () => {
               <li><Link to="/destinations/bali" className="hover:text-white transition-colors">Bali</Link></li>
               <li><Link to="/destinations/dubai" className="hover:text-white transition-colors">Dubai</Link></li>
               <li><Link to="/destinations/malaysia" className="hover:text-white transition-colors">Malaysia</Link></li>
-              <li><Link to="/destinations/sri-lanka" className="hover:text-white transition-colors">Sri Lanka & Maldives</Link></li>
+              <li><Link to="/destinations/maldives" className="hover:text-white transition-colors">Maldives</Link></li>
             </ul>
           </div>
 
@@ -126,9 +126,9 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        {/* Dedicated Our Office & Follow Us row */}
+        {/* Dedicated Our Office, Recognition & Follow Us row */}
         <div className="mt-10 grid gap-8 border-t border-white/12 pt-8 md:grid-cols-2 lg:grid-cols-12 lg:items-center">
-          <div className="lg:col-span-7">
+          <div className="lg:col-span-5">
             <h3 className="font-sans text-xs font-semibold uppercase tracking-wider text-[#E8D9A8]">
               Our Office
             </h3>
@@ -145,20 +145,33 @@ export const Footer: React.FC = () => {
             </address>
           </div>
 
-          <div className="lg:col-span-5 lg:flex lg:flex-col lg:items-end">
+          <div className="md:col-span-2 md:order-3 md:flex md:justify-center lg:order-2 lg:col-span-4">
+            <img
+              src="/assets/ministry_of_tourism_transparent.png"
+              alt="Recognised By Ministry of Tourism, Government of India"
+              referrerPolicy="no-referrer"
+              className="h-16 sm:h-[74px] lg:h-[82px] w-auto max-w-full object-contain drop-shadow-[0_0_1px_rgba(255,255,255,0.92)] drop-shadow-[0_0_6px_rgba(255,255,255,0.38)]"
+            />
+          </div>
+
+          <div className="md:order-2 md:flex md:flex-col md:items-end lg:order-3 lg:col-span-3">
             <h3 className="font-sans text-xs font-semibold uppercase tracking-wider text-[#E8D9A8]">
               Follow Us
             </h3>
-            <div className="mt-3 flex items-center gap-3">
+            <div className="mt-3 flex items-center gap-3.5">
               <a
                 href="https://www.instagram.com/vktravels.in?gwpx=MXJ0c3NzNHJjbnA3Mg=="
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Follow VK Travels on Instagram"
                 title="Instagram"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-white/8 text-[#FFFFFF] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#087EAA] hover:bg-[#087EAA] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8D9A8]"
+                className="group relative inline-flex h-11 w-11 items-center justify-center overflow-hidden rounded-full border border-white/20 bg-white/[0.08] text-white backdrop-blur-md shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_4px_14px_rgba(0,0,0,0.25)] transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-110 hover:border-[#DD2A7B]/80 hover:shadow-[0_0_22px_rgba(221,42,123,0.55),0_8px_20px_rgba(129,52,175,0.35)] active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8D9A8]"
               >
-                <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF] opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                />
+                <svg viewBox="0 0 24 24" className="relative z-10 h-[19px] w-[19px] transition-transform duration-300 group-hover:scale-105" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
                   <circle cx="12" cy="12" r="4.2" />
                   <circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none" />
@@ -170,9 +183,13 @@ export const Footer: React.FC = () => {
                 rel="noopener noreferrer"
                 aria-label="Follow VK Travels on Facebook"
                 title="Facebook"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-white/8 text-[#FFFFFF] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#087EAA] hover:bg-[#087EAA] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8D9A8]"
+                className="group relative inline-flex h-11 w-11 items-center justify-center overflow-hidden rounded-full border border-white/20 bg-white/[0.08] text-white backdrop-blur-md shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_4px_14px_rgba(0,0,0,0.25)] transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-110 hover:border-[#1877F2]/80 hover:shadow-[0_0_22px_rgba(24,119,242,0.55),0_8px_20px_rgba(13,91,217,0.35)] active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8D9A8]"
               >
-                <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="currentColor" aria-hidden="true">
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-[#0D5BD9] to-[#1877F2] opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                />
+                <svg viewBox="0 0 24 24" className="relative z-10 h-[19px] w-[19px] transition-transform duration-300 group-hover:scale-105" fill="currentColor" aria-hidden="true">
                   <path d="M13.5 21v-8.1h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.6 1.6-1.6h1.7V3.2c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.4v3.2h2.7V21h3.4z" />
                 </svg>
               </a>
@@ -182,9 +199,13 @@ export const Footer: React.FC = () => {
                 rel="noopener noreferrer"
                 aria-label="Subscribe to VK Travels on YouTube"
                 title="YouTube"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-white/8 text-[#FFFFFF] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#087EAA] hover:bg-[#087EAA] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8D9A8]"
+                className="group relative inline-flex h-11 w-11 items-center justify-center overflow-hidden rounded-full border border-white/20 bg-white/[0.08] text-white backdrop-blur-md shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_4px_14px_rgba(0,0,0,0.25)] transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-110 hover:border-[#FF0033]/80 hover:shadow-[0_0_22px_rgba(255,0,51,0.55),0_8px_20px_rgba(204,0,0,0.35)] active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8D9A8]"
               >
-                <svg viewBox="0 0 24 24" className="h-[19px] w-[19px]" fill="currentColor" aria-hidden="true">
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-[#CC0000] to-[#FF0033] opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                />
+                <svg viewBox="0 0 24 24" className="relative z-10 h-[20px] w-[20px] transition-transform duration-300 group-hover:scale-105" fill="currentColor" aria-hidden="true">
                   <path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9C2 8.9 2 12 2 12s0 3.1.4 4.8a2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.4-1.7.4-4.8.4-4.8s0-3.1-.4-4.8zM10 15.1V8.9l5.2 3.1L10 15.1z" />
                 </svg>
               </a>

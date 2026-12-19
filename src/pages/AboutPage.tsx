@@ -561,8 +561,7 @@ export const AboutPage: React.FC = () => {
             Our Philosophy
           </p>
           <h2 className="hero-text-shadow mt-4 font-serif text-3xl font-semibold leading-[1.1] text-white sm:text-5xl">
-            We Believe Every Journey Should Be{' '}
-            <span className="hero-gold-accent">Beautiful</span>
+            Collect <span className="hero-gold-accent">Moments</span>, Not Things.
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
             From the day VK Travels began in January 2012, our guiding purpose

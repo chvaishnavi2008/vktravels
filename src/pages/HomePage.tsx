@@ -157,6 +157,7 @@ export const HomePage: React.FC = () => {
                 alt={`${dest.name}, ${dest.stateOrRegion}`}
                 theme={dest.scenicTheme}
                 seed={dest.paletteSeed}
+                imageClassName={dest.slug === 'tirupati' ? 'object-[72%_center] md:object-[66%_center]' : undefined}
                 className="h-full w-full saturate-[1.08] group-hover:scale-105 transition-transform duration-700 ease-out"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#241843]/80 via-[#241843]/20 to-transparent" />

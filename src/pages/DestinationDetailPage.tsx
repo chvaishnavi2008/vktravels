@@ -377,7 +377,7 @@ export const DestinationDetailPage: React.FC = () => {
                 >
                   <div>
                     <ScenicVisual
-                      imageSrc={pkg.heroImage}
+                      imageSrc={pkg.cardImage || pkg.heroImage}
                       alt={pkg.title}
                       theme={pkg.scenicTheme}
                       seed={pkg.paletteSeed}

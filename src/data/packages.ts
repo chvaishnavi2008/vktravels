@@ -3,6 +3,7 @@ import { HolidayPackage } from '../types/travel';
 import keralaMunnarTeaImg from '../assets/images/kerala_munnar_tea_hills_1797253841234.jpg';
 import keralaHouseboatImg from '../assets/images/kerala_alleppey_houseboat_1797253840247.jpg';
 import keralaThekkadyImg from '../assets/images/kerala_thekkady_periyar_1797253840852.jpg';
+import keralaThekkadyWildlifeCardImg from '../assets/images/thekkady_wildlife_periyar_1797662102184.jpg';
 import keralaWaterfallsImg from '../assets/images/kerala_waterfalls_munnar_1797253841942.jpg';
 import keralaFortKochiImg from '../assets/images/kerala_fort_kochi_1797253841288.jpg';
 import keralaBackwatersImg from '../assets/images/dest_kerala_backwaters_1797001242919.jpg';
@@ -12,6 +13,7 @@ import pondiStreetImg from '../assets/images/pondicherry_french_quarter_17972603
 import pondiBeachImg from '../assets/images/pondicherry_paradise_beach_1797260331095.jpg';
 import pondiAurovilleImg from '../assets/images/pondicherry_auroville_1797260332741.jpg';
 import kodaiLakeImg from '../assets/images/madurai_kodaikanal_lake_1797260332412.jpg';
+const kodaiMountainCardImg = '/assets/aistudio/image_db73eaf1.png';
 import hillDriveImg from '../assets/images/about_story_nature_1797186352756.jpg';
 import andamanHeroImg from '../assets/images/andaman_radhanagar_hero_1797264377795.jpg';
 import andamanCardImg from '../assets/images/andaman_port_blair_card_1797264377940.jpg';
@@ -201,6 +203,8 @@ const srilankaDambullaCaveImg = '/assets/aistudio/image_5cff85c3.png';
 const srilankaKoneswaramImg = '/assets/aistudio/image_47291796.png';
 const srilankaKandyToothImg = '/assets/aistudio/image_98e2890e.png';
 const srilankaSeethaAmmanImg = '/assets/aistudio/image_9aaf051b.png';
+const srilankaNuwaraEliyaImg = '/assets/aistudio/image_bc6c238d.png';
+const srilankaBentotaImg = '/assets/aistudio/image_62892520.png';
 
 const SRI_LANKA_PHOTO_GALLERY = [
   {
@@ -232,6 +236,16 @@ const SRI_LANKA_PHOTO_GALLERY = [
     imageSrc: srilankaSeethaAmmanImg,
     title: 'Seetha Amman Temple, Ashok Vatika',
     caption: 'Vibrant Ramayana shrine set beside the forest stream in the central highlands.',
+  },
+  {
+    imageSrc: srilankaNuwaraEliyaImg,
+    title: 'Nuwara Eliya Ceylon Tea Hills',
+    caption: 'Emerald rolling tea estates stretching across Sri Lanka’s misty central highlands.',
+  },
+  {
+    imageSrc: srilankaBentotaImg,
+    title: 'Bentota & Southern Coast',
+    caption: 'Palm-fringed golden shoreline and traditional outrigger boats along the Indian Ocean.',
   },
 ];
 
@@ -1169,6 +1183,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'With an added night in Periyar/Thekkady between Munnar’s tea hills and Alleppey’s backwaters, this 4 Nights / 5 Days itinerary begins and concludes at Ernakulam/Cochin Railway Station and showcases Kerala’s hills, wildlife, backwaters, and Fort Kochi coast.',
     priceNote: 'Price on enquiry — final quote confirmed on official VK Travels quotation',
     heroImage: keralaThekkadyImg,
+    cardImage: keralaThekkadyWildlifeCardImg,
     scenicTheme: 'eastern-ghats',
     paletteSeed: 23,
     accommodationSummary: '2N Munnar + 1N Periyar/Thekkady + 1N Alleppey Houseboat',
@@ -1569,6 +1584,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Arrive at Madurai Railway Station or Airport and ascend into the cool Palani Hills for 2 nights in a standard 3-star or similar hotel in Kodaikanal, complete with breakfast, lunch, and dinner plus full hill-station sightseeing.',
     priceNote: 'Price on enquiry — final quote confirmed on official VK Travels quotation',
     heroImage: kodaiLakeImg,
+    cardImage: kodaiMountainCardImg,
     scenicTheme: 'eastern-ghats',
     paletteSeed: 26,
     accommodationSummary: '2N Kodaikanal Hotel (3-star or similar)',
@@ -2882,88 +2898,6 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         overnight: 'Departure',
         theme: 'coastal-palm',
         image: andamanCorbynsPalmsImg,
-      },
-    ],
-  },
-  {
-    slug: 'andaman-island-explorer-4n-5d',
-    title: 'Andaman Coral & Island Escape',
-    destinationName: 'Andaman',
-    destinationSlug: 'andaman',
-    scope: 'domestic',
-    regionLabel: 'Andaman & Nicobar Islands',
-    durationLabel: '4 Nights / 5 Days',
-    nights: 4,
-    daysCount: 5,
-    categories: ['Beach Holidays', 'Honeymoon', 'Family Holidays'],
-    shortDescription:
-      'Port Blair heritage paired with Havelock’s Radhanagar Beach and Elephant Beach reefs via inter-island cruise.',
-    overview:
-      'Balance Port Blair’s historic landmarks with relaxed coastal days on Havelock Island—featuring white-sand sunsets, optional coral snorkelling, and effortless ferry transfers.',
-    priceNote: 'Price on enquiry — flights quoted separately on live availability',
-    scenicTheme: 'tropical-lagoon',
-    paletteSeed: 5,
-    highlights: [
-      'Cellular Jail & Light and Sound Show',
-      'Private cruise transfers to Havelock Island',
-      'Radhanagar Beach sunset & Elephant Beach coral excursion',
-    ],
-    mealsAndStayNote: 'Island resorts and ferry classes confirmed upon booking.',
-    inclusions: ['Airport & jetty transfers', 'High-speed cruise ferry tickets (as quoted)', '4 nights island stays'],
-    exclusions: ['Airfare to/from Port Blair, scuba/sea-walk water sports, personal costs'],
-    importantInfo: ['Ferry timings depend on sea & weather conditions across the Bay of Bengal.'],
-    paymentPolicy: 'Confirmed directly on official VK Travels quotation.',
-    cancellationPolicy: 'Subject to ferry & island resort rules shared at quotation.',
-    days: [
-      {
-        day: 1,
-        title: 'Port Blair Arrival & Cellular Jail',
-        placesCovered: 'Corbyn’s Cove · Cellular Jail',
-        activities: ['Beach stroll followed by evening Light & Sound show'],
-        travelInfo: 'Local Port Blair transfers',
-        meals: 'As per hotel plan',
-        overnight: 'Port Blair',
-        theme: 'heritage-ruins',
-      },
-      {
-        day: 2,
-        title: 'Sail to Havelock & Radhanagar Beach',
-        placesCovered: 'Port Blair Jetty · Havelock · Radhanagar Beach',
-        activities: ['Morning ferry crossing and golden hour at Radhanagar Beach'],
-        travelInfo: 'Approx. 90-min catamaran crossing',
-        meals: 'Breakfast if hotel-inclusive',
-        overnight: 'Havelock Island',
-        theme: 'tropical-lagoon',
-      },
-      {
-        day: 3,
-        title: 'Elephant Beach & Kalapathar',
-        placesCovered: 'Elephant Beach · Kalapathar Beach',
-        activities: ['Morning boat to Elephant Beach reefs and afternoon island leisure'],
-        travelInfo: 'Shuttle boat & island cab',
-        meals: 'Breakfast if hotel-inclusive',
-        overnight: 'Havelock Island',
-        theme: 'coastal-palm',
-      },
-      {
-        day: 4,
-        title: 'Return Ferry to Port Blair',
-        placesCovered: 'Havelock · Port Blair',
-        activities: ['Afternoon ferry back to Port Blair and local handicraft shopping'],
-        travelInfo: 'Catamaran ferry + transfers',
-        meals: 'Breakfast if hotel-inclusive',
-        overnight: 'Port Blair',
-        theme: 'island-cliff',
-      },
-      {
-        day: 5,
-        title: 'Port Blair Departure',
-        placesCovered: 'Veer Savarkar Airport',
-        activities: ['Scheduled airport drop'],
-        travelInfo: 'Airport transfer',
-        meals: 'Breakfast',
-        overnight: 'Departure',
-        theme: 'tropical-lagoon',
       },
     ],
   },
@@ -6174,6 +6108,8 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Explore Sri Lanka’s rich Ramayana trail, misty tea highlands, and golden western beaches with a dedicated chauffeur-guide.',
     priceNote: 'Price on enquiry — flights & ETA visa confirmed at booking',
     scenicTheme: 'tea-gardens',
+    heroImage: srilankaNuwaraEliyaImg,
+    cardImage: srilankaNuwaraEliyaImg,
     gallery: SRI_LANKA_PHOTO_GALLERY,
     paletteSeed: 13,
     highlights: [
@@ -6190,11 +6126,11 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
     cancellationPolicy: 'Shared prior to confirmation.',
     days: [
       { day: 1, title: 'Colombo Arrival to Kandy', placesCovered: 'Katunayake · Pinnawala · Kandy', activities: ['Drive inland to historic Kandy & evening cultural show'], travelInfo: 'Approx. 115 km', meals: 'As confirmed', overnight: 'Kandy', theme: 'temple-gopuram', image: srilankaKandyToothImg },
-      { day: 2, title: 'Kandy to Nuwara Eliya Tea Hills', placesCovered: 'Peradeniya · Ramboda Falls · Nuwara Eliya', activities: ['Tea factory visit & cool mountain estate tour'], travelInfo: 'Approx. 80 km', meals: 'Breakfast', overnight: 'Nuwara Eliya', theme: 'tea-gardens' },
+      { day: 2, title: 'Kandy to Nuwara Eliya Tea Hills', placesCovered: 'Peradeniya · Ramboda Falls · Nuwara Eliya', activities: ['Tea factory visit & cool mountain estate tour'], travelInfo: 'Approx. 80 km', meals: 'Breakfast', overnight: 'Nuwara Eliya', theme: 'tea-gardens', image: srilankaNuwaraEliyaImg },
       { day: 3, title: 'Nuwara Eliya & Seetha Amman Temple', placesCovered: 'Gregory Lake · Hakgala · Seetha Amman', activities: ['Ramayana trail temples & botanical gardens'], travelInfo: 'Local circuit', meals: 'Breakfast', overnight: 'Nuwara Eliya', theme: 'eastern-ghats', image: srilankaSeethaAmmanImg },
-      { day: 4, title: 'Descend to Bentota Coast', placesCovered: 'Kitulgala · Bentota Beach', activities: ['Scenic descent to Madu River & sandy coast'], travelInfo: 'Approx. 210 km', meals: 'Breakfast', overnight: 'Bentota', theme: 'coastal-palm' },
+      { day: 4, title: 'Descend to Bentota Coast', placesCovered: 'Kitulgala · Bentota Beach', activities: ['Scenic descent to Madu River & sandy coast'], travelInfo: 'Approx. 210 km', meals: 'Breakfast', overnight: 'Bentota', theme: 'coastal-palm', image: srilankaBentotaImg },
       { day: 5, title: 'Colombo City Orientation', placesCovered: 'Galle Face Green · Colombo', activities: ['Afternoon coastal drive to Colombo markets & landmarks'], travelInfo: 'Approx. 85 km', meals: 'Breakfast', overnight: 'Colombo', theme: 'city-skyline' },
-      { day: 6, title: 'Colombo Departure', placesCovered: 'Bandaranaike Airport', activities: ['Transfer for return flight'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'coastal-palm' },
+      { day: 6, title: 'Colombo Departure', placesCovered: 'Bandaranaike Airport', activities: ['Transfer for return flight'], travelInfo: 'Airport transfer', meals: 'Breakfast', overnight: 'Departure', theme: 'coastal-palm', image: srilankaBentotaImg },
     ],
   },
   {
@@ -7420,6 +7356,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'As per itinerary (confirm packed/early breakfast timing before 7:00 AM checkout)',
         overnight: 'Departure',
         theme: 'tea-gardens',
+        image: srilankaNuwaraEliyaImg,
       },
     ],
   },
