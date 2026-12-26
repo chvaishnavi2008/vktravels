@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackButton } from '../components/BackButton';
 import {
@@ -24,6 +24,27 @@ import { getDestinationWhatsAppUrl, getPackageWhatsAppUrl } from '../utils/whats
 export const DestinationDetailPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
   const destination = getDestinationBySlug(slug);
+
+  useEffect(() => {
+    if (!destination) return;
+    const prevTitle = document.title;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    const prevDesc = metaDesc?.getAttribute('content') ?? null;
+
+    if (destination.seoTitle) {
+      document.title = destination.seoTitle;
+    }
+    if (destination.seoDescription && metaDesc) {
+      metaDesc.setAttribute('content', destination.seoDescription);
+    }
+
+    return () => {
+      document.title = prevTitle;
+      if (metaDesc && prevDesc !== null) {
+        metaDesc.setAttribute('content', prevDesc);
+      }
+    };
+  }, [destination]);
 
   const scrollToSection = (id: string) => {
     const el = document.getElementById(id);

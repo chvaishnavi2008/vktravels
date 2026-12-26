@@ -90,6 +90,8 @@ export interface Destination {
     note: string;
     days: DayItineraryItem[];
   };
+  seoTitle?: string;
+  seoDescription?: string;
   featured?: boolean;
 }
 
