@@ -1,5 +1,6 @@
 import { ExperienceItem, ScenicTheme } from '../types/travel';
 import galleryHampiStoneChariotImg from '../assets/images/gallery_hampi_stone_chariot.webp';
+import galleryUdaipurLakePalacesImg from '../assets/images/gallery_udaipur_lake_palaces.webp';
 
 export const TRAVEL_EXPERIENCES: ExperienceItem[] = [
   {
@@ -227,6 +228,7 @@ export const TRAVEL_GALLERY: GalleryItem[] = [
     location: 'Udaipur, Rajasthan',
     category: 'Culture',
     slug: 'udaipur',
+    photo: galleryUdaipurLakePalacesImg,
     scenicTheme: 'desert-palace',
     paletteSeed: 26,
     caption: 'Artistic editorial plate celebrating Rajputana lakefront architecture.',

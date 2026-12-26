@@ -97,6 +97,74 @@ import mysoreHeroImg from '../assets/images/dir_mysore.webp';
 import mysorePrimaryLandmarksImg from '../assets/images/mysore_primary_landmarks.webp';
 import mysoreCulturalTrailsImg from '../assets/images/mysore_cultural_nature_trails.webp';
 import mysoreArtisanBazaarsImg from '../assets/images/mysore_artisan_bazaars.webp';
+import gokarnaHeroImg from '../assets/images/dir_gokarna.webp';
+import gokarnaPrimaryLandmarksImg from '../assets/images/gokarna_primary_landmarks.webp';
+import gokarnaCulturalTrailsImg from '../assets/images/gokarna_cultural_nature_trails.webp';
+import gokarnaArtisanBazaarsImg from '../assets/images/gokarna_artisan_bazaars.webp';
+import chikmagalurHeroImg from '../assets/images/dir_chikmagalur.webp';
+import chikmagalurPrimaryLandmarksImg from '../assets/images/chikmagalur_primary_landmarks.webp';
+import chikmagalurCulturalTrailsImg from '../assets/images/chikmagalur_cultural_nature_trails.webp';
+import chikmagalurArtisanBazaarsImg from '../assets/images/chikmagalur_artisan_bazaars.webp';
+import hyderabadHeroImg from '../assets/images/dir_hyderabad.webp';
+import hyderabadPrimaryLandmarksImg from '../assets/images/hyderabad_primary_landmarks.webp';
+import hyderabadCulturalTrailsImg from '../assets/images/hyderabad_cultural_nature_trails.webp';
+import hyderabadArtisanBazaarsImg from '../assets/images/hyderabad_artisan_bazaars.webp';
+import puriHeroImg from '../assets/images/dir_puri.webp';
+import puriPrimaryLandmarksImg from '../assets/images/puri_primary_landmarks.webp';
+import puriCulturalTrailsImg from '../assets/images/puri_cultural_nature_trails.webp';
+import puriArtisanBazaarsImg from '../assets/images/puri_artisan_bazaars.webp';
+import konarkHeroImg from '../assets/images/dir_konark.webp';
+import konarkPrimaryLandmarksImg from '../assets/images/konark_primary_landmarks.webp';
+import konarkCulturalTrailsImg from '../assets/images/konark_cultural_nature_trails.webp';
+import konarkArtisanBazaarsImg from '../assets/images/konark_artisan_bazaars.webp';
+import odishaHeroImg from '../assets/images/dir_odisha.webp';
+import odishaPrimaryLandmarksImg from '../assets/images/odisha_primary_landmarks.webp';
+import odishaCulturalTrailsImg from '../assets/images/odisha_cultural_nature_trails.webp';
+import odishaArtisanBazaarsImg from '../assets/images/odisha_artisan_bazaars.webp';
+import gujaratHeroImg from '../assets/images/dir_gujarat.webp';
+import gujaratPrimaryLandmarksImg from '../assets/images/gujarat_primary_landmarks.webp';
+import gujaratCulturalTrailsImg from '../assets/images/gujarat_cultural_nature_trails.webp';
+import gujaratArtisanBazaarsImg from '../assets/images/gujarat_artisan_bazaars.webp';
+import jaipurHeroImg from '../assets/images/dir_jaipur.webp';
+import jaipurPrimaryLandmarksImg from '../assets/images/jaipur_primary_landmarks.webp';
+import jaipurCulturalTrailsImg from '../assets/images/jaipur_cultural_nature_trails.webp';
+import jaipurArtisanBazaarsImg from '../assets/images/jaipur_artisan_bazaars.webp';
+import udaipurHeroImg from '../assets/images/dir_udaipur.webp';
+import udaipurPrimaryLandmarksImg from '../assets/images/udaipur_primary_landmarks.webp';
+import udaipurCulturalTrailsImg from '../assets/images/udaipur_cultural_nature_trails.webp';
+import udaipurArtisanBazaarsImg from '../assets/images/udaipur_artisan_bazaars.webp';
+import jaisalmerHeroImg from '../assets/images/dir_jaisalmer.webp';
+import jaisalmerPrimaryLandmarksImg from '../assets/images/jaisalmer_primary_landmarks.webp';
+import jaisalmerCulturalTrailsImg from '../assets/images/jaisalmer_cultural_nature_trails.webp';
+import jaisalmerArtisanBazaarsImg from '../assets/images/jaisalmer_artisan_bazaars.webp';
+import jodhpurHeroImg from '../assets/images/dir_jodhpur.webp';
+import jodhpurPrimaryLandmarksImg from '../assets/images/jodhpur_primary_landmarks.webp';
+import jodhpurCulturalTrailsImg from '../assets/images/jodhpur_cultural_nature_trails.webp';
+import jodhpurArtisanBazaarsImg from '../assets/images/jodhpur_artisan_bazaars.webp';
+import pushkarHeroImg from '../assets/images/dir_pushkar.webp';
+import pushkarPrimaryLandmarksImg from '../assets/images/pushkar_primary_landmarks.webp';
+import pushkarCulturalTrailsImg from '../assets/images/pushkar_cultural_nature_trails.webp';
+import pushkarArtisanBazaarsImg from '../assets/images/pushkar_artisan_bazaars.webp';
+import mumbaiHeroImg from '../assets/images/dir_mumbai.webp';
+import mumbaiPrimaryLandmarksImg from '../assets/images/mumbai_primary_landmarks.webp';
+import mumbaiCulturalTrailsImg from '../assets/images/mumbai_cultural_nature_trails.webp';
+import mumbaiArtisanBazaarsImg from '../assets/images/mumbai_artisan_bazaars.webp';
+import lonavalaHeroImg from '../assets/images/dir_lonavala.webp';
+import lonavalaPrimaryLandmarksImg from '../assets/images/lonavala_primary_landmarks.webp';
+import lonavalaCulturalTrailsImg from '../assets/images/lonavala_cultural_nature_trails.webp';
+import lonavalaArtisanBazaarsImg from '../assets/images/lonavala_artisan_bazaars.webp';
+import mahabaleshwarHeroImg from '../assets/images/dir_mahabaleshwar.webp';
+import mahabaleshwarPrimaryLandmarksImg from '../assets/images/mahabaleshwar_primary_landmarks.webp';
+import mahabaleshwarCulturalTrailsImg from '../assets/images/mahabaleshwar_cultural_nature_trails.webp';
+import mahabaleshwarArtisanBazaarsImg from '../assets/images/mahabaleshwar_artisan_bazaars.webp';
+import maharashtraHeroImg from '../assets/images/dir_maharashtra.webp';
+import maharashtraPrimaryLandmarksImg from '../assets/images/maharashtra_primary_landmarks.webp';
+import maharashtraCulturalTrailsImg from '../assets/images/maharashtra_cultural_nature_trails.webp';
+import maharashtraArtisanBazaarsImg from '../assets/images/maharashtra_artisan_bazaars.webp';
+import madhyaPradeshHeroImg from '../assets/images/dir_madhya_pradesh.webp';
+import madhyaPradeshPrimaryLandmarksImg from '../assets/images/madhya_pradesh_primary_landmarks.webp';
+import madhyaPradeshCulturalTrailsImg from '../assets/images/madhya_pradesh_cultural_nature_trails.webp';
+import madhyaPradeshArtisanBazaarsImg from '../assets/images/madhya_pradesh_artisan_bazaars.webp';
 
 const nepalDestinationHeroImg = '/assets/aistudio/image_86dc46e2.png';
 const nepalPashupatinathImg = '/assets/aistudio/image_dc8cd2e8.png';
@@ -121,7 +189,7 @@ export interface StateDirectoryGroup {
     categories: TravelCategory[];
     theme: ScenicTheme;
     heroImage?: string;
-    attractionImages?: [string, string, string];
+    attractionImages?: [string, string, string?];
   }[];
 }
 
@@ -327,8 +395,32 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
           mysoreArtisanBazaarsImg,
         ],
       },
-      { name: 'Gokarna', slug: 'gokarna', highlight: 'Crescent coastal coves & ancient Mahabaleshwar shrine', categories: ['Beach Holidays', 'Adventure'], theme: 'coastal-palm' },
-      { name: 'Chikmagalur', slug: 'chikmagalur', highlight: 'Mullayanagiri ridge & heritage coffee trails', categories: ['Hill Stations', 'Weekend Getaways'], theme: 'eastern-ghats' },
+      {
+        name: 'Gokarna',
+        slug: 'gokarna',
+        highlight: 'Crescent coastal coves & ancient Mahabaleshwar shrine',
+        categories: ['Beach Holidays', 'Adventure'],
+        theme: 'coastal-palm',
+        heroImage: gokarnaHeroImg,
+        attractionImages: [
+          gokarnaPrimaryLandmarksImg,
+          gokarnaCulturalTrailsImg,
+          gokarnaArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Chikmagalur',
+        slug: 'chikmagalur',
+        highlight: 'Mullayanagiri ridge & heritage coffee trails',
+        categories: ['Hill Stations', 'Weekend Getaways'],
+        theme: 'eastern-ghats',
+        heroImage: chikmagalurHeroImg,
+        attractionImages: [
+          chikmagalurPrimaryLandmarksImg,
+          chikmagalurCulturalTrailsImg,
+          chikmagalurArtisanBazaarsImg,
+        ],
+      },
     ],
   },
   {
@@ -347,11 +439,71 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
     region: 'North & Himalayas',
     summary: 'Sandstone hill forts, mirror-still Udaipur lakes, Thar golden dunes, and royal Rajputana hospitality.',
     destinations: [
-      { name: 'Jaipur', slug: 'jaipur', highlight: 'Amber Fort, Hawa Mahal & pink sandstone bazaars', categories: ['Cultural Experiences', 'Family Holidays'], theme: 'desert-palace' },
-      { name: 'Udaipur', slug: 'udaipur', highlight: 'Lake Pichola palaces & Aravalli twilight vistas', categories: ['Honeymoon', 'Cultural Experiences', 'Family Holidays'], theme: 'desert-palace' },
-      { name: 'Jaisalmer', slug: 'jaisalmer', highlight: 'Golden living fort & Sam desert dune horizons', categories: ['Adventure', 'Cultural Experiences'], theme: 'desert-palace' },
-      { name: 'Jodhpur', slug: 'jodhpur', highlight: 'Mehrangarh citadel above blue-washed lanes', categories: ['Cultural Experiences', 'Family Holidays'], theme: 'desert-palace' },
-      { name: 'Pushkar', slug: 'pushkar', highlight: 'Sacred lake ghats & Aravalli valley calm', categories: ['Temple Tours', 'Cultural Experiences'], theme: 'temple-gopuram' },
+      {
+        name: 'Jaipur',
+        slug: 'jaipur',
+        highlight: 'Amber Fort, Hawa Mahal & pink sandstone bazaars',
+        categories: ['Cultural Experiences', 'Family Holidays'],
+        theme: 'desert-palace',
+        heroImage: jaipurHeroImg,
+        attractionImages: [
+          jaipurPrimaryLandmarksImg,
+          jaipurCulturalTrailsImg,
+          jaipurArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Udaipur',
+        slug: 'udaipur',
+        highlight: 'Lake Pichola palaces & Aravalli twilight vistas',
+        categories: ['Honeymoon', 'Cultural Experiences', 'Family Holidays'],
+        theme: 'desert-palace',
+        heroImage: udaipurHeroImg,
+        attractionImages: [
+          udaipurPrimaryLandmarksImg,
+          udaipurCulturalTrailsImg,
+          udaipurArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Jaisalmer',
+        slug: 'jaisalmer',
+        highlight: 'Golden living fort & Sam desert dune horizons',
+        categories: ['Adventure', 'Cultural Experiences'],
+        theme: 'desert-palace',
+        heroImage: jaisalmerHeroImg,
+        attractionImages: [
+          jaisalmerPrimaryLandmarksImg,
+          jaisalmerCulturalTrailsImg,
+          jaisalmerArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Jodhpur',
+        slug: 'jodhpur',
+        highlight: 'Mehrangarh citadel above blue-washed lanes',
+        categories: ['Cultural Experiences', 'Family Holidays'],
+        theme: 'desert-palace',
+        heroImage: jodhpurHeroImg,
+        attractionImages: [
+          jodhpurPrimaryLandmarksImg,
+          jodhpurCulturalTrailsImg,
+          jodhpurArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Pushkar',
+        slug: 'pushkar',
+        highlight: 'Sacred lake ghats & Aravalli valley calm',
+        categories: ['Temple Tours', 'Cultural Experiences'],
+        theme: 'temple-gopuram',
+        heroImage: pushkarHeroImg,
+        attractionImages: [
+          pushkarPrimaryLandmarksImg,
+          pushkarCulturalTrailsImg,
+          pushkarArtisanBazaarsImg,
+        ],
+      },
     ],
   },
   {
@@ -422,19 +574,139 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
       { name: 'Agra', slug: 'agra', highlight: 'Taj Mahal marble sunrise & Agra Fort riverfront', categories: ['Cultural Experiences', 'Honeymoon'], theme: 'heritage-ruins' },
       { name: 'Varanasi', slug: 'varanasi', highlight: 'Ancient Ganga ghats, evening aarti & Kashi heritage', categories: ['Temple Tours', 'Cultural Experiences'], theme: 'temple-gopuram' },
       { name: 'Darjeeling', slug: 'darjeeling', highlight: 'Kanchenjunga dawn, heritage tea gardens & toy train', categories: ['Hill Stations', 'Family Holidays'], theme: 'tea-gardens' },
-      { name: 'Hyderabad', slug: 'hyderabad', highlight: 'Charminar, Golconda Fort & pearls heritage', categories: ['Cultural Experiences', 'Weekend Getaways'], theme: 'heritage-ruins' },
-      { name: 'Mumbai', slug: 'mumbai', highlight: 'Gateway of India, Marine Drive & coastal heritage', categories: ['Cultural Experiences', 'Weekend Getaways'], theme: 'city-skyline' },
-      { name: 'Lonavala', slug: 'lonavala', highlight: 'Sahyadri monsoon cliffs & Karla caves', categories: ['Hill Stations', 'Weekend Getaways'], theme: 'waterfall-mist' },
-      { name: 'Mahabaleshwar', slug: 'mahabaleshwar', highlight: 'Strawberry hills, Arthur’s Seat & Venna lake', categories: ['Hill Stations', 'Family Holidays'], theme: 'eastern-ghats' },
-      { name: 'Puri', slug: 'puri', highlight: 'Jagannath temple traditions & golden Bay coastline', categories: ['Temple Tours', 'Beach Holidays'], theme: 'temple-gopuram' },
-      { name: 'Konark', slug: 'konark', highlight: '13th-century Sun Temple stone chariot carvings', categories: ['Cultural Experiences', 'Temple Tours'], theme: 'heritage-ruins' },
+      {
+        name: 'Hyderabad',
+        slug: 'hyderabad',
+        highlight: 'Charminar, Golconda Fort & pearls heritage',
+        categories: ['Cultural Experiences', 'Weekend Getaways'],
+        theme: 'heritage-ruins',
+        heroImage: hyderabadHeroImg,
+        attractionImages: [
+          hyderabadPrimaryLandmarksImg,
+          hyderabadCulturalTrailsImg,
+          hyderabadArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Mumbai',
+        slug: 'mumbai',
+        highlight: 'Gateway of India, Marine Drive & coastal heritage',
+        categories: ['Cultural Experiences', 'Weekend Getaways'],
+        theme: 'city-skyline',
+        heroImage: mumbaiHeroImg,
+        attractionImages: [
+          mumbaiPrimaryLandmarksImg,
+          mumbaiCulturalTrailsImg,
+          mumbaiArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Lonavala',
+        slug: 'lonavala',
+        highlight: 'Sahyadri monsoon cliffs & Karla caves',
+        categories: ['Hill Stations', 'Weekend Getaways'],
+        theme: 'waterfall-mist',
+        heroImage: lonavalaHeroImg,
+        attractionImages: [
+          lonavalaPrimaryLandmarksImg,
+          lonavalaCulturalTrailsImg,
+          lonavalaArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Mahabaleshwar',
+        slug: 'mahabaleshwar',
+        highlight: 'Strawberry hills, Arthur’s Seat & Venna lake',
+        categories: ['Hill Stations', 'Family Holidays'],
+        theme: 'eastern-ghats',
+        heroImage: mahabaleshwarHeroImg,
+        attractionImages: [
+          mahabaleshwarPrimaryLandmarksImg,
+          mahabaleshwarCulturalTrailsImg,
+          mahabaleshwarArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Puri',
+        slug: 'puri',
+        highlight: 'Jagannath temple traditions & golden Bay coastline',
+        categories: ['Temple Tours', 'Beach Holidays'],
+        theme: 'temple-gopuram',
+        heroImage: puriHeroImg,
+        attractionImages: [
+          puriPrimaryLandmarksImg,
+          puriCulturalTrailsImg,
+          puriArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Konark',
+        slug: 'konark',
+        highlight: '13th-century Sun Temple stone chariot carvings',
+        categories: ['Cultural Experiences', 'Temple Tours'],
+        theme: 'heritage-ruins',
+        heroImage: konarkHeroImg,
+        attractionImages: [
+          konarkPrimaryLandmarksImg,
+          konarkCulturalTrailsImg,
+          konarkArtisanBazaarsImg,
+        ],
+      },
       { name: 'Sikkim', slug: 'sikkim', highlight: 'Gangtok ridges, Tsomgo glacial lake & monasteries', categories: ['Hill Stations', 'Adventure', 'Family Holidays'], theme: 'himalayan-peaks' },
       { name: 'Arunachal Pradesh', slug: 'arunachal-pradesh', highlight: 'Tawang monastery valleys & Sela alpine pass', categories: ['Adventure', 'Cultural Experiences'], theme: 'himalayan-peaks' },
       { name: 'Assam', slug: 'assam', highlight: 'Kaziranga wildlife grasslands & Brahmaputra islands', categories: ['Adventure', 'Cultural Experiences'], theme: 'eastern-ghats' },
-      { name: 'Gujarat', slug: 'gujarat', highlight: 'Rann white salt desert, Gir forests & Dwarka coast', categories: ['Temple Tours', 'Cultural Experiences'], theme: 'desert-palace' },
-      { name: 'Madhya Pradesh', slug: 'madhya-pradesh', highlight: 'Khajuraho temples, Bandhavgarh forests & Orchha', categories: ['Cultural Experiences', 'Adventure'], theme: 'heritage-ruins' },
-      { name: 'Maharashtra', slug: 'maharashtra', highlight: 'Ajanta–Ellora rock-cut caves & Konkan coasts', categories: ['Cultural Experiences', 'Weekend Getaways'], theme: 'heritage-ruins' },
-      { name: 'Odisha', slug: 'odisha', highlight: 'Chilika lagoon, Kalinga temples & artisan villages', categories: ['Temple Tours', 'Cultural Experiences'], theme: 'temple-gopuram' },
+      {
+        name: 'Gujarat',
+        slug: 'gujarat',
+        highlight: 'Rann white salt desert, Gir forests & Dwarka coast',
+        categories: ['Temple Tours', 'Cultural Experiences'],
+        theme: 'desert-palace',
+        heroImage: gujaratHeroImg,
+        attractionImages: [
+          gujaratPrimaryLandmarksImg,
+          gujaratCulturalTrailsImg,
+          gujaratArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Madhya Pradesh',
+        slug: 'madhya-pradesh',
+        highlight: 'Khajuraho temples, Bandhavgarh forests & Orchha',
+        categories: ['Cultural Experiences', 'Adventure'],
+        theme: 'heritage-ruins',
+        heroImage: madhyaPradeshHeroImg,
+        attractionImages: [
+          madhyaPradeshPrimaryLandmarksImg,
+          madhyaPradeshCulturalTrailsImg,
+          madhyaPradeshArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Maharashtra',
+        slug: 'maharashtra',
+        highlight: 'Ajanta–Ellora rock-cut caves & Konkan coasts',
+        categories: ['Cultural Experiences', 'Weekend Getaways'],
+        theme: 'heritage-ruins',
+        heroImage: maharashtraHeroImg,
+        attractionImages: [
+          maharashtraPrimaryLandmarksImg,
+          maharashtraCulturalTrailsImg,
+          maharashtraArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Odisha',
+        slug: 'odisha',
+        highlight: 'Chilika lagoon, Kalinga temples & artisan villages',
+        categories: ['Temple Tours', 'Cultural Experiences'],
+        theme: 'temple-gopuram',
+        heroImage: odishaHeroImg,
+        attractionImages: [
+          odishaPrimaryLandmarksImg,
+          odishaCulturalTrailsImg,
+          odishaArtisanBazaarsImg,
+        ],
+      },
       { name: 'West Bengal', slug: 'west-bengal', highlight: 'Sundarbans mangroves, Kolkata heritage & Himalayan tea hills', categories: ['Cultural Experiences', 'Family Holidays'], theme: 'tea-gardens' },
     ],
   },
