@@ -165,6 +165,34 @@ import madhyaPradeshHeroImg from '../assets/images/dir_madhya_pradesh.webp';
 import madhyaPradeshPrimaryLandmarksImg from '../assets/images/madhya_pradesh_primary_landmarks.webp';
 import madhyaPradeshCulturalTrailsImg from '../assets/images/madhya_pradesh_cultural_nature_trails.webp';
 import madhyaPradeshArtisanBazaarsImg from '../assets/images/madhya_pradesh_artisan_bazaars.webp';
+import agraHeroImg from '../assets/images/dir_agra.webp';
+import agraPrimaryLandmarksImg from '../assets/images/agra_primary_landmarks.webp';
+import agraCulturalTrailsImg from '../assets/images/agra_cultural_nature_trails.webp';
+import agraArtisanBazaarsImg from '../assets/images/agra_artisan_bazaars.webp';
+import varanasiHeroImg from '../assets/images/dir_varanasi.webp';
+import varanasiPrimaryLandmarksImg from '../assets/images/varanasi_primary_landmarks.webp';
+import varanasiCulturalTrailsImg from '../assets/images/varanasi_cultural_nature_trails.webp';
+import varanasiArtisanBazaarsImg from '../assets/images/varanasi_artisan_bazaars.webp';
+import manaliHeroImg from '../assets/images/dir_manali.webp';
+import manaliPrimaryLandmarksImg from '../assets/images/manali_primary_landmarks.webp';
+import manaliCulturalTrailsImg from '../assets/images/manali_cultural_nature_trails.webp';
+import manaliArtisanBazaarsImg from '../assets/images/manali_artisan_bazaars.webp';
+import shimlaHeroImg from '../assets/images/dir_shimla.webp';
+import shimlaPrimaryLandmarksImg from '../assets/images/shimla_primary_landmarks.webp';
+import shimlaCulturalTrailsImg from '../assets/images/shimla_cultural_nature_trails.webp';
+import shimlaArtisanBazaarsImg from '../assets/images/shimla_artisan_bazaars.webp';
+import dharamshalaHeroImg from '../assets/images/dir_dharamshala.webp';
+import dharamshalaPrimaryLandmarksImg from '../assets/images/dharamshala_primary_landmarks.webp';
+import dharamshalaCulturalTrailsImg from '../assets/images/dharamshala_cultural_nature_trails.webp';
+import dharamshalaArtisanBazaarsImg from '../assets/images/dharamshala_artisan_bazaars.webp';
+import spitiHeroImg from '../assets/images/dir_spiti.webp';
+import spitiPrimaryLandmarksImg from '../assets/images/spiti_primary_landmarks.webp';
+import spitiCulturalTrailsImg from '../assets/images/spiti_cultural_nature_trails.webp';
+import spitiArtisanBazaarsImg from '../assets/images/spiti_artisan_bazaars.webp';
+import kasolHeroImg from '../assets/images/dir_kasol.webp';
+import kasolPrimaryLandmarksImg from '../assets/images/kasol_primary_landmarks.webp';
+import kasolCulturalTrailsImg from '../assets/images/kasol_cultural_nature_trails.webp';
+import kasolArtisanBazaarsImg from '../assets/images/kasol_artisan_bazaars.webp';
 
 const nepalDestinationHeroImg = '/assets/aistudio/image_86dc46e2.png';
 const nepalPashupatinathImg = '/assets/aistudio/image_dc8cd2e8.png';
@@ -189,7 +217,7 @@ export interface StateDirectoryGroup {
     categories: TravelCategory[];
     theme: ScenicTheme;
     heroImage?: string;
-    attractionImages?: [string, string, string?];
+    attractionImages?: [string, string?, string?];
   }[];
 }
 
@@ -511,11 +539,71 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
     region: 'North & Himalayas',
     summary: 'Deodar pine valleys, high Himalayan passes, colonial ridge walks, and cold-desert monasteries.',
     destinations: [
-      { name: 'Manali', slug: 'manali', highlight: 'Solang valley snow peaks, pine trails & Beas river', categories: ['Hill Stations', 'Honeymoon', 'Adventure'], theme: 'himalayan-peaks' },
-      { name: 'Shimla', slug: 'shimla', highlight: 'Heritage Mall Road, Kufri pines & mountain railway', categories: ['Hill Stations', 'Family Holidays'], theme: 'himalayan-peaks' },
-      { name: 'Dharamshala', slug: 'dharamshala', highlight: 'Dhauladhar snow backdrop & serene monastery hills', categories: ['Hill Stations', 'Cultural Experiences'], theme: 'himalayan-peaks' },
-      { name: 'Spiti', slug: 'spiti', highlight: 'High-altitude Ki Monastery & stark mountain passes', categories: ['Adventure', 'Cultural Experiences'], theme: 'himalayan-peaks' },
-      { name: 'Kasol', slug: 'kasol', highlight: 'Parvati river cedar forests & alpine village trails', categories: ['Adventure', 'Hill Stations'], theme: 'alpine-lake' },
+      {
+        name: 'Manali',
+        slug: 'manali',
+        highlight: 'Solang valley snow peaks, pine trails & Beas river',
+        categories: ['Hill Stations', 'Honeymoon', 'Adventure'],
+        theme: 'himalayan-peaks',
+        heroImage: manaliHeroImg,
+        attractionImages: [
+          manaliPrimaryLandmarksImg,
+          manaliCulturalTrailsImg,
+          manaliArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Shimla',
+        slug: 'shimla',
+        highlight: 'Heritage Mall Road, Kufri pines & mountain railway',
+        categories: ['Hill Stations', 'Family Holidays'],
+        theme: 'himalayan-peaks',
+        heroImage: shimlaHeroImg,
+        attractionImages: [
+          shimlaPrimaryLandmarksImg,
+          shimlaCulturalTrailsImg,
+          shimlaArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Dharamshala',
+        slug: 'dharamshala',
+        highlight: 'Dhauladhar snow backdrop & serene monastery hills',
+        categories: ['Hill Stations', 'Cultural Experiences'],
+        theme: 'himalayan-peaks',
+        heroImage: dharamshalaHeroImg,
+        attractionImages: [
+          dharamshalaPrimaryLandmarksImg,
+          dharamshalaCulturalTrailsImg,
+          dharamshalaArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Spiti',
+        slug: 'spiti',
+        highlight: 'High-altitude Ki Monastery & stark mountain passes',
+        categories: ['Adventure', 'Cultural Experiences'],
+        theme: 'himalayan-peaks',
+        heroImage: spitiHeroImg,
+        attractionImages: [
+          spitiPrimaryLandmarksImg,
+          spitiCulturalTrailsImg,
+          spitiArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Kasol',
+        slug: 'kasol',
+        highlight: 'Parvati river cedar forests & alpine village trails',
+        categories: ['Adventure', 'Hill Stations'],
+        theme: 'alpine-lake',
+        heroImage: kasolHeroImg,
+        attractionImages: [
+          kasolPrimaryLandmarksImg,
+          kasolCulturalTrailsImg,
+          kasolArtisanBazaarsImg,
+        ],
+      },
     ],
   },
   {
@@ -571,8 +659,32 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
       { name: 'Andaman', slug: 'andaman', highlight: 'Radhanagar coral sands, Havelock & Cellular Jail heritage', categories: ['Beach Holidays', 'Honeymoon', 'Family Holidays'], theme: 'tropical-lagoon' },
       { name: 'Lakshadweep', slug: 'lakshadweep', highlight: 'Pristine coral atolls, turquoise lagoons & marine life', categories: ['Beach Holidays', 'Honeymoon'], theme: 'tropical-lagoon' },
       { name: 'Delhi', slug: 'delhi', highlight: 'Red Fort, Qutub Minar, Humayun’s Tomb & culinary lanes', categories: ['Cultural Experiences', 'Family Holidays'], theme: 'heritage-ruins' },
-      { name: 'Agra', slug: 'agra', highlight: 'Taj Mahal marble sunrise & Agra Fort riverfront', categories: ['Cultural Experiences', 'Honeymoon'], theme: 'heritage-ruins' },
-      { name: 'Varanasi', slug: 'varanasi', highlight: 'Ancient Ganga ghats, evening aarti & Kashi heritage', categories: ['Temple Tours', 'Cultural Experiences'], theme: 'temple-gopuram' },
+      {
+        name: 'Agra',
+        slug: 'agra',
+        highlight: 'Taj Mahal marble sunrise & Agra Fort riverfront',
+        categories: ['Cultural Experiences', 'Honeymoon'],
+        theme: 'heritage-ruins',
+        heroImage: agraHeroImg,
+        attractionImages: [
+          agraPrimaryLandmarksImg,
+          agraCulturalTrailsImg,
+          agraArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Varanasi',
+        slug: 'varanasi',
+        highlight: 'Ancient Ganga ghats, evening aarti & Kashi heritage',
+        categories: ['Temple Tours', 'Cultural Experiences'],
+        theme: 'temple-gopuram',
+        heroImage: varanasiHeroImg,
+        attractionImages: [
+          varanasiPrimaryLandmarksImg,
+          varanasiCulturalTrailsImg,
+          varanasiArtisanBazaarsImg,
+        ],
+      },
       { name: 'Darjeeling', slug: 'darjeeling', highlight: 'Kanchenjunga dawn, heritage tea gardens & toy train', categories: ['Hill Stations', 'Family Holidays'], theme: 'tea-gardens' },
       {
         name: 'Hyderabad',
