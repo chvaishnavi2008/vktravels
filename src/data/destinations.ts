@@ -52,6 +52,51 @@ import vaishnoDeviKatraImg from '../assets/images/vaishno_devi_katra_hills_17982
 import amarnathValleyImg from '../assets/images/amarnath_himalayan_valley_1798267924110.jpg';
 import chardhamKedarnathImg from '../assets/images/chardham_kedarnath_temple_1798267926968.jpg';
 import chardhamHaridwarAartiImg from '../assets/images/chardham_haridwar_aarti_1798267958380.jpg';
+import visakhapatnamHeroImg from '../assets/images/dir_visakhapatnam.webp';
+import visakhapatnamKailasagiriImg from '../assets/images/visakhapatnam_kailasagiri_rk_beach.webp';
+import visakhapatnamCoastalTrailsImg from '../assets/images/visakhapatnam_coastal_nature_trails.webp';
+import visakhapatnamBazaarsImg from '../assets/images/visakhapatnam_artisan_bazaars.webp';
+import gandikotaHeroImg from '../assets/images/dir_gandikota.webp';
+import gandikotaPennarFortImg from '../assets/images/gandikota_pennar_gorge_fort.webp';
+import gandikotaCulturalTrailsImg from '../assets/images/gandikota_cultural_nature_trails.webp';
+import gandikotaBazaarsImg from '../assets/images/gandikota_artisan_bazaars.webp';
+import vijayawadaHeroImg from '../assets/images/dir_vijayawada.webp';
+import vijayawadaKanakaDurgaImg from '../assets/images/vijayawada_kanaka_durga_riverfront.webp';
+import vijayawadaUndavalliImg from '../assets/images/vijayawada_undavalli_nature_trails.webp';
+import vijayawadaKondapalliBazaarsImg from '../assets/images/vijayawada_kondapalli_bazaars.webp';
+import destPondicherryHeroImg from '../assets/images/dest_pondicherry_hero.webp';
+import destPondicherryParadiseBeachImg from '../assets/images/dest_pondicherry_paradise_beach.webp';
+import destPondicherryAurovilleImg from '../assets/images/dest_pondicherry_auroville_gardens.webp';
+import destPondicherryWhiteTownImg from '../assets/images/dest_pondicherry_lighthouse_memorial.webp';
+import destPondicherryAshramTempleImg from '../assets/images/dest_pondicherry_temple_mahabalipuram.webp';
+import destKodaikanalHeroImg from '../assets/images/dest_kodaikanal_hero.webp';
+import destKodaikanalLakeCoakersImg from '../assets/images/dest_kodaikanal_lake_coakers_walk.webp';
+import destKodaikanalPillarRocksImg from '../assets/images/dest_kodaikanal_pillar_rocks_dolphins_nose.webp';
+import destKodaikanalSilverCascadeImg from '../assets/images/dest_kodaikanal_silver_cascade_falls.webp';
+import destKodaikanalGardensKurinjiImg from '../assets/images/dest_kodaikanal_gardens_kurinji_temple.webp';
+import maduraiHeroImg from '../assets/images/dir_madurai.webp';
+import maduraiPrimaryLandmarksImg from '../assets/images/madurai_primary_landmarks.webp';
+import maduraiCulturalTrailsImg from '../assets/images/madurai_cultural_nature_trails.webp';
+import maduraiArtisanBazaarsImg from '../assets/images/madurai_artisan_bazaars.webp';
+import kanyakumariHeroImg from '../assets/images/dir_kanyakumari.webp';
+import kanyakumariPrimaryLandmarksImg from '../assets/images/kanyakumari_primary_landmarks.webp';
+import kanyakumariCulturalTrailsImg from '../assets/images/kanyakumari_cultural_nature_trails.webp';
+import kanyakumariArtisanBazaarsImg from '../assets/images/kanyakumari_artisan_bazaars.webp';
+import varkalaHeroImg from '../assets/images/dir_varkala.webp';
+import varkalaPrimaryLandmarksImg from '../assets/images/varkala_primary_landmarks.webp';
+import destKeralaDay1FallsImg from '../assets/images/dest_kerala_day1_kochi_munnar_falls.webp';
+import destKeralaDay2MunnarLakesImg from '../assets/images/dest_kerala_day2_munnar_lakes.webp';
+import destKeralaDay3ThekkadySpicesImg from '../assets/images/dest_kerala_day3_thekkady_spices.webp';
+import destKeralaDay4AlleppeyHouseboatImg from '../assets/images/dest_kerala_day4_alleppey_houseboat.webp';
+import destKeralaDay5FortKochiImg from '../assets/images/dest_kerala_day5_fort_kochi.webp';
+import hampiHeroImg from '../assets/images/dir_hampi.webp';
+import hampiPrimaryLandmarksImg from '../assets/images/hampi_primary_landmarks.webp';
+import hampiCulturalTrailsImg from '../assets/images/hampi_cultural_nature_trails.webp';
+import hampiArtisanBazaarsImg from '../assets/images/hampi_artisan_bazaars.webp';
+import mysoreHeroImg from '../assets/images/dir_mysore.webp';
+import mysorePrimaryLandmarksImg from '../assets/images/mysore_primary_landmarks.webp';
+import mysoreCulturalTrailsImg from '../assets/images/mysore_cultural_nature_trails.webp';
+import mysoreArtisanBazaarsImg from '../assets/images/mysore_artisan_bazaars.webp';
 
 const nepalDestinationHeroImg = '/assets/aistudio/image_86dc46e2.png';
 const nepalPashupatinathImg = '/assets/aistudio/image_dc8cd2e8.png';
@@ -88,9 +133,45 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
     destinations: [
       { name: 'Tirupati', slug: 'tirupati', highlight: 'Sacred Venkateswara temple & Tirumala hills', categories: ['Temple Tours', 'Family Holidays', 'Weekend Getaways'], theme: 'temple-gopuram' },
       { name: 'Araku Valley', slug: 'araku-valley', highlight: 'Misty coffee estates, Borra Caves & tribal heritage', categories: ['Hill Stations', 'Family Holidays', 'Weekend Getaways'], theme: 'eastern-ghats' },
-      { name: 'Visakhapatnam', slug: 'visakhapatnam', highlight: 'Kailasagiri ridge, RK Beach & coastal drives', categories: ['Beach Holidays', 'Family Holidays', 'Weekend Getaways'], theme: 'coastal-palm' },
-      { name: 'Gandikota', slug: 'gandikota', highlight: 'Pennar river gorge & red sandstone fort', categories: ['Adventure', 'Cultural Experiences', 'Weekend Getaways'], theme: 'heritage-ruins' },
-      { name: 'Vijayawada', slug: 'vijayawada', highlight: 'Kanaka Durga temple & Krishna riverfront', categories: ['Temple Tours', 'Cultural Experiences'], theme: 'temple-gopuram' },
+      {
+        name: 'Visakhapatnam',
+        slug: 'visakhapatnam',
+        highlight: 'Kailasagiri ridge, RK Beach & coastal drives',
+        categories: ['Beach Holidays', 'Family Holidays', 'Weekend Getaways'],
+        theme: 'coastal-palm',
+        heroImage: visakhapatnamHeroImg,
+        attractionImages: [
+          visakhapatnamKailasagiriImg,
+          visakhapatnamCoastalTrailsImg,
+          visakhapatnamBazaarsImg,
+        ],
+      },
+      {
+        name: 'Gandikota',
+        slug: 'gandikota',
+        highlight: 'Pennar river gorge & red sandstone fort',
+        categories: ['Adventure', 'Cultural Experiences', 'Weekend Getaways'],
+        theme: 'heritage-ruins',
+        heroImage: gandikotaHeroImg,
+        attractionImages: [
+          gandikotaPennarFortImg,
+          gandikotaCulturalTrailsImg,
+          gandikotaBazaarsImg,
+        ],
+      },
+      {
+        name: 'Vijayawada',
+        slug: 'vijayawada',
+        highlight: 'Kanaka Durga temple & Krishna riverfront',
+        categories: ['Temple Tours', 'Cultural Experiences'],
+        theme: 'temple-gopuram',
+        heroImage: vijayawadaHeroImg,
+        attractionImages: [
+          vijayawadaKanakaDurgaImg,
+          vijayawadaUndavalliImg,
+          vijayawadaKondapalliBazaarsImg,
+        ],
+      },
     ],
   },
   {
@@ -101,8 +182,32 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
       { name: 'Ooty', slug: 'ooty', highlight: 'Nilgiri Mountain Railway, botanical gardens & Doddabetta', categories: ['Hill Stations', 'Family Holidays', 'Honeymoon'], theme: 'tea-gardens' },
       { name: 'Kodaikanal', slug: 'kodaikanal', highlight: 'Star-shaped lake, pine forests & Coaker’s Walk', categories: ['Hill Stations', 'Honeymoon', 'Weekend Getaways'], theme: 'eastern-ghats' },
       { name: 'Rameswaram', slug: 'rameswaram', highlight: 'Ramanathaswamy temple corridors & Pamban sea bridge', categories: ['Temple Tours', 'Family Holidays'], theme: 'temple-gopuram' },
-      { name: 'Madurai', slug: 'madurai', highlight: 'Meenakshi Amman gopurams & living Pandyan heritage', categories: ['Temple Tours', 'Cultural Experiences'], theme: 'temple-gopuram' },
-      { name: 'Kanyakumari', slug: 'kanyakumari', highlight: 'Confluence sunrise, Vivekananda Rock & coastal cliffs', categories: ['Cultural Experiences', 'Family Holidays'], theme: 'coastal-palm' },
+      {
+        name: 'Madurai',
+        slug: 'madurai',
+        highlight: 'Meenakshi Amman gopurams & living Pandyan heritage',
+        categories: ['Temple Tours', 'Cultural Experiences'],
+        theme: 'temple-gopuram',
+        heroImage: maduraiHeroImg,
+        attractionImages: [
+          maduraiPrimaryLandmarksImg,
+          maduraiCulturalTrailsImg,
+          maduraiArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Kanyakumari',
+        slug: 'kanyakumari',
+        highlight: 'Confluence sunrise, Vivekananda Rock & coastal cliffs',
+        categories: ['Cultural Experiences', 'Family Holidays'],
+        theme: 'coastal-palm',
+        heroImage: kanyakumariHeroImg,
+        attractionImages: [
+          kanyakumariPrimaryLandmarksImg,
+          kanyakumariCulturalTrailsImg,
+          kanyakumariArtisanBazaarsImg,
+        ],
+      },
       {
         name: 'Pondicherry',
         slug: 'pondicherry',
@@ -175,7 +280,19 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
           '/assets/aistudio/image_82c8eb7a.png',
         ],
       },
-      { name: 'Varkala', slug: 'varkala', highlight: 'Red laterite sea cliffs & tranquil Arabian beaches', categories: ['Beach Holidays', 'Honeymoon'], theme: 'island-cliff' },
+      {
+        name: 'Varkala',
+        slug: 'varkala',
+        highlight: 'Red laterite sea cliffs & tranquil Arabian beaches',
+        categories: ['Beach Holidays', 'Honeymoon'],
+        theme: 'island-cliff',
+        heroImage: varkalaHeroImg,
+        attractionImages: [
+          varkalaPrimaryLandmarksImg,
+          '/assets/aistudio/image_2830d9ca.png',
+          '/assets/aistudio/image_82c8eb7a.png',
+        ],
+      },
     ],
   },
   {
@@ -184,8 +301,32 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
     summary: 'Misty coffee highlands, Vijayanagara stone ruins, royal Mysore palaces, and unhurried Konkan shores.',
     destinations: [
       { name: 'Coorg', slug: 'coorg', highlight: 'Kodava coffee estates, Abbey Falls & misty valleys', categories: ['Hill Stations', 'Weekend Getaways', 'Honeymoon'], theme: 'tea-gardens' },
-      { name: 'Hampi', slug: 'hampi', highlight: 'UNESCO Vijayanagara boulder ruins & Tungabhadra river', categories: ['Cultural Experiences', 'Adventure'], theme: 'heritage-ruins' },
-      { name: 'Mysore', slug: 'mysore', highlight: 'Wodeyar palace architecture & Chamundi hill views', categories: ['Family Holidays', 'Cultural Experiences'], theme: 'heritage-ruins' },
+      {
+        name: 'Hampi',
+        slug: 'hampi',
+        highlight: 'UNESCO Vijayanagara boulder ruins & Tungabhadra river',
+        categories: ['Cultural Experiences', 'Adventure'],
+        theme: 'heritage-ruins',
+        heroImage: hampiHeroImg,
+        attractionImages: [
+          hampiPrimaryLandmarksImg,
+          hampiCulturalTrailsImg,
+          hampiArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Mysore',
+        slug: 'mysore',
+        highlight: 'Wodeyar palace architecture & Chamundi hill views',
+        categories: ['Family Holidays', 'Cultural Experiences'],
+        theme: 'heritage-ruins',
+        heroImage: mysoreHeroImg,
+        attractionImages: [
+          mysorePrimaryLandmarksImg,
+          mysoreCulturalTrailsImg,
+          mysoreArtisanBazaarsImg,
+        ],
+      },
       { name: 'Gokarna', slug: 'gokarna', highlight: 'Crescent coastal coves & ancient Mahabaleshwar shrine', categories: ['Beach Holidays', 'Adventure'], theme: 'coastal-palm' },
       { name: 'Chikmagalur', slug: 'chikmagalur', highlight: 'Mullayanagiri ridge & heritage coffee trails', categories: ['Hill Stations', 'Weekend Getaways'], theme: 'eastern-ghats' },
     ],
@@ -553,6 +694,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Subject to chosen hotel plan',
           overnight: 'Munnar',
           theme: 'tea-gardens',
+          image: destKeralaDay1FallsImg,
         },
         {
           day: 2,
@@ -566,6 +708,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Breakfast if included in hotel plan',
           overnight: 'Munnar',
           theme: 'eastern-ghats',
+          image: destKeralaDay2MunnarLakesImg,
         },
         {
           day: 3,
@@ -580,6 +723,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Breakfast if included in hotel plan',
           overnight: 'Thekkady',
           theme: 'waterfall-mist',
+          image: destKeralaDay3ThekkadySpicesImg,
         },
         {
           day: 4,
@@ -594,6 +738,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Houseboat onboard meals typically included (confirmed at booking)',
           overnight: 'Alleppey Houseboat / Lakeside Resort',
           theme: 'coastal-palm',
+          image: destKeralaDay4AlleppeyHouseboatImg,
         },
         {
           day: 5,
@@ -608,6 +753,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
           meals: 'Morning breakfast per stay plan',
           overnight: 'Departure',
           theme: 'heritage-ruins',
+          image: destKeralaDay5FortKochiImg,
         },
       ],
     },
@@ -2105,6 +2251,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     country: 'India',
     scope: 'domestic',
     featured: true,
+    heroImage: destPondicherryHeroImg,
     scenicTheme: 'coastal-palm',
     paletteSeed: 61,
     tagline: 'French colonial streets, serene Bay of Bengal beaches, Auroville, and Mahabalipuram coastal heritage.',
@@ -2120,24 +2267,28 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
         location: 'Pondicherry Coast',
         description: 'Unwind across calm stretches of golden sand, sea breezes, and scenic shoreline promenades.',
         theme: 'coastal-palm',
+        image: destPondicherryParadiseBeachImg,
       },
       {
         name: 'Auroville & Botanical Garden',
         location: 'Pondicherry',
         description: 'Peaceful township surroundings paired with shaded botanical pathways and historic flora.',
         theme: 'eastern-ghats',
+        image: destPondicherryAurovilleImg,
       },
       {
         name: 'Pondicherry Lighthouse, French War Memorial & Jawahar Toy Museum',
         location: 'White Town & Coastal Precinct',
         description: 'Classic colonial architecture, seafront viewpoints, and family-friendly heritage stops.',
         theme: 'heritage-ruins',
+        image: destPondicherryWhiteTownImg,
       },
       {
         name: 'Sri Manakula Vinayagar Temple & Mahabalipuram (En Route)',
         location: 'Pondicherry & ECR Route',
         description: 'Revered local shrine complemented by the coastal stone heritage of Mahabalipuram on the drive from Chennai.',
         theme: 'temple-gopuram',
+        image: destPondicherryAshramTempleImg,
       },
     ],
     thingsToDo: [
@@ -2163,6 +2314,7 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
     featured: true,
     scenicTheme: 'eastern-ghats',
     paletteSeed: 62,
+    heroImage: destKodaikanalHeroImg,
     tagline: 'Misty Palani Hills lakes, waterfalls, pine viewpoints, and convenient Madurai gateway transfers.',
     overview:
       'Paired with arrivals and departures via Madurai Railway Station or Airport, Kodaikanal is a serene hill-station retreat nestled high in Tamil Nadu’s Palani Hills. Known for cool mountain air, misty valley viewpoints, and wooded slopes, it features Kodaikanal Lake, Silver Cascade Falls, Dolphin’s Nose Viewpoint, Pillar Rocks, Coaker’s Walk, Botanical Gardens, Kurinji Temple, Moir Point, Vattakanal Falls, and Shenbaganur Museum.',
@@ -2176,24 +2328,28 @@ export const FLAGSHIP_DESTINATIONS: Destination[] = [
         location: 'Central Kodaikanal',
         description: 'Scenic star-shaped hill lake surrounded by cool ridge pathways and sweeping valley panoramas.',
         theme: 'alpine-lake',
+        image: destKodaikanalLakeCoakersImg,
       },
       {
         name: 'Dolphin’s Nose & Pillar Rocks',
         location: 'Upper Palani Hills',
         description: 'Dramatic cliffside viewpoints overlooking deep forested gorges and towering granite formations.',
         theme: 'eastern-ghats',
+        image: destKodaikanalPillarRocksImg,
       },
       {
         name: 'Silver Cascade & Vattakanal Falls',
         location: 'Kodaikanal Ghat & Vattakanal',
         description: 'Refreshing cascading waterfalls framed by lush green hillside vegetation.',
         theme: 'waterfall-mist',
+        image: destKodaikanalSilverCascadeImg,
       },
       {
         name: 'Botanical Gardens, Kurinji Temple, Moir Point & Shenbaganur Museum',
         location: 'Kodaikanal',
         description: 'Peaceful flora gardens, hillside temple darshan, ridge viewpoints, and natural history museum.',
         theme: 'temple-gopuram',
+        image: destKodaikanalGardensKurinjiImg,
       },
     ],
     thingsToDo: [

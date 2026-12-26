@@ -1,4 +1,5 @@
 import { ExperienceItem, ScenicTheme } from '../types/travel';
+import galleryHampiStoneChariotImg from '../assets/images/gallery_hampi_stone_chariot.webp';
 
 export const TRAVEL_EXPERIENCES: ExperienceItem[] = [
   {
@@ -215,6 +216,7 @@ export const TRAVEL_GALLERY: GalleryItem[] = [
     location: 'Hampi, Karnataka',
     category: 'Heritage',
     slug: 'hampi',
+    photo: galleryHampiStoneChariotImg,
     scenicTheme: 'heritage-ruins',
     paletteSeed: 24,
     caption: 'Artistic editorial illustration of boulder-strewn temple monuments.',

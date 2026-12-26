@@ -7,6 +7,12 @@ import keralaThekkadyWildlifeCardImg from '../assets/images/thekkady_wildlife_pe
 import keralaWaterfallsImg from '../assets/images/kerala_waterfalls_munnar_1797253841942.jpg';
 import keralaFortKochiImg from '../assets/images/kerala_fort_kochi_1797253841288.jpg';
 import keralaBackwatersImg from '../assets/images/dest_kerala_backwaters_1797001242919.jpg';
+import keralaGrandDay1WaterfallsImg from '../assets/images/pkg_kerala_grand_day1_waterfalls.webp';
+import keralaGrandDay2MunnarPeaksImg from '../assets/images/pkg_kerala_grand_day2_munnar_peaks.webp';
+import keralaGrandDay3ThekkadyPeriyarImg from '../assets/images/pkg_kerala_grand_day3_thekkady_periyar.webp';
+import keralaGrandDay4AlleppeyHouseboatImg from '../assets/images/pkg_kerala_grand_day4_alleppey_houseboat.webp';
+import keralaGrandDay5FortKochiImg from '../assets/images/pkg_kerala_grand_day5_fort_kochi.webp';
+import keralaGrandDay6KochiDepartureImg from '../assets/images/pkg_kerala_grand_day6_kochi_departure.webp';
 import ootyNilgiriImg from '../assets/images/ooty_nilgiri_tea_hills_1797260332117.jpg';
 import ootyPykaraImg from '../assets/images/ooty_pykara_falls_1797260332273.jpg';
 import pondiStreetImg from '../assets/images/pondicherry_french_quarter_1797260332526.jpg';
@@ -1675,6 +1681,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'As per hotel plan',
         overnight: 'Munnar',
         theme: 'tea-gardens',
+        image: keralaGrandDay1WaterfallsImg,
       },
       {
         day: 2,
@@ -1685,6 +1692,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Breakfast if hotel-inclusive',
         overnight: 'Munnar',
         theme: 'eastern-ghats',
+        image: keralaGrandDay2MunnarPeaksImg,
       },
       {
         day: 3,
@@ -1695,6 +1703,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Breakfast if hotel-inclusive',
         overnight: 'Thekkady',
         theme: 'waterfall-mist',
+        image: keralaGrandDay3ThekkadyPeriyarImg,
       },
       {
         day: 4,
@@ -1705,6 +1714,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Onboard houseboat meals per package confirmation',
         overnight: 'Alleppey Houseboat',
         theme: 'coastal-palm',
+        image: keralaGrandDay4AlleppeyHouseboatImg,
       },
       {
         day: 5,
@@ -1715,6 +1725,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Breakfast',
         overnight: 'Kochi',
         theme: 'heritage-ruins',
+        image: keralaGrandDay5FortKochiImg,
       },
       {
         day: 6,
@@ -1725,6 +1736,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
         meals: 'Breakfast',
         overnight: 'Departure',
         theme: 'coastal-palm',
+        image: keralaGrandDay6KochiDepartureImg,
       },
     ],
   },
