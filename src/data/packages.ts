@@ -7860,7 +7860,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Extracted directly from the VK Travels Tirumala Darshan Package (2N/3D) brochure. Operated from VK Travels’ home base in Tirupati, this 3-day devotional circuit pairs Lord Balaji darshan and Tirumala hill shrines with Tirupati’s five key temples, Srikalahasti, Kanipakam Vinayaka Temple, and Sripuram Golden Temple in Vellore—with daily breakfast and lunch/dinner as listed in the brochure.',
     priceNote: 'Price on Enquiry — Tirumala Special Entry Darshan tickets are excluded and booked separately. Confirm latest vehicle and hotel quote with VK Travels.',
     heroImage: tirumalaTempleHeroImg,
-    cardImage: tirumalaVelloreGoldenImg,
+    cardImage: '/assets/aistudio/image_d809fd36.png',
     scenicTheme: 'temple-gopuram',
     paletteSeed: 60,
     highlights: [
@@ -7967,7 +7967,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Extracted directly from the VK Travels Shiridi Family Tour (3N/4D) brochure. Stay centrally in Shirdi while visiting Sai Baba Samadhi Mandir, Dwarakamai, Chavadi, and Mhalsapati House, plus full-day trips to the rock-cut Kailasa Temple at Ellora Caves & Aurangabad, Trimbakeshwar Jyotirlinga & Nashik Panchavati, and Shani Shingnapur.',
     priceNote: 'Price on Enquiry — confirm latest Shirdi hotel category, flight/airport transfer timing, and A/C vehicle quote with VK Travels.',
     heroImage: shirdiTempleCourtyardImg,
-    cardImage: shirdiTempleCourtyardImg,
+    cardImage: '/assets/aistudio/image_9b1f5049.png',
     scenicTheme: 'temple-gopuram',
     paletteSeed: 61,
     highlights: [

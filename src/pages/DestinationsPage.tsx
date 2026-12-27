@@ -67,14 +67,6 @@ export const DestinationsPage: React.FC = () => {
     setExpandedStates((prev) => ({ ...prev, [state]: !prev[state] }));
   };
 
-  const expandAllStates = () => {
-    const next: Record<string, boolean> = {};
-    DOMESTIC_STATE_DIRECTORY.forEach((g) => {
-      next[g.state] = true;
-    });
-    setExpandedStates(next);
-  };
-
   const filteredDomesticGroups = useMemo(() => {
     const q = searchText.trim().toLowerCase();
     return DOMESTIC_STATE_DIRECTORY.filter((group) => {
@@ -220,13 +212,6 @@ export const DestinationsPage: React.FC = () => {
                     {region}
                   </button>
                 ))}
-                <button
-                  type="button"
-                  onClick={expandAllStates}
-                  className="rounded-md px-3 py-1.5 text-xs font-semibold text-[#087EAA] hover:underline whitespace-nowrap"
-                >
-                  Expand All States
-                </button>
               </div>
             </div>
 
