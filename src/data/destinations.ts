@@ -193,6 +193,110 @@ import kasolHeroImg from '../assets/images/dir_kasol.webp';
 import kasolPrimaryLandmarksImg from '../assets/images/kasol_primary_landmarks.webp';
 import kasolCulturalTrailsImg from '../assets/images/kasol_cultural_nature_trails.webp';
 import kasolArtisanBazaarsImg from '../assets/images/kasol_artisan_bazaars.webp';
+import rishikeshHeroImg from '../assets/images/dir_rishikesh.webp';
+import rishikeshPrimaryLandmarksImg from '../assets/images/rishikesh_primary_landmarks.webp';
+import rishikeshCulturalTrailsImg from '../assets/images/rishikesh_cultural_nature_trails.webp';
+import rishikeshArtisanBazaarsImg from '../assets/images/rishikesh_artisan_bazaars.webp';
+import mussoorieHeroImg from '../assets/images/dir_mussoorie.webp';
+import mussooriePrimaryLandmarksImg from '../assets/images/mussoorie_primary_landmarks.webp';
+import mussoorieCulturalTrailsImg from '../assets/images/mussoorie_cultural_nature_trails.webp';
+import mussoorieArtisanBazaarsImg from '../assets/images/mussoorie_artisan_bazaars.webp';
+import nainitalHeroImg from '../assets/images/dir_nainital.webp';
+import nainitalPrimaryLandmarksImg from '../assets/images/nainital_primary_landmarks.webp';
+import nainitalCulturalTrailsImg from '../assets/images/nainital_cultural_nature_trails.webp';
+import nainitalArtisanBazaarsImg from '../assets/images/nainital_artisan_bazaars.webp';
+import auliHeroImg from '../assets/images/dir_auli.webp';
+import auliPrimaryLandmarksImg from '../assets/images/auli_primary_landmarks.webp';
+import auliCulturalTrailsImg from '../assets/images/auli_cultural_nature_trails.webp';
+import auliArtisanBazaarsImg from '../assets/images/auli_artisan_bazaars.webp';
+import kedarnathHeroImg from '../assets/images/dir_kedarnath.webp';
+import kedarnathPrimaryLandmarksImg from '../assets/images/kedarnath_primary_landmarks.webp';
+import kedarnathCulturalTrailsImg from '../assets/images/kedarnath_cultural_nature_trails.webp';
+import kedarnathArtisanBazaarsImg from '../assets/images/kedarnath_artisan_bazaars.webp';
+import srinagarHeroImg from '../assets/images/dir_srinagar.webp';
+import srinagarPrimaryLandmarksImg from '../assets/images/srinagar_primary_landmarks.webp';
+import srinagarCulturalTrailsImg from '../assets/images/srinagar_cultural_nature_trails.webp';
+import srinagarArtisanBazaarsImg from '../assets/images/srinagar_artisan_bazaars.webp';
+import gulmargHeroImg from '../assets/images/dir_gulmarg.webp';
+import gulmargPrimaryLandmarksImg from '../assets/images/gulmarg_primary_landmarks.webp';
+import gulmargCulturalTrailsImg from '../assets/images/gulmarg_cultural_nature_trails.webp';
+import gulmargArtisanBazaarsImg from '../assets/images/gulmarg_artisan_bazaars.webp';
+import pahalgamHeroImg from '../assets/images/dir_pahalgam.webp';
+import pahalgamPrimaryLandmarksImg from '../assets/images/pahalgam_primary_landmarks.webp';
+import pahalgamCulturalTrailsImg from '../assets/images/pahalgam_cultural_nature_trails.webp';
+import pahalgamArtisanBazaarsImg from '../assets/images/pahalgam_artisan_bazaars.webp';
+import sonamargHeroImg from '../assets/images/dir_sonamarg.webp';
+import sonamargPrimaryLandmarksImg from '../assets/images/sonamarg_primary_landmarks.webp';
+import sonamargCulturalTrailsImg from '../assets/images/sonamarg_cultural_nature_trails.webp';
+import sonamargArtisanBazaarsImg from '../assets/images/sonamarg_artisan_bazaars.webp';
+import lehHeroImg from '../assets/images/dir_leh.webp';
+import lehPrimaryLandmarksImg from '../assets/images/leh_primary_landmarks.webp';
+import lehCulturalTrailsImg from '../assets/images/leh_cultural_nature_trails.webp';
+import lehArtisanBazaarsImg from '../assets/images/leh_artisan_bazaars.webp';
+import nubraValleyHeroImg from '../assets/images/dir_nubra_valley.webp';
+import nubraValleyPrimaryLandmarksImg from '../assets/images/nubra_valley_primary_landmarks.webp';
+import nubraValleyCulturalTrailsImg from '../assets/images/nubra_valley_cultural_nature_trails.webp';
+import nubraValleyArtisanBazaarsImg from '../assets/images/nubra_valley_artisan_bazaars.webp';
+import pangongLakeHeroImg from '../assets/images/dir_pangong_lake.webp';
+import pangongLakePrimaryLandmarksImg from '../assets/images/pangong_lake_primary_landmarks.webp';
+import pangongLakeCulturalTrailsImg from '../assets/images/pangong_lake_cultural_nature_trails.webp';
+import pangongLakeArtisanBazaarsImg from '../assets/images/pangong_lake_artisan_bazaars.webp';
+import tsoMoririHeroImg from '../assets/images/dir_tso_moriri.webp';
+import tsoMoririPrimaryLandmarksImg from '../assets/images/tso_moriri_primary_landmarks.webp';
+import tsoMoririCulturalTrailsImg from '../assets/images/tso_moriri_cultural_nature_trails.webp';
+import tsoMoririArtisanBazaarsImg from '../assets/images/tso_moriri_artisan_bazaars.webp';
+import shillongHeroImg from '../assets/images/dir_shillong.webp';
+import shillongPrimaryLandmarksImg from '../assets/images/shillong_primary_landmarks.webp';
+import shillongCulturalTrailsImg from '../assets/images/shillong_cultural_nature_trails.webp';
+import shillongArtisanBazaarsImg from '../assets/images/shillong_artisan_bazaars.webp';
+import cherrapunjiHeroImg from '../assets/images/dir_cherrapunji.webp';
+import cherrapunjiPrimaryLandmarksImg from '../assets/images/cherrapunji_primary_landmarks.webp';
+import cherrapunjiCulturalTrailsImg from '../assets/images/cherrapunji_cultural_nature_trails.webp';
+import cherrapunjiArtisanBazaarsImg from '../assets/images/cherrapunji_artisan_bazaars.webp';
+import dawkiHeroImg from '../assets/images/dir_dawki.webp';
+import dawkiPrimaryLandmarksImg from '../assets/images/dawki_primary_landmarks.webp';
+import dawkiCulturalTrailsImg from '../assets/images/dawki_cultural_nature_trails.webp';
+import dawkiArtisanBazaarsImg from '../assets/images/dawki_artisan_bazaars.webp';
+import mawlynnongHeroImg from '../assets/images/dir_mawlynnong.webp';
+import mawlynnongPrimaryLandmarksImg from '../assets/images/mawlynnong_primary_landmarks.webp';
+import mawlynnongCulturalTrailsImg from '../assets/images/mawlynnong_cultural_nature_trails.webp';
+import mawlynnongArtisanBazaarsImg from '../assets/images/mawlynnong_artisan_bazaars.webp';
+import bagaHeroImg from '../assets/images/dir_baga.webp';
+import bagaPrimaryLandmarksImg from '../assets/images/baga_primary_landmarks.webp';
+import bagaCulturalTrailsImg from '../assets/images/baga_cultural_nature_trails.webp';
+import bagaArtisanBazaarsImg from '../assets/images/baga_artisan_bazaars.webp';
+import palolemHeroImg from '../assets/images/dir_palolem.webp';
+import palolemPrimaryLandmarksImg from '../assets/images/palolem_primary_landmarks.webp';
+import palolemCulturalTrailsImg from '../assets/images/palolem_cultural_nature_trails.webp';
+import palolemArtisanBazaarsImg from '../assets/images/palolem_artisan_bazaars.webp';
+import panajiHeroImg from '../assets/images/dir_panaji.webp';
+import panajiPrimaryLandmarksImg from '../assets/images/panaji_primary_landmarks.webp';
+import panajiCulturalTrailsImg from '../assets/images/panaji_cultural_nature_trails.webp';
+import panajiArtisanBazaarsImg from '../assets/images/panaji_artisan_bazaars.webp';
+import dudhsagarFallsHeroImg from '../assets/images/dir_dudhsagar_falls.webp';
+import dudhsagarFallsPrimaryLandmarksImg from '../assets/images/dudhsagar_falls_primary_landmarks.webp';
+import dudhsagarFallsCulturalTrailsImg from '../assets/images/dudhsagar_falls_cultural_nature_trails.webp';
+import dudhsagarFallsArtisanBazaarsImg from '../assets/images/dudhsagar_falls_artisan_bazaars.webp';
+import delhiHeroImg from '../assets/images/dir_delhi.webp';
+import delhiPrimaryLandmarksImg from '../assets/images/delhi_primary_landmarks.webp';
+import delhiCulturalTrailsImg from '../assets/images/delhi_cultural_nature_trails.webp';
+import delhiArtisanBazaarsImg from '../assets/images/delhi_artisan_bazaars.webp';
+import sikkimHeroImg from '../assets/images/dir_sikkim.webp';
+import sikkimPrimaryLandmarksImg from '../assets/images/sikkim_primary_landmarks.webp';
+import sikkimCulturalTrailsImg from '../assets/images/sikkim_cultural_nature_trails.webp';
+import sikkimArtisanBazaarsImg from '../assets/images/sikkim_artisan_bazaars.webp';
+import arunachalPradeshHeroImg from '../assets/images/dir_arunachal_pradesh.webp';
+import arunachalPradeshPrimaryLandmarksImg from '../assets/images/arunachal_pradesh_primary_landmarks.webp';
+import arunachalPradeshCulturalTrailsImg from '../assets/images/arunachal_pradesh_cultural_nature_trails.webp';
+import arunachalPradeshArtisanBazaarsImg from '../assets/images/arunachal_pradesh_artisan_bazaars.webp';
+import assamHeroImg from '../assets/images/dir_assam.webp';
+import assamPrimaryLandmarksImg from '../assets/images/assam_primary_landmarks.webp';
+import assamCulturalTrailsImg from '../assets/images/assam_cultural_nature_trails.webp';
+import assamArtisanBazaarsImg from '../assets/images/assam_artisan_bazaars.webp';
+import westBengalHeroImg from '../assets/images/dir_west_bengal.webp';
+import westBengalPrimaryLandmarksImg from '../assets/images/west_bengal_primary_landmarks.webp';
+import westBengalCulturalTrailsImg from '../assets/images/west_bengal_cultural_nature_trails.webp';
+import westBengalArtisanBazaarsImg from '../assets/images/west_bengal_artisan_bazaars.webp';
 
 const nepalDestinationHeroImg = '/assets/aistudio/image_86dc46e2.png';
 const nepalPashupatinathImg = '/assets/aistudio/image_dc8cd2e8.png';
@@ -456,10 +560,58 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
     region: 'West & Central India',
     summary: 'Golden coastline, Latin Quarter architecture, spice plantations, and forested Western Ghats waterfalls.',
     destinations: [
-      { name: 'Baga', slug: 'baga', highlight: 'Lively North Goa coastline & waterfront promenades', categories: ['Beach Holidays', 'Weekend Getaways'], theme: 'coastal-palm' },
-      { name: 'Palolem', slug: 'palolem', highlight: 'Calm crescent South Goa bay & palm shores', categories: ['Beach Holidays', 'Honeymoon'], theme: 'tropical-lagoon' },
-      { name: 'Panaji', slug: 'panaji', highlight: 'Fontainhas Latin Quarter & Mandovi riverfront', categories: ['Cultural Experiences', 'Family Holidays'], theme: 'heritage-ruins' },
-      { name: 'Dudhsagar Falls', slug: 'dudhsagar-falls', highlight: 'Four-tiered rainforest cascade on the Goa–Karnataka border', categories: ['Adventure', 'Weekend Getaways'], theme: 'waterfall-mist' },
+      {
+        name: 'Baga',
+        slug: 'baga',
+        highlight: 'Lively North Goa coastline & waterfront promenades',
+        categories: ['Beach Holidays', 'Weekend Getaways'],
+        theme: 'coastal-palm',
+        heroImage: bagaHeroImg,
+        attractionImages: [
+          bagaPrimaryLandmarksImg,
+          bagaCulturalTrailsImg,
+          bagaArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Palolem',
+        slug: 'palolem',
+        highlight: 'Calm crescent South Goa bay & palm shores',
+        categories: ['Beach Holidays', 'Honeymoon'],
+        theme: 'tropical-lagoon',
+        heroImage: palolemHeroImg,
+        attractionImages: [
+          palolemPrimaryLandmarksImg,
+          palolemCulturalTrailsImg,
+          palolemArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Panaji',
+        slug: 'panaji',
+        highlight: 'Fontainhas Latin Quarter & Mandovi riverfront',
+        categories: ['Cultural Experiences', 'Family Holidays'],
+        theme: 'heritage-ruins',
+        heroImage: panajiHeroImg,
+        attractionImages: [
+          panajiPrimaryLandmarksImg,
+          panajiCulturalTrailsImg,
+          panajiArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Dudhsagar Falls',
+        slug: 'dudhsagar-falls',
+        highlight: 'Four-tiered rainforest cascade on the Goa–Karnataka border',
+        categories: ['Adventure', 'Weekend Getaways'],
+        theme: 'waterfall-mist',
+        heroImage: dudhsagarFallsHeroImg,
+        attractionImages: [
+          dudhsagarFallsPrimaryLandmarksImg,
+          dudhsagarFallsCulturalTrailsImg,
+          dudhsagarFallsArtisanBazaarsImg,
+        ],
+      },
     ],
   },
   {
@@ -611,11 +763,71 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
     region: 'North & Himalayas',
     summary: 'Sacred Himalayan river confluences, emerald mountain lakes, oak ridges, and high-altitude shrines.',
     destinations: [
-      { name: 'Rishikesh', slug: 'rishikesh', highlight: 'Ganga aarti ghats, suspension bridges & foothills', categories: ['Temple Tours', 'Adventure'], theme: 'alpine-lake' },
-      { name: 'Mussoorie', slug: 'mussoorie', highlight: 'Camel’s Back ridge & Kempty valley panoramas', categories: ['Hill Stations', 'Family Holidays'], theme: 'himalayan-peaks' },
-      { name: 'Nainital', slug: 'nainital', highlight: 'Emerald Naini Lake & Kumaon oak peaks', categories: ['Hill Stations', 'Family Holidays', 'Honeymoon'], theme: 'alpine-lake' },
-      { name: 'Auli', slug: 'auli', highlight: 'Nanda Devi alpine meadows & Himalayan cableway', categories: ['Adventure', 'Hill Stations'], theme: 'himalayan-peaks' },
-      { name: 'Kedarnath', slug: 'kedarnath', highlight: 'Sacred Garhwal stone shrine amid glacial peaks', categories: ['Temple Tours', 'Adventure'], theme: 'temple-gopuram' },
+      {
+        name: 'Rishikesh',
+        slug: 'rishikesh',
+        highlight: 'Ganga aarti ghats, suspension bridges & foothills',
+        categories: ['Temple Tours', 'Adventure'],
+        theme: 'alpine-lake',
+        heroImage: rishikeshHeroImg,
+        attractionImages: [
+          rishikeshPrimaryLandmarksImg,
+          rishikeshCulturalTrailsImg,
+          rishikeshArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Mussoorie',
+        slug: 'mussoorie',
+        highlight: 'Camel’s Back ridge & Kempty valley panoramas',
+        categories: ['Hill Stations', 'Family Holidays'],
+        theme: 'himalayan-peaks',
+        heroImage: mussoorieHeroImg,
+        attractionImages: [
+          mussooriePrimaryLandmarksImg,
+          mussoorieCulturalTrailsImg,
+          mussoorieArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Nainital',
+        slug: 'nainital',
+        highlight: 'Emerald Naini Lake & Kumaon oak peaks',
+        categories: ['Hill Stations', 'Family Holidays', 'Honeymoon'],
+        theme: 'alpine-lake',
+        heroImage: nainitalHeroImg,
+        attractionImages: [
+          nainitalPrimaryLandmarksImg,
+          nainitalCulturalTrailsImg,
+          nainitalArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Auli',
+        slug: 'auli',
+        highlight: 'Nanda Devi alpine meadows & Himalayan cableway',
+        categories: ['Adventure', 'Hill Stations'],
+        theme: 'himalayan-peaks',
+        heroImage: auliHeroImg,
+        attractionImages: [
+          auliPrimaryLandmarksImg,
+          auliCulturalTrailsImg,
+          auliArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Kedarnath',
+        slug: 'kedarnath',
+        highlight: 'Sacred Garhwal stone shrine amid glacial peaks',
+        categories: ['Temple Tours', 'Adventure'],
+        theme: 'temple-gopuram',
+        heroImage: kedarnathHeroImg,
+        attractionImages: [
+          kedarnathPrimaryLandmarksImg,
+          kedarnathCulturalTrailsImg,
+          kedarnathArtisanBazaarsImg,
+        ],
+      },
     ],
   },
   {
@@ -623,10 +835,58 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
     region: 'North & Himalayas',
     summary: 'Shikara-dotted alpine lakes, wildflower meadows, saffron valleys, and snow-dusted Pir Panjal peaks.',
     destinations: [
-      { name: 'Srinagar', slug: 'srinagar', highlight: 'Dal Lake houseboats, Mughal gardens & Chinar avenues', categories: ['Honeymoon', 'Family Holidays'], theme: 'alpine-lake' },
-      { name: 'Gulmarg', slug: 'gulmarg', highlight: 'High-altitude gondola rides & alpine meadows', categories: ['Hill Stations', 'Adventure', 'Honeymoon'], theme: 'himalayan-peaks' },
-      { name: 'Pahalgam', slug: 'pahalgam', highlight: 'Lidder river valley & pine-carpeted Betaab trail', categories: ['Family Holidays', 'Hill Stations'], theme: 'alpine-lake' },
-      { name: 'Sonamarg', slug: 'sonamarg', highlight: 'Golden meadow valleys & Thajiwas glacier vistas', categories: ['Adventure', 'Hill Stations'], theme: 'himalayan-peaks' },
+      {
+        name: 'Srinagar',
+        slug: 'srinagar',
+        highlight: 'Dal Lake houseboats, Mughal gardens & Chinar avenues',
+        categories: ['Honeymoon', 'Family Holidays'],
+        theme: 'alpine-lake',
+        heroImage: srinagarHeroImg,
+        attractionImages: [
+          srinagarPrimaryLandmarksImg,
+          srinagarCulturalTrailsImg,
+          srinagarArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Gulmarg',
+        slug: 'gulmarg',
+        highlight: 'High-altitude gondola rides & alpine meadows',
+        categories: ['Hill Stations', 'Adventure', 'Honeymoon'],
+        theme: 'himalayan-peaks',
+        heroImage: gulmargHeroImg,
+        attractionImages: [
+          gulmargPrimaryLandmarksImg,
+          gulmargCulturalTrailsImg,
+          gulmargArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Pahalgam',
+        slug: 'pahalgam',
+        highlight: 'Lidder river valley & pine-carpeted Betaab trail',
+        categories: ['Family Holidays', 'Hill Stations'],
+        theme: 'alpine-lake',
+        heroImage: pahalgamHeroImg,
+        attractionImages: [
+          pahalgamPrimaryLandmarksImg,
+          pahalgamCulturalTrailsImg,
+          pahalgamArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Sonamarg',
+        slug: 'sonamarg',
+        highlight: 'Golden meadow valleys & Thajiwas glacier vistas',
+        categories: ['Adventure', 'Hill Stations'],
+        theme: 'himalayan-peaks',
+        heroImage: sonamargHeroImg,
+        attractionImages: [
+          sonamargPrimaryLandmarksImg,
+          sonamargCulturalTrailsImg,
+          sonamargArtisanBazaarsImg,
+        ],
+      },
     ],
   },
   {
@@ -634,10 +894,58 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
     region: 'North & Himalayas',
     summary: 'Trans-Himalayan cobalt lakes, ancient cliffside gompas, and dramatic high-altitude desert valleys.',
     destinations: [
-      { name: 'Leh', slug: 'leh', highlight: 'Shanti Stupa, Leh Palace & Indus valley vistas', categories: ['Adventure', 'Cultural Experiences'], theme: 'himalayan-peaks' },
-      { name: 'Nubra Valley', slug: 'nubra-valley', highlight: 'Khardung La crossing, Diskit & silver sand dunes', categories: ['Adventure'], theme: 'himalayan-peaks' },
-      { name: 'Pangong Lake', slug: 'pangong-lake', highlight: 'Changing cobalt waters across high Changthang peaks', categories: ['Adventure', 'Honeymoon'], theme: 'alpine-lake' },
-      { name: 'Tso Moriri', slug: 'tso-moriri', highlight: 'Remote high-altitude wetland & Changpa plateau', categories: ['Adventure'], theme: 'alpine-lake' },
+      {
+        name: 'Leh',
+        slug: 'leh',
+        highlight: 'Shanti Stupa, Leh Palace & Indus valley vistas',
+        categories: ['Adventure', 'Cultural Experiences'],
+        theme: 'himalayan-peaks',
+        heroImage: lehHeroImg,
+        attractionImages: [
+          lehPrimaryLandmarksImg,
+          lehCulturalTrailsImg,
+          lehArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Nubra Valley',
+        slug: 'nubra-valley',
+        highlight: 'Khardung La crossing, Diskit & silver sand dunes',
+        categories: ['Adventure'],
+        theme: 'himalayan-peaks',
+        heroImage: nubraValleyHeroImg,
+        attractionImages: [
+          nubraValleyPrimaryLandmarksImg,
+          nubraValleyCulturalTrailsImg,
+          nubraValleyArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Pangong Lake',
+        slug: 'pangong-lake',
+        highlight: 'Changing cobalt waters across high Changthang peaks',
+        categories: ['Adventure', 'Honeymoon'],
+        theme: 'alpine-lake',
+        heroImage: pangongLakeHeroImg,
+        attractionImages: [
+          pangongLakePrimaryLandmarksImg,
+          pangongLakeCulturalTrailsImg,
+          pangongLakeArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Tso Moriri',
+        slug: 'tso-moriri',
+        highlight: 'Remote high-altitude wetland & Changpa plateau',
+        categories: ['Adventure'],
+        theme: 'alpine-lake',
+        heroImage: tsoMoririHeroImg,
+        attractionImages: [
+          tsoMoririPrimaryLandmarksImg,
+          tsoMoririCulturalTrailsImg,
+          tsoMoririArtisanBazaarsImg,
+        ],
+      },
     ],
   },
   {
@@ -645,10 +953,58 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
     region: 'East & North-East India',
     summary: 'Living root bridges, glass-clear Umngot river waters, misty pine plateaus, and roaring monsoon cascades.',
     destinations: [
-      { name: 'Shillong', slug: 'shillong', highlight: 'Umiam Lake, pine-clad hills & Khasi music culture', categories: ['Hill Stations', 'Family Holidays'], theme: 'waterfall-mist' },
-      { name: 'Cherrapunji', slug: 'cherrapunji', highlight: 'Nohkalikai Falls, limestone caves & living root bridges', categories: ['Adventure', 'Hill Stations'], theme: 'waterfall-mist' },
-      { name: 'Dawki', slug: 'dawki', highlight: 'Crystal-clear Umngot river boating near the border', categories: ['Adventure', 'Family Holidays'], theme: 'tropical-lagoon' },
-      { name: 'Mawlynnong', slug: 'mawlynnong', highlight: 'Community-kept stone paths & bamboo skywalks', categories: ['Cultural Experiences', 'Family Holidays'], theme: 'eastern-ghats' },
+      {
+        name: 'Shillong',
+        slug: 'shillong',
+        highlight: 'Umiam Lake, pine-clad hills & Khasi music culture',
+        categories: ['Hill Stations', 'Family Holidays'],
+        theme: 'waterfall-mist',
+        heroImage: shillongHeroImg,
+        attractionImages: [
+          shillongPrimaryLandmarksImg,
+          shillongCulturalTrailsImg,
+          shillongArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Cherrapunji',
+        slug: 'cherrapunji',
+        highlight: 'Nohkalikai Falls, limestone caves & living root bridges',
+        categories: ['Adventure', 'Hill Stations'],
+        theme: 'waterfall-mist',
+        heroImage: cherrapunjiHeroImg,
+        attractionImages: [
+          cherrapunjiPrimaryLandmarksImg,
+          cherrapunjiCulturalTrailsImg,
+          cherrapunjiArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Dawki',
+        slug: 'dawki',
+        highlight: 'Crystal-clear Umngot river boating near the border',
+        categories: ['Adventure', 'Family Holidays'],
+        theme: 'tropical-lagoon',
+        heroImage: dawkiHeroImg,
+        attractionImages: [
+          dawkiPrimaryLandmarksImg,
+          dawkiCulturalTrailsImg,
+          dawkiArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Mawlynnong',
+        slug: 'mawlynnong',
+        highlight: 'Community-kept stone paths & bamboo skywalks',
+        categories: ['Cultural Experiences', 'Family Holidays'],
+        theme: 'eastern-ghats',
+        heroImage: mawlynnongHeroImg,
+        attractionImages: [
+          mawlynnongPrimaryLandmarksImg,
+          mawlynnongCulturalTrailsImg,
+          mawlynnongArtisanBazaarsImg,
+        ],
+      },
     ],
   },
   {
@@ -658,7 +1014,19 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
     destinations: [
       { name: 'Andaman', slug: 'andaman', highlight: 'Radhanagar coral sands, Havelock & Cellular Jail heritage', categories: ['Beach Holidays', 'Honeymoon', 'Family Holidays'], theme: 'tropical-lagoon' },
       { name: 'Lakshadweep', slug: 'lakshadweep', highlight: 'Pristine coral atolls, turquoise lagoons & marine life', categories: ['Beach Holidays', 'Honeymoon'], theme: 'tropical-lagoon' },
-      { name: 'Delhi', slug: 'delhi', highlight: 'Red Fort, Qutub Minar, Humayun’s Tomb & culinary lanes', categories: ['Cultural Experiences', 'Family Holidays'], theme: 'heritage-ruins' },
+      {
+        name: 'Delhi',
+        slug: 'delhi',
+        highlight: 'Red Fort, Qutub Minar, Humayun’s Tomb & culinary lanes',
+        categories: ['Cultural Experiences', 'Family Holidays'],
+        theme: 'heritage-ruins',
+        heroImage: delhiHeroImg,
+        attractionImages: [
+          delhiPrimaryLandmarksImg,
+          delhiCulturalTrailsImg,
+          delhiArtisanBazaarsImg,
+        ],
+      },
       {
         name: 'Agra',
         slug: 'agra',
@@ -764,9 +1132,45 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
           konarkArtisanBazaarsImg,
         ],
       },
-      { name: 'Sikkim', slug: 'sikkim', highlight: 'Gangtok ridges, Tsomgo glacial lake & monasteries', categories: ['Hill Stations', 'Adventure', 'Family Holidays'], theme: 'himalayan-peaks' },
-      { name: 'Arunachal Pradesh', slug: 'arunachal-pradesh', highlight: 'Tawang monastery valleys & Sela alpine pass', categories: ['Adventure', 'Cultural Experiences'], theme: 'himalayan-peaks' },
-      { name: 'Assam', slug: 'assam', highlight: 'Kaziranga wildlife grasslands & Brahmaputra islands', categories: ['Adventure', 'Cultural Experiences'], theme: 'eastern-ghats' },
+      {
+        name: 'Sikkim',
+        slug: 'sikkim',
+        highlight: 'Gangtok ridges, Tsomgo glacial lake & monasteries',
+        categories: ['Hill Stations', 'Adventure', 'Family Holidays'],
+        theme: 'himalayan-peaks',
+        heroImage: sikkimHeroImg,
+        attractionImages: [
+          sikkimPrimaryLandmarksImg,
+          sikkimCulturalTrailsImg,
+          sikkimArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Arunachal Pradesh',
+        slug: 'arunachal-pradesh',
+        highlight: 'Tawang monastery valleys & Sela alpine pass',
+        categories: ['Adventure', 'Cultural Experiences'],
+        theme: 'himalayan-peaks',
+        heroImage: arunachalPradeshHeroImg,
+        attractionImages: [
+          arunachalPradeshPrimaryLandmarksImg,
+          arunachalPradeshCulturalTrailsImg,
+          arunachalPradeshArtisanBazaarsImg,
+        ],
+      },
+      {
+        name: 'Assam',
+        slug: 'assam',
+        highlight: 'Kaziranga wildlife grasslands & Brahmaputra islands',
+        categories: ['Adventure', 'Cultural Experiences'],
+        theme: 'eastern-ghats',
+        heroImage: assamHeroImg,
+        attractionImages: [
+          assamPrimaryLandmarksImg,
+          assamCulturalTrailsImg,
+          assamArtisanBazaarsImg,
+        ],
+      },
       {
         name: 'Gujarat',
         slug: 'gujarat',
@@ -819,7 +1223,19 @@ export const DOMESTIC_STATE_DIRECTORY: StateDirectoryGroup[] = [
           odishaArtisanBazaarsImg,
         ],
       },
-      { name: 'West Bengal', slug: 'west-bengal', highlight: 'Sundarbans mangroves, Kolkata heritage & Himalayan tea hills', categories: ['Cultural Experiences', 'Family Holidays'], theme: 'tea-gardens' },
+      {
+        name: 'West Bengal',
+        slug: 'west-bengal',
+        highlight: 'Sundarbans mangroves, Kolkata heritage & Himalayan tea hills',
+        categories: ['Cultural Experiences', 'Family Holidays'],
+        theme: 'tea-gardens',
+        heroImage: westBengalHeroImg,
+        attractionImages: [
+          westBengalPrimaryLandmarksImg,
+          westBengalCulturalTrailsImg,
+          westBengalArtisanBazaarsImg,
+        ],
+      },
     ],
   },
 ];
