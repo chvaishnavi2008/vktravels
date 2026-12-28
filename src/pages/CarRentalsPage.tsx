@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Phone, MessageCircle, Info } from 'lucide-react';
 import { VEHICLE_FLEET } from '../data/vehicles';
 import { ScenicVisual } from '../components/ScenicVisual';
@@ -27,10 +28,13 @@ export const CarRentalsPage: React.FC = () => {
               Chauffeured Fleet · Tirupati & South India
             </p>
             <h1 className="mt-2 font-display text-4xl font-semibold text-[#35245F] md:text-5xl">
-              Cab Rates for Local and Outstation Trips in Tirupati
+              Cab Services & Car Rentals in Tirupati
             </h1>
             <p className="mt-3 text-sm leading-relaxed text-[#54526D] md:text-base">
-              Clean, well-maintained vehicles with experienced chauffeurs for Tirupati temple darshans, airport transfers, family holidays, and multi-state road travel.
+              Choose a well-maintained vehicle for local cab services in Tirupati, temple darshans, airport transfers, family holidays, and outstation road travel. Ask VK Travels about a vehicle and route that fit your plans. Planning a longer holiday?{' '}
+              <Link to="/packages" className="font-semibold text-[#087EAA] hover:underline">
+                Explore Tirupati tour packages.
+              </Link>
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a

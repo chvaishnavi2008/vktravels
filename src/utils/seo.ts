@@ -1,5 +1,7 @@
 export const SITE_ORIGIN = 'https://vktravels.in';
 
+export type SeoStructuredData = Record<string, unknown> | Record<string, unknown>[];
+
 export interface SeoMetadata {
   title: string;
   description: string;
@@ -7,12 +9,17 @@ export interface SeoMetadata {
   image?: string;
   robots?: string;
   type?: 'website' | 'article';
+  structuredData?: SeoStructuredData;
 }
 
 export interface NormalizedSeoMetadata extends SeoMetadata {
   image: string;
   robots: string;
   type: 'website' | 'article';
+}
+
+export function serializeSeoStructuredData(data: SeoStructuredData): string {
+  return JSON.stringify(data).replace(/</g, '\\u003c');
 }
 
 export function normalizeSeoMetadata(metadata: SeoMetadata): NormalizedSeoMetadata {
@@ -55,7 +62,7 @@ function setMetaAttribute(
 }
 
 export function updateSeoMetadata(metadata: SeoMetadata): void {
-  const { title, description, canonicalUrl, image, robots, type } =
+  const { title, description, canonicalUrl, image, robots, type, structuredData } =
     normalizeSeoMetadata(metadata);
 
   document.title = title;
@@ -103,4 +110,16 @@ export function updateSeoMetadata(metadata: SeoMetadata): void {
     document.head.appendChild(canonical);
   }
   canonical.href = canonicalUrl;
+
+  const existingStructuredData =
+    document.head.querySelector<HTMLScriptElement>('script[data-seo-jsonld]');
+  if (structuredData) {
+    const script = existingStructuredData || document.createElement('script');
+    script.type = 'application/ld+json';
+    script.dataset.seoJsonld = 'true';
+    script.textContent = serializeSeoStructuredData(structuredData);
+    if (!existingStructuredData) document.head.appendChild(script);
+  } else {
+    existingStructuredData?.remove();
+  }
 }

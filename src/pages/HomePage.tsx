@@ -602,6 +602,42 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
+      <section className="border-y border-[#35245F]/10 bg-white py-12 sm:py-14">
+        <div className="mx-auto grid max-w-[1360px] gap-7 px-5 lg:grid-cols-12 lg:items-center lg:px-8">
+          <div className="lg:col-span-8">
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#087EAA]">
+              Local Travel Planning · Tirupati, Andhra Pradesh
+            </p>
+            <h2 className="mt-1.5 font-display text-3xl font-semibold text-[#35245F] md:text-4xl">
+              Looking for the best travel agency in Tirupati?
+            </h2>
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-[#54526D] md:text-base">
+              VK Travels has helped travellers plan journeys from Tirupati since January 2012. When comparing tour operators in Tirupati, look for clear itineraries, coordinated local transfers, and a direct point of contact.
+            </p>
+            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#54526D] md:text-base">
+              Explore Tirupati tour packages, arrange cab services and car rentals in Tirupati for temple visits, airport pickups, and outstation travel, or speak with our holiday trip planners in Tirupati about a custom route.
+            </p>
+          </div>
+          <nav
+            aria-label="Tirupati travel services"
+            className="flex flex-wrap gap-x-5 gap-y-3 text-sm font-semibold text-[#35245F] lg:col-span-4 lg:justify-end"
+          >
+            <Link to="/packages" className="hover:text-[#087EAA] hover:underline">
+              Tirupati tour packages
+            </Link>
+            <Link to="/car-rentals" className="hover:text-[#087EAA] hover:underline">
+              Cab services & car rentals
+            </Link>
+            <Link to="/destinations/tirupati" className="hover:text-[#087EAA] hover:underline">
+              Tirupati travel guide
+            </Link>
+            <Link to="/contact" className="hover:text-[#087EAA] hover:underline">
+              Talk to our trip planners
+            </Link>
+          </nav>
+        </div>
+      </section>
+
       {/* 9. CUSTOM JOURNEY ENQUIRY & FINAL CTA */}
       <section className="mx-auto max-w-[1360px] px-5 py-16 lg:px-8 lg:py-20">
         <CustomJourneyPlanner id="home-custom-planner" />

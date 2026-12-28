@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { createServer } from 'vite';
 import {
   normalizeSeoMetadata,
+  serializeSeoStructuredData,
   SITE_ORIGIN,
   type SeoMetadata,
 } from '../src/utils/seo.ts';
@@ -104,6 +105,19 @@ function withMetadata(html: string, metadata: SeoMetadata): string {
     `<link rel="canonical" href="${escapeHtmlAttribute(normalized.canonicalUrl)}" />`,
     'canonical link'
   );
+
+  const structuredDataPattern =
+    /<script\b(?=[^>]*\bdata-seo-jsonld\b)[^>]*>[\s\S]*?<\/script>/gi;
+  output = output.replace(structuredDataPattern, '');
+  if (normalized.structuredData) {
+    const structuredDataScript = `<script type="application/ld+json" data-seo-jsonld="true">${serializeSeoStructuredData(normalized.structuredData)}</script>`;
+    output = replaceExactlyOne(
+      output,
+      /<\/head>/i,
+      `${structuredDataScript}</head>`,
+      'closing head tag'
+    );
+  }
 
   return output;
 }

@@ -120,10 +120,13 @@ export const DestinationsPage: React.FC = () => {
             Destination Directory
           </p>
           <h1 className="mt-2 font-display text-4xl font-semibold text-[#35245F] md:text-5xl">
-            Explore Destinations Across India & Abroad
+            Explore Destinations from Tirupati Across India & Abroad
           </h1>
           <p className="mt-3 text-sm leading-relaxed text-[#54526D] md:text-base">
-            Domestic Indian states and international countries are curated separately below. Click any destination to read its travel guide, attractions, local cuisine, and custom trip planner.
+            Browse domestic and international destination guides for journeys planned from Tirupati. Open a guide for attractions, local highlights, and relevant holiday packages. Planning a local transfer too?{' '}
+            <Link to="/car-rentals" className="font-semibold text-[#087EAA] hover:underline">
+              Explore Tirupati cab services.
+            </Link>
           </p>
         </div>
 

@@ -88,10 +88,10 @@ export const HotelsPage: React.FC = () => {
               Accommodation Assistance
             </p>
             <h1 className="mt-2 font-display text-4xl font-semibold text-[#35245F] md:text-5xl">
-              Tailored Hotel Enquiries
+              Hotel Booking Assistance in Tirupati & Beyond
             </h1>
             <p className="mt-4 text-sm leading-relaxed text-[#54526D] md:text-base">
-              Share your destination, travel dates, and preferred comfort tier. Instead of automated generic room listings, VK Travels checks live room availability and shares curated hotel options suited to your family, pilgrimage schedule, or holiday itinerary.
+              Share your destination, travel dates, and preferred comfort tier. VK Travels checks room availability and shares hotel options suited to your Tirupati pilgrimage, family plans, or holiday itinerary across India.
             </p>
 
             <div className="mt-8 space-y-4 rounded-xl border border-[#35245F]/15 bg-white p-6">

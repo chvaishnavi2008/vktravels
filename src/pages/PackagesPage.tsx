@@ -231,10 +231,13 @@ export const PackagesPage: React.FC = () => {
             Holiday Packages
           </p>
           <h1 className="mt-2 font-display text-4xl font-semibold text-[#35245F] md:text-5xl">
-            Curated Domestic & International Packages
+            Tirupati Tour Packages & Holidays Across India and Abroad
           </h1>
           <p className="mt-3 text-sm leading-relaxed text-[#54526D] md:text-base">
-            Each destination duration opens its own dedicated digital brochure with day-by-day sightseeing, inclusions, exclusions, and transparent enquiry notes.
+            Explore Tirupati tour packages alongside domestic and international itineraries. Each duration opens its own digital brochure with day-by-day sightseeing, inclusions, exclusions, and enquiry notes. Departures can be planned from Tirupati, Chennai, Bengaluru, and Hyderabad. For local transfers,{' '}
+            <Link to="/car-rentals" className="font-semibold text-[#087EAA] hover:underline">
+              view cab services and car rentals in Tirupati.
+            </Link>
           </p>
         </div>
 
