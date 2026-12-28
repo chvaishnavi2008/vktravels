@@ -27,8 +27,8 @@ const HERO_SLIDES: HeroSlide[] = [
     id: 'tirupati-south-india',
     kicker: 'Tirupati, Andhra Pradesh · Travel Planning Since 2012',
     destination: 'Tirupati',
-    titlePrefix: 'Journeys Planned from ',
-    titleAccent: 'Tirupati.',
+    titlePrefix: 'Your Journey Begins with ',
+    titleAccent: 'VK Travels.',
     subtitle:
       'VK Travels plans Tirupati temple visits, local cab trips, and thoughtfully paced holidays across India and abroad.',
     packagesUrl: '/packages?scope=domestic&q=Tirupati',

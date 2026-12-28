@@ -151,7 +151,7 @@ export const CarRentalsPage: React.FC = () => {
                 Draft Reference Tariff
               </p>
               <h2 className="mt-1 font-display text-3xl font-semibold text-[#35245F]">
-                Car Rental Tariff Comparison
+                Cab Rates for Local and Outstation Trips in Tirupati
               </h2>
             </div>
             <p className="text-xs text-[#54526D]">
