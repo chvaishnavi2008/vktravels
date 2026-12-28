@@ -507,6 +507,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'Private chauffeured pilgrimage covering Tiruchanur, Tirumala hill shrines, Kapila Theertham, and Sri Kalahasti.',
     overview:
       'Operated directly from VK Travels’ home base in Tirupati, this comfortable 3-day circuit handles seamless station or airport pickups, local shrine transfers, and flexible timing around your darshan schedule.',
+    verifiedPriceInr: '₹3,699 per person',
     priceNote: 'Custom quote based on vehicle choice & hotel category (subject to confirmation)',
     scenicTheme: 'temple-gopuram',
     heroImage: '/assets/aistudio/image_57d03653.png',
@@ -6429,7 +6430,8 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'A romantic coastal escape covering North Goa beaches, South Goa heritage churches, Fort Aguada, Miramar Beach, and Panjim shopping with private A/C transfers.',
     overview:
       'Extracted directly from the VK Travels 2N-3D Goa Honeymoon Trip brochure. This 2-night / 3-day getaway pairs the vibrant palm-lined shores of North Goa—Calangute, Baga, Candolim, Anjuna, and Vagator—with South Goa’s historic landmarks including Fort Aguada, Sinquerim Beach, Shree Manguesh Temple, Old Goa Churches, Dona Paula, Panjim, and Miramar Beach.',
-    priceNote: 'Price on Enquiry — confirm latest hotel category, flight/rail transfers, and seasonal rates directly with VK Travels.',
+    verifiedPriceInr: '₹5,250 per person',
+    priceNote: 'Confirm latest hotel category, flight/rail transfers, and seasonal rates directly with VK Travels.',
     heroImage: goaBeachCoastImg,
     cardImage: goaBeachCoastImg,
     scenicTheme: 'coastal-palm',
@@ -6771,6 +6773,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'A crisp high-altitude Himalayan escape covering Leh acclimatization, Sham Valley, Magnetic Hill, monasteries, Shanti Stupa, and Khardung La Pass.',
     overview:
       'Extracted directly from the VK Travels Leh & Ladakh Friends Gateway brochure. Experience dramatic trans-Himalayan landscapes across 3 nights and 4 days: acclimatize comfortably in Leh, visit Sham Valley, Magnetic Hill, Gurudwara Pathar Sahib, Hall of Fame, Spituk Monastery, and Shanti Stupa, then ascend to iconic Khardung La Pass (18,379 ft).',
+    verifiedPriceInr: '₹9,399 per person',
     priceNote: 'Price on Enquiry — confirm latest Leh vehicle type, inner-line permit requirements, and seasonal hotel availability with VK Travels.',
     heroImage: lehLadakhStupaImg,
     cardImage: lehLadakhStupaImg,
@@ -7330,6 +7333,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'A classic Kashmir valley circuit across Sonmarg, Gulmarg Gondola, Pahalgam, Srinagar Mughal Gardens, Dal Lake Shikara, and a Deluxe Houseboat night.',
     overview:
       'Extracted directly from the VK Travels Jammu & Kashmir 4N/5D brochure. Discover Sonmarg’s golden meadows, Gulmarg’s two-phase Gondola ridge, pine-fringed Pahalgam, Srinagar’s historic Mughal Gardens—Chashma Shahi, Nishat Bagh, and Shalimar Bagh—Shankaracharya Temple, Hazratbal Shrine, Jamia Masjid, Tulip Garden, and an unforgettable night aboard a Dal Lake Deluxe Houseboat.',
+    verifiedPriceInr: '₹8,999 per person',
     priceNote: 'Price on Enquiry — all optional activities, union taxis, Gondola tickets, winter snow jeeps, and Shikara ride costs are confirmed separately on enquiry.',
     heroImage: kashmirDalLakeImg,
     cardImage: kashmirDalLakeImg,
@@ -7858,7 +7862,8 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'A complete Tirupati pilgrimage covering Tirumala Balaji and hill shrines, 5 local Tirupati temples, Srikalahasti, Kanipakam, and Vellore Golden Temple.',
     overview:
       'Extracted directly from the VK Travels Tirumala Darshan Package (2N/3D) brochure. Operated from VK Travels’ home base in Tirupati, this 3-day devotional circuit pairs Lord Balaji darshan and Tirumala hill shrines with Tirupati’s five key temples, Srikalahasti, Kanipakam Vinayaka Temple, and Sripuram Golden Temple in Vellore—with daily breakfast and lunch/dinner as listed in the brochure.',
-    priceNote: 'Price on Enquiry — Tirumala Special Entry Darshan tickets are excluded and booked separately. Confirm latest vehicle and hotel quote with VK Travels.',
+    verifiedPriceInr: '₹3,699 per person',
+    priceNote: 'Tirumala Special Entry Darshan tickets are excluded and booked separately. Confirm latest vehicle and hotel quote with VK Travels.',
     heroImage: tirumalaTempleHeroImg,
     cardImage: '/assets/aistudio/image_d809fd36.png',
     scenicTheme: 'temple-gopuram',
@@ -8367,6 +8372,7 @@ export const HOLIDAY_PACKAGES: HolidayPackage[] = [
       'A focused 2-night / 3-day Amarnath Holy Cave pilgrimage via Baltal–Panjtarni helicopter with Sonamarg hotel stays, daily breakfast & dinner, and Srinagar transfers.',
     overview:
       'Extracted directly from the VK Travels Amarnath Yatra (2N/3D) brochure. Arrive in Srinagar, stay comfortably in Sonamarg, fly by helicopter between Neelgrath Helipad (Baltal) and Panjtarni Helipad, complete darshan of the sacred naturally formed ice Shivling at Amarnath Cave (~6 km from Panjtarni), and return smoothly to Srinagar Airport.',
+    verifiedPriceInr: '₹12,499 per person',
     priceNote: 'Price on Enquiry — helicopter availability, yatra registration, and transit mode (flight vs. train) are confirmed directly with VK Travels.',
     heroImage: amarnathValleyImg,
     cardImage: amarnathValleyImg,

@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 import { BackButton } from '../components/BackButton';
 import {
@@ -152,14 +152,6 @@ const TRAVELLER_TYPES = [
 ];
 
 export const AboutPage: React.FC = () => {
-  useEffect(() => {
-    const previousTitle = document.title;
-    document.title = 'About Us — VK Travels | For Your Joy';
-    return () => {
-      document.title = previousTitle;
-    };
-  }, []);
-
   return (
     <main className="bg-[#F5F8FC] text-[#25243A]">
       {/* 1. Hero Section */}

@@ -4,6 +4,10 @@ import { BackButton } from '../components/BackButton';
 import { ArrowRight, Search, MessageCircle, Clock, RotateCcw } from 'lucide-react';
 import { HOLIDAY_PACKAGES } from '../data/packages';
 import { INTERNATIONAL_DESTINATIONS } from '../data/destinations';
+import {
+  formatStartingPrice,
+  getDestinationStartingPrice,
+} from '../data/destinationPricing';
 import { ScenicVisual } from '../components/ScenicVisual';
 import { HolidayPackage, TravelCategory } from '../types/travel';
 import {
@@ -181,7 +185,7 @@ export const PackagesPage: React.FC = () => {
             </p>
           )}
           <p className="mt-2.5 text-xs font-semibold text-[#087EAA]">
-            {pkg.verifiedPriceInr ? `Starting ${pkg.verifiedPriceInr}` : 'Price on Enquiry · Custom Quote'}
+            {pkg.verifiedPriceInr ? formatStartingPrice(pkg.verifiedPriceInr) : 'Price on Enquiry · Custom Quote'}
           </p>
         </div>
 
@@ -433,6 +437,11 @@ export const PackagesPage: React.FC = () => {
                         <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#54526D]">
                           {dest.tagline}
                         </p>
+                        {getDestinationStartingPrice(dest.slug) && (
+                          <p className="mt-3 inline-flex rounded-full bg-[#F6F1DF] px-3 py-1.5 text-xs font-semibold text-[#35245F]">
+                            {getDestinationStartingPrice(dest.slug)}
+                          </p>
+                        )}
                       </div>
                       <div className="mt-4 flex items-center justify-between gap-2 border-t border-[#35245F]/10 pt-3">
                         <Link

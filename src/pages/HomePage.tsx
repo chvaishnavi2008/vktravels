@@ -27,6 +27,10 @@ import {
   INTERNATIONAL_DESTINATIONS,
 } from '../data/destinations';
 import { HOLIDAY_PACKAGES } from '../data/packages';
+import {
+  formatStartingPrice,
+  getDestinationStartingPrice,
+} from '../data/destinationPricing';
 import { VEHICLE_FLEET } from '../data/vehicles';
 import { TRAVEL_EXPERIENCES, TRAVEL_GALLERY } from '../data/experiences';
 import {
@@ -171,6 +175,11 @@ export const HomePage: React.FC = () => {
                 <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-white/90">
                   {dest.tagline}
                 </p>
+                {getDestinationStartingPrice(dest.slug) && (
+                  <p className="mt-2 inline-flex rounded-full border border-[#E8D9A8]/40 bg-[#241843]/55 px-3 py-1 text-[11px] font-semibold text-[#FFF2C2]">
+                    {getDestinationStartingPrice(dest.slug)}
+                  </p>
+                )}
               </div>
             </Link>
           ))}
@@ -258,6 +267,11 @@ export const HomePage: React.FC = () => {
                   <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-white/80">
                     {dest.tagline}
                   </p>
+                  {getDestinationStartingPrice(dest.slug) && (
+                    <p className="mt-3 inline-flex rounded-full border border-[#E8D9A8]/35 bg-[#241843]/70 px-3 py-1.5 text-xs font-semibold text-[#FFF2C2]">
+                      {getDestinationStartingPrice(dest.slug)}
+                    </p>
+                  )}
                 </div>
               </Link>
             ))}
@@ -315,7 +329,7 @@ export const HomePage: React.FC = () => {
                     {pkg.shortDescription}
                   </p>
                   <p className="mt-3 text-xs font-semibold text-[#087EAA]">
-                    {pkg.verifiedPriceInr ? `Starting ${pkg.verifiedPriceInr}` : 'Price on Enquiry · Custom Quote'}
+                    {pkg.verifiedPriceInr ? formatStartingPrice(pkg.verifiedPriceInr) : 'Price on Enquiry · Custom Quote'}
                   </p>
                 </div>
 

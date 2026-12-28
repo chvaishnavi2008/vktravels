@@ -27,6 +27,7 @@ import {
   OFFICIAL_PAYMENT_POLICY,
   getPackageBySlug,
 } from '../data/packages';
+import { formatStartingPrice } from '../data/destinationPricing';
 import { ScenicVisual } from '../components/ScenicVisual';
 import {
   VK_CALL_URL,
@@ -46,7 +47,7 @@ export const PackageDetailPage: React.FC = () => {
   const [openCancellation, setOpenCancellation] = useState(false);
   const [openAdditionalTerms, setOpenAdditionalTerms] = useState(false);
 
-  // Reset accordion state & sync page title/meta description per package route
+  // Reset accordion state when switching between packages.
   useEffect(() => {
     setOpenDays([1]);
     setOpenHouseboat(true);
@@ -55,25 +56,6 @@ export const PackageDetailPage: React.FC = () => {
     setOpenPayment(true);
     setOpenCancellation(false);
     setOpenAdditionalTerms(false);
-
-    if (!pkg) return;
-
-    const prevTitle = document.title;
-    const metaDesc = document.querySelector('meta[name="description"]');
-    const prevDesc = metaDesc?.getAttribute('content') || '';
-
-    document.title = pkg.seoTitle || `${pkg.title} (${pkg.durationLabel}) | VK Travels`;
-    if (metaDesc) {
-      metaDesc.setAttribute(
-        'content',
-        pkg.seoDescription || `${pkg.title} — ${pkg.shortDescription}`
-      );
-    }
-
-    return () => {
-      document.title = prevTitle;
-      if (metaDesc && prevDesc) metaDesc.setAttribute('content', prevDesc);
-    };
   }, [pkg]);
 
   if (!pkg) {
@@ -848,7 +830,7 @@ export const PackageDetailPage: React.FC = () => {
                 Direct Enquiry & Custom Quote
               </p>
               <h2 className="mt-1.5 font-display text-3xl font-semibold text-white">
-                {pkg.verifiedPriceInr ? pkg.verifiedPriceInr : 'Price on Enquiry'}
+                {pkg.verifiedPriceInr ? formatStartingPrice(pkg.verifiedPriceInr) : 'Price on Enquiry'}
               </h2>
               <p className="mt-2 text-xs leading-relaxed text-[#F5F8FC]/80">
                 {pkg.priceNote}

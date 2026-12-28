@@ -14,6 +14,18 @@ import { GalleryPage } from './pages/GalleryPage';
 import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
 import { PrivacyPolicyPage, TermsPage } from './pages/LegalPages';
+import { getRouteSeoMetadata } from './utils/routeMetadata';
+import { updateSeoMetadata } from './utils/seo';
+
+function MetadataManager(): null {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    updateSeoMetadata(getRouteSeoMetadata(pathname));
+  }, [pathname]);
+
+  return null;
+}
 
 const ScrollToTop: React.FC = () => {
   const { pathname, hash } = useLocation();
@@ -32,9 +44,10 @@ const ScrollToTop: React.FC = () => {
   return null;
 };
 
-export default function App() {
+export function AppContent() {
   return (
-    <BrowserRouter>
+    <>
+      <MetadataManager />
       <ScrollToTop />
       <div className="flex min-h-screen flex-col bg-[#F5F8FC] text-[#25243A]">
         <Navbar />
@@ -58,6 +71,14 @@ export default function App() {
         <Footer />
         <FloatingActions />
       </div>
+    </>
+  );
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AppContent />
     </BrowserRouter>
   );
 }

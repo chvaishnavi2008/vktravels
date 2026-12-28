@@ -6,7 +6,7 @@ import { VK_CALL_URL, VK_PHONE_DISPLAY, VK_WEBSITE, getGeneralWhatsAppUrl } from
 export const Footer: React.FC = () => {
   return (
     <footer className="bg-[#241843] text-white border-t-[3px] border-[#087EAA]">
-      <div className="mx-auto max-w-[1360px] px-5 py-14 lg:px-8 lg:py-16">
+      <div className="mx-auto max-w-[1360px] px-5 pt-14 lg:px-8 lg:pt-16">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand column */}
           <div className="lg:col-span-4">
@@ -131,25 +131,27 @@ export const Footer: React.FC = () => {
             </a>
           </div>
         </div>
+      </div>
 
-        {/* Dedicated Our Office, Recognition & Follow Us row */}
-        <div className="mt-10 grid gap-8 border-t border-white/12 pt-8 md:grid-cols-2 lg:grid-cols-12 lg:items-center">
+      {/* Dedicated Our Office, Recognition & Follow Us row */}
+      <div className="mt-10 bg-[#FFFFFF] pb-8">
+        <div className="mx-auto grid max-w-[1360px] gap-8 border-t border-[#241843]/15 px-5 pt-8 md:grid-cols-2 lg:grid-cols-12 lg:items-center lg:px-8">
           <div className="lg:col-span-5">
-            <h3 className="font-sans text-xs font-semibold uppercase tracking-wider text-[#E8D9A8]">
+            <h3 className="font-sans text-xs font-semibold uppercase tracking-wider text-[#241843]">
               Our Office
             </h3>
-            <address className="mt-3 flex items-start gap-3 not-italic text-sm leading-relaxed text-[#F5F8FC]/88">
+            <address className="mt-3 flex items-start gap-3 not-italic text-sm leading-relaxed text-[#241843]/88">
               <span className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#E8D9A8]/30 bg-white/8 text-[#E8D9A8]">
                 <MapPin className="h-4 w-4" aria-hidden="true" />
               </span>
               <div>
-                <p className="font-semibold text-white">VK Travels</p>
-                <p className="text-[#F5F8FC]/82">
+                <p className="font-semibold text-[#241843]">VK Travels</p>
+                <p className="text-[#241843]/82">
                   #20-3-125/2, 2nd Floor, Pillar No.67, Leelamhal Circle, Tirupati, A.P – 517501.
                 </p>
-                <p className="mt-1.5 text-[#F5F8FC]/90">
+                <p className="mt-1.5 text-[#241843]/90">
                   Office No:{' '}
-                  <a href="tel:08772244336" className="tabular-nums font-medium hover:text-[#E8D9A8] transition-colors">
+                  <a href="tel:08772244336" className="tabular-nums font-medium hover:text-[#241843] transition-colors">
                     0877-2244336
                   </a>
                 </p>
@@ -157,19 +159,29 @@ export const Footer: React.FC = () => {
             </address>
           </div>
 
-          <div className="md:col-span-2 md:order-3 md:flex md:justify-center lg:order-2 lg:col-span-4">
-            <div className="inline-flex items-center justify-center bg-white px-3 py-2 shadow-[0_10px_28px_rgba(0,0,0,0.26)]">
-              <img
-                src="/assets/aistudio/image_28a96e11.png"
-                alt="Recognised By Ministry of Tourism, Government of India"
-                referrerPolicy="no-referrer"
-                className="h-[76px] sm:h-[88px] lg:h-[96px] w-auto max-w-full object-contain"
+          <div className="flex justify-center md:col-span-2 md:order-3 lg:order-2 lg:col-span-4">
+            <div className="relative isolate inline-flex max-w-full items-center justify-center px-5 py-4 sm:px-6 sm:py-5">
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-x-[-18%] inset-y-[-32%] z-0 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(232,217,168,0.2)_0%,rgba(232,217,168,0.08)_42%,transparent_74%)] blur-xl"
               />
+              <div className="group relative z-10 max-w-full overflow-hidden">
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-y-[-30%] left-[-45%] z-10 w-1/3 -skew-x-[22deg] bg-gradient-to-r from-transparent via-[#FFF2C2]/45 to-transparent opacity-0 transition-[left,opacity] duration-700 ease-out group-hover:left-[120%] group-hover:opacity-100 motion-reduce:transition-none"
+                />
+                <img
+                  src="/assets/aistudio/image_28a96e11_transparent.png"
+                  alt="Recognised By Ministry of Tourism, Government of India"
+                  referrerPolicy="no-referrer"
+                  className="h-[76px] sm:h-[88px] lg:h-[96px] w-auto max-w-full object-contain"
+                />
+              </div>
             </div>
           </div>
 
           <div className="md:order-2 md:flex md:flex-col md:items-end lg:order-3 lg:col-span-3">
-            <h3 className="font-sans text-xs font-semibold uppercase tracking-wider text-[#E8D9A8]">
+            <h3 className="font-sans text-xs font-semibold uppercase tracking-wider text-[#241843]">
               Follow Us
             </h3>
             <div className="mt-3 flex items-center gap-3.5">
@@ -215,7 +227,11 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col gap-4 border-t border-white/12 pt-8 text-xs text-[#F5F8FC]/60 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mx-auto mt-10 max-w-[1360px] border-t border-[#241843]/15 px-5 lg:px-8" />
+      </div>
+
+      <div className="mx-auto max-w-[1360px] px-5 pb-14 lg:px-8 lg:pb-16">
+        <div className="flex flex-col gap-4 text-xs text-[#F5F8FC]/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} VK Travels, Tirupati. All rights reserved.</p>
           <p>
             Indicative budgets and draft tariffs shown across pages are subject to final confirmation on quotation.

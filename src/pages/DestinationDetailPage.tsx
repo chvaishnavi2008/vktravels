@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackButton } from '../components/BackButton';
 import {
@@ -16,6 +16,10 @@ import {
 } from 'lucide-react';
 import { ALL_DESTINATIONS, getDestinationBySlug } from '../data/destinations';
 import { getPackagesForDestination } from '../data/packages';
+import {
+  formatStartingPrice,
+  getDestinationStartingPrice,
+} from '../data/destinationPricing';
 import { ScenicVisual } from '../components/ScenicVisual';
 import { DayByDayPlanner } from '../components/DayByDayPlanner';
 import { CustomJourneyPlanner } from '../components/CustomJourneyPlanner';
@@ -24,27 +28,9 @@ import { getDestinationWhatsAppUrl, getPackageWhatsAppUrl } from '../utils/whats
 export const DestinationDetailPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
   const destination = getDestinationBySlug(slug);
-
-  useEffect(() => {
-    if (!destination) return;
-    const prevTitle = document.title;
-    const metaDesc = document.querySelector('meta[name="description"]');
-    const prevDesc = metaDesc?.getAttribute('content') ?? null;
-
-    if (destination.seoTitle) {
-      document.title = destination.seoTitle;
-    }
-    if (destination.seoDescription && metaDesc) {
-      metaDesc.setAttribute('content', destination.seoDescription);
-    }
-
-    return () => {
-      document.title = prevTitle;
-      if (metaDesc && prevDesc !== null) {
-        metaDesc.setAttribute('content', prevDesc);
-      }
-    };
-  }, [destination]);
+  const destinationStartingPrice = destination
+    ? getDestinationStartingPrice(destination.slug)
+    : undefined;
 
   const scrollToSection = (id: string) => {
     const el = document.getElementById(id);
@@ -191,6 +177,17 @@ export const DestinationDetailPage: React.FC = () => {
                     <p className="mt-0.5 text-[#54526D]">{destination.bestTime}</p>
                   </div>
                 </div>
+                {destinationStartingPrice && (
+                  <div className="flex items-start gap-3 border-b border-[#35245F]/10 pb-3.5">
+                    <IndianRupee className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
+                    <div>
+                      <p className="font-semibold text-[#35245F]">Brochure Starting Price</p>
+                      <p className="mt-0.5 font-semibold tabular-nums text-[#087EAA]">
+                        {destinationStartingPrice}
+                      </p>
+                    </div>
+                  </div>
+                )}
                 <p className="text-xs leading-relaxed text-[#54526D]">
                   This is a destination overview guide. Connect with VK Travels directly on WhatsApp to discuss seasonal options and travel planning tailored to your preferences.
                 </p>
@@ -208,7 +205,9 @@ export const DestinationDetailPage: React.FC = () => {
           ) : (
             <aside className="lg:col-span-5 rounded-xl border border-[#35245F]/15 bg-white p-6">
               <h3 className="font-display text-2xl font-semibold text-[#35245F]">
-                Suggested Duration & Indicative Budget
+                {destinationStartingPrice
+                  ? 'Suggested Duration & Starting Price'
+                  : 'Suggested Duration & Indicative Budget'}
               </h3>
               <div className="mt-4 space-y-4 text-sm">
                 <div className="flex items-start gap-3 border-b border-[#35245F]/10 pb-3.5">
@@ -221,14 +220,18 @@ export const DestinationDetailPage: React.FC = () => {
                 <div className="flex items-start gap-3 border-b border-[#35245F]/10 pb-3.5">
                   <IndianRupee className="mt-0.5 h-4 w-4 shrink-0 text-[#087EAA]" aria-hidden="true" />
                   <div>
-                    <p className="font-semibold text-[#35245F]">Indicative Budget Estimate</p>
+                    <p className="font-semibold text-[#35245F]">
+                      {destinationStartingPrice ? 'Brochure Starting Price' : 'Indicative Budget Estimate'}
+                    </p>
                     <p className="mt-0.5 tabular-nums text-[#54526D]">
-                      {destination.indicativeBudgetInr}
+                      {destinationStartingPrice ?? destination.indicativeBudgetInr}
                     </p>
                   </div>
                 </div>
                 <p className="text-xs leading-relaxed text-[#54526D]">
-                  Note: Estimates are indicative guidance only, subject to travel season, hotel selection, and transport mode—not an official fixed VK Travels package tariff.
+                  {destinationStartingPrice
+                    ? 'Starting prices are per person and subject to travel dates, availability, and final confirmation by VK Travels.'
+                    : 'Note: Estimates are indicative guidance only, subject to travel season, hotel selection, and transport mode—not an official fixed VK Travels package tariff.'}
                 </p>
               </div>
               <a
@@ -418,7 +421,7 @@ export const DestinationDetailPage: React.FC = () => {
                         {pkg.shortDescription}
                       </p>
                       <p className="mt-3 text-xs font-medium text-[#087EAA]">
-                        {pkg.verifiedPriceInr ? `From ${pkg.verifiedPriceInr}` : 'Price on Enquiry'}
+                        {pkg.verifiedPriceInr ? formatStartingPrice(pkg.verifiedPriceInr) : 'Price on Enquiry'}
                       </p>
                     </div>
                   </div>

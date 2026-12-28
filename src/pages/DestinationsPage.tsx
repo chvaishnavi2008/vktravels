@@ -7,6 +7,7 @@ import {
   DOMESTIC_STATE_DIRECTORY,
   INTERNATIONAL_DESTINATIONS,
 } from '../data/destinations';
+import { getDestinationStartingPrice } from '../data/destinationPricing';
 import { ScenicVisual } from '../components/ScenicVisual';
 import { TravelCategory } from '../types/travel';
 
@@ -280,6 +281,11 @@ export const DestinationsPage: React.FC = () => {
                                     <p className="mt-1 line-clamp-2 text-xs text-[#54526D]">
                                       {item.highlight}
                                     </p>
+                                    {getDestinationStartingPrice(item.slug) && (
+                                      <p className="mt-2 inline-flex rounded-full bg-[#F6F1DF] px-2.5 py-1 text-[11px] font-semibold text-[#35245F]">
+                                        {getDestinationStartingPrice(item.slug)}
+                                      </p>
+                                    )}
                                     <span className="mt-2.5 inline-flex items-center gap-1 text-xs font-semibold text-[#087EAA]">
                                       <span>Explore Guide</span>
                                       <ArrowRight className="h-3 w-3" aria-hidden="true" />
@@ -347,6 +353,11 @@ export const DestinationsPage: React.FC = () => {
                       <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#54526D]">
                         {dest.tagline}
                       </p>
+                      {getDestinationStartingPrice(dest.slug) && (
+                        <p className="mt-3 inline-flex rounded-full bg-[#F6F1DF] px-3 py-1.5 text-xs font-semibold text-[#35245F]">
+                          {getDestinationStartingPrice(dest.slug)}
+                        </p>
+                      )}
                       <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#087EAA]">
                         <span>View Destination Guide</span>
                         <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
