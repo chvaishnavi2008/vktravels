@@ -143,7 +143,7 @@ export const CarRentalsPage: React.FC = () => {
         {/* Responsive Tariff Comparison Table */}
         <section
           id="tariff-comparison-table"
-          className="mt-16 rounded-xl border border-[#35245F]/15 bg-white p-6 md:p-8"
+          className="mt-16 scroll-mt-20 rounded-xl border border-[#35245F]/15 bg-white p-6 md:scroll-mt-24 md:p-8"
         >
           <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
             <div>
